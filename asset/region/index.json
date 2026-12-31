@@ -1,0 +1,312 @@
+{
+  "R000001": {
+    "name": "東京中心部",
+    "origin": [
+      35.691562,
+      139.753075,
+      43
+    ],
+    "path": "asset/region/R000001",
+    "frame": "L000002"
+  },
+  "R000002": {
+    "name": "Williams Bay",
+    "origin": [
+      42.56976,
+      -88.55634,
+      0
+    ],
+    "path": "asset/region/R000002",
+    "frame": "L000003"
+  },
+  "R000003": {
+    "name": "明石海峡",
+    "origin": [
+      34.64939,
+      135.00148,
+      0
+    ],
+    "path": "asset/region/R000003",
+    "frame": "L000004"
+  },
+  "R000004": {
+    "name": "NAGOYA",
+    "origin": [
+      35.164328,
+      136.899993,
+      0
+    ],
+    "path": "asset/region/R000004",
+    "frame": "L000005"
+  },
+  "R000005": {
+    "name": "NAKANOSHIMA",
+    "origin": [
+      34.69167,
+      135.49141,
+      0
+    ],
+    "path": "asset/region/R000005",
+    "frame": "L000006"
+  },
+  "R000006": {
+    "name": "SAPPORO",
+    "origin": [
+      43.036312,
+      141.472985,
+      0
+    ],
+    "path": "asset/region/R000006",
+    "frame": "L000007"
+  },
+  "R000007": {
+    "name": "SENDAI",
+    "origin": [
+      38.256186,
+      140.755065,
+      0
+    ],
+    "path": "asset/region/R000007",
+    "frame": "L000008"
+  },
+  "R000011": {
+    "name": "SYDNEY",
+    "origin": [
+      -33.857731,
+      151.214428,
+      0
+    ],
+    "path": "asset/region/R000011",
+    "frame": "L000012"
+  },
+  "R000014": {
+    "name": "STONEHENGE",
+    "origin": [
+      51.178652,
+      -1.826587,
+      0
+    ],
+    "path": "asset/region/R000014",
+    "frame": "L000015"
+  },
+  "R000013": {
+    "name": "LAFAYETTE",
+    "origin": [
+      37.919296,
+      -122.153783,
+      0
+    ],
+    "path": "asset/region/R000013",
+    "frame": "L000014"
+  },
+  "R000008": {
+    "name": "ROPPONMATSU",
+    "origin": [
+      33.577708,
+      130.377157,
+      0
+    ],
+    "path": "asset/region/R000008",
+    "frame": "L000009"
+  },
+  "R000016": {
+    "name": "CHICHÉN",
+    "origin": [
+      20.679371,
+      -88.57132,
+      0
+    ],
+    "path": "asset/region/R000016",
+    "frame": "L000017"
+  },
+  "R000009": {
+    "name": "ISHIGAKI",
+    "origin": [
+      24.373154,
+      124.139324,
+      0
+    ],
+    "path": "asset/region/R000009",
+    "frame": "L000010"
+  },
+  "R000010": {
+    "name": "CHOSHI",
+    "origin": [
+      35.708182,
+      140.868738,
+      0
+    ],
+    "path": "asset/region/R000010",
+    "frame": "L000011"
+  },
+  "R000012": {
+    "name": "GREENWICH",
+    "origin": [
+      51.477964,
+      -0.000734,
+      0
+    ],
+    "path": "asset/region/R000012",
+    "frame": "L000013"
+  },
+  "R000015": {
+    "name": "ASUKA",
+    "origin": [
+      34.45098,
+      135.805235,
+      0
+    ],
+    "path": "asset/region/R000015",
+    "frame": "L000016"
+  },
+  "R000017": {
+    "name": "VEN",
+    "origin": [
+      55.907868,
+      12.696951,
+      0
+    ],
+    "path": "asset/region/R000017",
+    "frame": "L000018"
+  },
+  "R000019": {
+    "name": "MITAKA",
+    "origin": [
+      35.674294,
+      139.537042,
+      0
+    ],
+    "path": "asset/region/R000019",
+    "frame": "L000020"
+  },
+  "R000021": {
+    "name": "NOBEYAMA",
+    "origin": [
+      35.9439862,
+      138.4719962,
+      0
+    ],
+    "path": "asset/region/R000021",
+    "frame": "L000022"
+  },
+  "R000020": {
+    "name": "PALOMAR",
+    "origin": [
+      33.3565861,
+      -116.8645278,
+      0
+    ],
+    "path": "asset/region/R000020",
+    "frame": "L000021"
+  },
+  "R000018": {
+    "name": "JAIPUR",
+    "origin": [
+      26.92475,
+      75.82455,
+      0
+    ],
+    "path": "asset/region/R000018",
+    "frame": "L000019"
+  },
+  "R000024": {
+    "name": "CHAJNANTOR",
+    "origin": [
+      -23.0301302,
+      -67.7559035,
+      5036
+    ],
+    "path": "asset/region/R000024",
+    "frame": "L000025"
+  },
+  "R000022": {
+    "name": "CHICAGO",
+    "origin": [
+      41.8827,
+      -87.62306,
+      187
+    ],
+    "path": "asset/region/R000022",
+    "frame": "L000023"
+  },
+  "R000023": {
+    "name": "WESTMINSTER",
+    "origin": [
+      51.500759,
+      -0.12121,
+      9.6
+    ],
+    "path": "asset/region/R000023",
+    "frame": "L000024"
+  },
+  "R000025": {
+    "name": "GINOWAN",
+    "origin": [
+      26.280421,
+      127.736667,
+      3.8
+    ],
+    "path": "asset/region/R000025",
+    "frame": "L000026"
+  },
+  "R000026": {
+    "name": "HIDAKAGAWA",
+    "origin": [
+      33.89425,
+      135.21695,
+      93.4
+    ],
+    "path": "asset/region/R000026",
+    "frame": "L000027"
+  },
+  "R000028": {
+    "name": "SEKI",
+    "origin": [
+      35.484711,
+      136.911648,
+      58
+    ],
+    "path": "asset/region/R000028",
+    "frame": "L000029"
+  },
+  "R000027": {
+    "name": "KOBE",
+    "origin": [
+      34.697184,
+      135.18074,
+      154.25
+    ],
+    "path": "asset/region/R000027",
+    "frame": "L000028"
+  },
+  "R000029": {
+    "name": "SEKI",
+    "origin": [
+      35.495417,
+      136.916347,
+      58.5
+    ],
+    "path": "asset/region/R000029",
+    "frame": "L000030"
+  },
+  "R000030": {
+    "name": "TSUKUBA",
+    "origin": [
+      36.086397,
+      140.110027,
+      25.9
+    ],
+    "path": "asset/region/R000030",
+    "frame": "L000031"
+  },
+  "R000031": {
+    "name": "YAIZU",
+    "origin": [
+      34.822184,
+      138.331797,
+      7.9
+    ],
+    "path": "asset/region/R000031",
+    "frame": "L000032"
+  }
+}

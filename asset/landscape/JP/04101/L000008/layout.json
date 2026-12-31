@@ -1,0 +1,38 @@
+{
+  "id": "L000008",
+  "title": "仙台市天文台 惑星広場",
+  "region": "SENDAI　/　MIYAGI",
+  "lat": 38.256186,
+  "lon": 140.755065,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 353,
+  "pitch": 12,
+  "fov": 57,
+  "sites": [
+    ["仙台市天文台", 343, 19],
+    ["太陽望遠鏡観測室", 52, 10],
+    ["地球の軌道", 25, -3],
+    ["火星の軌道", 260, -5],
+    ["錦ケ丘の森", 214, 6]
+  ],
+  "building": {
+    "id": "B000024",
+    "name": "仙台市天文台",
+    "center": [23.45, -72.6],
+    "base": 0,
+    "height": 22.66,
+    "rotation": 0,
+    "previewAzimuth": 38,
+    "keywords": "Sendai Astronomical Observatory ひとみ望遠鏡 錦ケ丘 惑星広場"
+  },
+  "sources": [
+    [
+      "国土地理院・空中写真／標高タイル（加工）",
+      "https://maps.gsi.go.jp/#18/38.256186/140.755065/&base=seamlessphoto"
+    ],
+    ["© OpenStreetMap contributors", "https://www.openstreetmap.org/way/295951234"],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "time": 745
+}

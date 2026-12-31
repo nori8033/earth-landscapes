@@ -1,0 +1,22 @@
+{
+  "tag": "v0.9.4",
+  "archive": "regions-v0.9.4.zip",
+  "files": {
+    "asset/region/R000001/index/plateau.json": "174faf547fd16856c0b134790dde405eff9a17d96ee1385ad25acf810b4f5854",
+    "asset/region/R000001/index/plateau-usage.csv": "938c8c4f371a03375245baa3358689bcbf10e8ba422b5fcc6440287d76a908dd",
+    "asset/region/R000001/index/uses.json": "e6446f1769b7827fe9fa8639c156af62042c533a491e154c9be6e35e9a68dc19",
+    "asset/region/R000001/index/osm-use.json": "5e2cb8bc671d7b6f46063c5baf51f4a7edf8c215f0fb4df2fb328fa73df5c3ac",
+    "asset/region/R000001/city.bin": "0d5e2a8ae9604013e5444d281adb74203503a68a53715f03a8594219436ebaff",
+    "asset/region/R000001/extra.bin": "8dc1687ab4b61b862fedf10bfc18b3f340be5b001b3da57ea24c2b778d88b01e",
+    "asset/region/R000001/height.bin": "aab561967d82091743401cac24ceecb3a411c53ccebc99bf647190f1632ab8bc",
+    "asset/region/R000001/dem.bin": "a212bd901941b204ee1a6a8b37710bdfc0c270d180249b282e9f5abf3710ed56",
+    "asset/region/R000001/park.json": "3454ade8e10e0c0017db45a6b036ebfc9664595271135a696945b39a836c475a",
+    "asset/region/R000001/placements.json": "a0af9067c5eecc6ce3a10deae6c09818d5a51070473f93f815eb14d12b7968b5",
+    "asset/region/R000001/uses.json": "8a0db6acaf633fce3e47faee239197c2ca7a74a271d5637467b619db3365d44e",
+    "asset/landscape/JP/13101/L000001/lights.json": "20a389cd3dea69ab0454f4aa205cf83d86a42b2e8178a668605517f535940f8a",
+    "asset/landscape/JP/13101/L000001/far.bin": "1ee07096fb74c870c58d97445a9557fce4ac7ec2887db18add9bd6aed8a80ed2",
+    "asset/region/R000003/dem.bin": "5605235682b1b286ae41a58ecb9cdb1d62ba102f0fbb859d9900a85f6aa43bba",
+    "asset/region/R000003/streets.json": "77d6a280d93579af9cf8ac7364b3180d02e870a881210904908874feda841779",
+    "DATA.md": "3276f0971c0307766c3c15c656923dc9f2221e5701a6d5ff53860c058191d121"
+  }
+}

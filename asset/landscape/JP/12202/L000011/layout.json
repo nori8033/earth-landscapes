@@ -1,0 +1,38 @@
+{
+  "id": "L000011",
+  "title": "犬吠埼灯台・旧霧笛舎前",
+  "region": "CHOSHI　/　CHIBA",
+  "lat": 35.708182,
+  "lon": 140.868738,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 205,
+  "pitch": 15,
+  "fov": 63,
+  "time": 505,
+  "sites": [
+    ["犬吠埼灯台", 211.5, 36.5],
+    ["旧霧笛舎", 190.1, 9.8],
+    ["旧霧鐘", 259, 2],
+    ["君ヶ浜", 326, -2],
+    ["太平洋", 90, 0]
+  ],
+  "building": {
+    "id": "B000027",
+    "name": "犬吠埼灯台",
+    "center": [-18.43, 30.07],
+    "base": 0,
+    "height": 31.3,
+    "rotation": -69,
+    "previewAzimuth": -53,
+    "keywords": "銚子 千葉 犬吠崎 犬吠埼灯台 旧霧笛舎 Inubosaki Lighthouse Choshi"
+  },
+  "sources": [
+    [
+      "国土地理院 全国最新写真・地理院地図を参照、標高タイル（基盤地図情報 数値標高モデル）を加工",
+      "https://maps.gsi.go.jp/#18/35.70818/140.86874/&base=seamlessphoto"
+    ],
+    ["国土地理院 標高タイル DEM5A・DEM10B", "https://maps.gsi.go.jp/development/ichiran.html"],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

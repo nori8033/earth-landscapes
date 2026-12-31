@@ -1,0 +1,65 @@
+{
+  "id": "L000014",
+  "title": "ロシュナー天文台 観測棟前",
+  "region": "LAFAYETTE　/　CALIFORNIA",
+  "lat": 37.919296,
+  "lon": -122.153783,
+  "offset": -7,
+  "timeZone": "America/Los_Angeles",
+  "zone": "PDT",
+  "angle": 1,
+  "pitch": 15,
+  "fov": 57,
+  "time": 682,
+  "sites": [
+    [
+      "ロシュナー天文台",
+      5,
+      15
+    ],
+    [
+      "南観測棟",
+      248,
+      18
+    ],
+    [
+      "電波望遠鏡",
+      42,
+      8
+    ],
+    [
+      "オークの丘",
+      324,
+      6
+    ]
+  ],
+  "building": {
+    "id": "B000030",
+    "name": "ロシュナー天文台",
+    "center": [
+      -1.4,
+      -4.7
+    ],
+    "base": 0,
+    "height": 8.9,
+    "rotation": 0,
+    "previewAzimuth": 69,
+    "keywords": "Leuschner Observatory UC Berkeley Lafayette カリフォルニア大学バークレー校"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "Elevation Tiles / Mapzen",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "eye": [
+    4.45,
+    1.7,
+    0.18
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "L000024",
+  "title": "ウェストミンスター橋 南側歩道",
+  "region": "WESTMINSTER　/　LONDON",
+  "lat": 51.500759,
+  "lon": -0.12121,
+  "elevation": 9.6,
+  "offset": 1,
+  "timeZone": "Europe/London",
+  "zone": "BST",
+  "angle": 247,
+  "pitch": 5.2,
+  "fov": 46,
+  "time": 610,
+  "sites": [
+    [
+      "エリザベス塔（ビッグ・ベン）",
+      269.3,
+      12.3
+    ],
+    [
+      "ウェストミンスター宮殿",
+      233.3,
+      5.4
+    ],
+    [
+      "ヴィクトリア塔",
+      227.4,
+      10.7
+    ],
+    [
+      "ポートカリス・ハウス",
+      285.2,
+      4.6
+    ],
+    [
+      "ロンドン・アイ",
+      18.4,
+      10.8
+    ],
+    [
+      "カウンティ・ホール",
+      47.1,
+      8.3
+    ],
+    [
+      "ウェストミンスター橋",
+      262.3,
+      7.9
+    ],
+    [
+      "セント・トーマス病院",
+      135,
+      12
+    ],
+    [
+      "ハンガーフォード橋とゴールデン・ジュビリー橋",
+      359.4,
+      1.59
+    ],
+    [
+      "ランベス橋",
+      189.96,
+      -0.13
+    ]
+  ],
+  "building": {
+    "id": "B000049",
+    "name": "エリザベス塔（ビッグ・ベン）",
+    "center": [
+      -236,
+      3
+    ],
+    "base": -4.4,
+    "height": 96,
+    "rotation": -6.75,
+    "previewAzimuth": 123,
+    "anchor": [
+      6.6,
+      57.65,
+      0
+    ],
+    "keywords": "London Westminster Bridge Big Ben Elizabeth Tower Houses of Parliament 英国 ロンドン ウェストミンスター橋 ビッグベン 国会議事堂 テムズ川"
+  },
+  "models": [
+    {
+      "id": "B000059",
+      "name": "ウェストミンスター宮殿",
+      "center": [
+        -248.6,
+        143.5
+      ],
+      "base": -5.65,
+      "height": 106,
+      "rotation": -6.75,
+      "previewAzimuth": 103,
+      "anchor": [
+        49,
+        31,
+        0
+      ],
+      "keywords": "Palace of Westminster Victoria Tower Parliament 国会議事堂"
+    },
+    {
+      "id": "B000060",
+      "name": "ロンドン・アイ",
+      "center": [
+        101,
+        -304
+      ],
+      "base": -8.8,
+      "height": 135,
+      "rotation": 83,
+      "previewAzimuth": -149,
+      "anchor": [
+        0,
+        71.7,
+        0
+      ],
+      "keywords": "London Eye Millennium Wheel 観覧車"
+    },
+    {
+      "id": "B000061",
+      "name": "カウンティ・ホール",
+      "center": [
+        152,
+        -137
+      ],
+      "base": -4.8,
+      "height": 48.5,
+      "rotation": -8.8,
+      "previewAzimuth": -65,
+      "anchor": [
+        -4,
+        36,
+        0
+      ],
+      "keywords": "County Hall London Lambeth 旧ロンドン市庁舎"
+    },
+    {
+      "id": "B000062",
+      "name": "ポートカリス・ハウス",
+      "center": [
+        -251,
+        -65
+      ],
+      "base": -3.2,
+      "height": 40.12,
+      "rotation": -2.6,
+      "previewAzimuth": 47,
+      "anchor": [
+        39,
+        20,
+        0
+      ],
+      "keywords": "Portcullis House Westminster Station"
+    },
+    {
+      "id": "B000063",
+      "name": "ウェストミンスター橋",
+      "center": [
+        -39.7,
+        -10.7
+      ],
+      "base": -10.854,
+      "height": 17.65,
+      "rotation": -2.57,
+      "previewAzimuth": 34,
+      "anchor": [
+        19.35,
+        15.5,
+        12.68
+      ],
+      "keywords": "Westminster Bridge River Thames Lambeth テムズ川"
+    },
+    {
+      "id": "B000064",
+      "name": "ロンドン橋",
+      "center": [
+        2318,
+        -812
+      ],
+      "height": 17,
+      "base": -9.6,
+      "rotation": -15,
+      "previewAzimuth": 74,
+      "keywords": "London Bridge テムズ川 1973 Southwark City of London",
+      "catalogOnly": true
+    },
+    {
+      "id": "B000065",
+      "name": "ウォータールー橋",
+      "center": [
+        280,
+        -876
+      ],
+      "height": 22,
+      "base": -9.6,
+      "rotation": -62,
+      "previewAzimuth": 14,
+      "keywords": "Waterloo Bridge London Thames",
+      "catalogOnly": true
+    },
+    {
+      "id": "B000066",
+      "name": "ハンガーフォード橋とゴールデン・ジュビリー橋",
+      "center": [
+        62,
+        -605
+      ],
+      "height": 37,
+      "base": -8.8,
+      "rotation": -24.4,
+      "previewAzimuth": 18,
+      "anchor": [
+        -67.5,
+        33,
+        17
+      ],
+      "keywords": "Hungerford Bridge Golden Jubilee Footbridges Charing Cross"
+    }
+  ],
+  "sources": [
+    [
+      "Esri World Imagery（橋・両岸・街区配置）",
+      "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    ],
+    [
+      "Mapzen Elevation Tiles（両岸の標高）",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "L000017",
+  "title": "チチェン・イッツァ エル・カラコル",
+  "region": "CHICHÉN ITZÁ　/　YUCATÁN",
+  "lat": 20.679371,
+  "lon": -88.57132,
+  "zone": "CST",
+  "offset": -6,
+  "timeZone": "America/Merida",
+  "angle": 96,
+  "pitch": 7,
+  "fov": 41,
+  "time": 915,
+  "windows": false,
+  "sites": [
+    [
+      "エル・カラコル",
+      96,
+      15
+    ],
+    [
+      "ラ・イグレシア",
+      163,
+      3
+    ],
+    [
+      "オサリオ",
+      12,
+      2
+    ],
+    [
+      "赤い家",
+      342,
+      2
+    ]
+  ],
+  "building": {
+    "id": "B000033",
+    "name": "エル・カラコル",
+    "center": [
+      57,
+      -13
+    ],
+    "base": 0,
+    "height": 20.9,
+    "rotation": -115.6,
+    "previewAzimuth": 33,
+    "keywords": "Chichén Itzá El Caracol Maya Observatory メキシコ ユカタン マヤ 天文台"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/way/49475778"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "eye": [
+    -5.3,
+    1.7,
+    -19
+  ]
+}

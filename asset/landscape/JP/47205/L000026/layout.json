@@ -1,0 +1,172 @@
+{
+  "id": "L000026",
+  "title": "宜野湾市立体育館",
+  "region": "GINOWAN　/　OKINAWA",
+  "lat": 26.280421,
+  "lon": 127.736667,
+  "elevation": 3.8,
+  "zone": "JST",
+  "offset": 9,
+  "angle": 254,
+  "pitch": 6.6,
+  "fov": 49,
+  "time": 585,
+  "sites": [
+    [
+      "宜野湾市立体育館",
+      254,
+      12
+    ],
+    [
+      "宜野湾市立多目的運動場",
+      352,
+      8
+    ],
+    [
+      "ラグナガーデンホテル",
+      79,
+      11
+    ],
+    [
+      "歓海門",
+      164,
+      5
+    ],
+    [
+      "宜野湾海浜公園 中央広場の東屋",
+      83.3,
+      5
+    ],
+    [
+      "中央広場 北東の付属棟",
+      30,
+      4
+    ]
+  ],
+  "building": {
+    "id": "B000051",
+    "name": "宜野湾市立体育館",
+    "center": [
+      -76.35,
+      21.36
+    ],
+    "base": 0,
+    "height": 29.6,
+    "rotation": 105,
+    "previewAzimuth": 17,
+    "anchor": [
+      0,
+      10,
+      39.6
+    ],
+    "keywords": "Ginowan City Gymnasium 宜野湾海浜公園 AECアリーナぎのわん"
+  },
+  "models": [
+    {
+      "id": "B000067",
+      "name": "宜野湾市立多目的運動場",
+      "center": [
+        -17,
+        -85
+      ],
+      "base": 0,
+      "height": 17.75,
+      "rotation": 31,
+      "previewAzimuth": 17,
+      "anchor": [
+        0,
+        7.2,
+        35
+      ],
+      "keywords": "ユニオンですからドーム宜野湾 Ginowan indoor practice field"
+    },
+    {
+      "id": "B000075",
+      "name": "歓海門",
+      "center": [
+        24.6,
+        89
+      ],
+      "base": 0,
+      "height": 8.36,
+      "rotation": -168,
+      "previewAzimuth": 22,
+      "anchor": [
+        0,
+        6.27,
+        0
+      ],
+      "keywords": "Kankaimon Ginowan Seaside Park"
+    },
+    {
+      "id": "B000076",
+      "name": "ラグナガーデンホテル",
+      "center": [
+        146,
+        -23
+      ],
+      "base": 0,
+      "height": 47,
+      "rotation": -77,
+      "previewAzimuth": 22,
+      "anchor": [
+        0,
+        35,
+        12
+      ],
+      "keywords": "Laguna Garden Hotel 沖縄"
+    },
+    {
+      "id": "B000077",
+      "name": "宜野湾海浜公園 中央広場の東屋",
+      "center": [
+        21.4,
+        -2.5
+      ],
+      "base": 0,
+      "height": 4.8,
+      "rotation": -78,
+      "previewAzimuth": 22,
+      "anchor": [
+        0,
+        4,
+        0
+      ],
+      "keywords": "Ginowan pavilion 休憩所"
+    },
+    {
+      "id": "B000082",
+      "name": "中央広場 北東の付属棟",
+      "center": [
+        13.1,
+        -22.7
+      ],
+      "base": 0,
+      "height": 5.24,
+      "rotation": -78,
+      "previewAzimuth": 46,
+      "anchor": [
+        0,
+        3,
+        4
+      ],
+      "keywords": "宜野湾海浜公園"
+    }
+  ],
+  "sources": [
+    ["Yuji Syuku（SIL OFL 1.1）", "https://github.com/google/fonts/tree/main/ofl/yujisyuku"],
+    [
+      "国土地理院／地理院地図（空中写真を参考に配置を推定）",
+      "https://maps.gsi.go.jp/#18/26.280409/127.736643/&base=seamlessphoto"
+    ],
+    [
+      "Esri World Imagery／施設配置の照合",
+      "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+    ],
+    [
+      "Noto Sans CJK JP（SIL OFL 1.1）／切文字",
+      "https://github.com/notofonts/noto-cjk"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

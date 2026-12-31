@@ -1,0 +1,107 @@
+name: Build landscape site
+on:
+  workflow_call:
+    inputs:
+      preview:
+        type: boolean
+        required: true
+      release-tag:
+        type: string
+        default: ''
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      groups: ${{ steps.plan.outputs.groups }}
+      restored: ${{ steps.restore.outputs.cache-matched-key }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/prepare
+        with:
+          release-tag: ${{ inputs.release-tag }}
+      - id: restore
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: asset/landscape/**/view/
+          key: view-packs-v1-${{ github.sha }}
+          restore-keys: view-packs-v1-
+      - name: Recover from a successful main preview if the cache expired
+        if: steps.restore.outputs.cache-matched-key == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 ci/recover.py
+      - id: plan
+        env:
+          BAKE_STAGE: ${{ runner.temp }}/verified
+        run: node bake/view.mjs --plan
+      - if: steps.plan.outputs.groups == '[]'
+        uses: ./.github/actions/finish
+        with:
+          preview: ${{ inputs.preview }}
+          restored: ${{ steps.restore.outputs.cache-matched-key }}
+      - if: steps.plan.outputs.groups != '[]' && steps.plan.outputs.reused != '0'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: view-part-reused
+          path: ${{ runner.temp }}/verified
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+  bake:
+    needs: plan
+    if: needs.plan.outputs.groups != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      max-parallel: 8
+      fail-fast: false
+      matrix:
+        sites: ${{ fromJSON(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/prepare
+        with:
+          release-tag: ${{ inputs.release-tag }}
+      - name: Bake assigned sites
+        env:
+          BAKE_SITES: ${{ matrix.sites }}
+          BAKE_STAGE: ${{ runner.temp }}/verified
+        run: node bake/view.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: view-part-${{ strategy.job-index }}
+          path: ${{ runner.temp }}/verified
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+          overwrite: true
+
+  assemble:
+    needs: [plan, bake]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/prepare
+        with:
+          release-tag: ${{ inputs.release-tag }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: view-part-*
+          merge-multiple: true
+      - uses: ./.github/actions/finish
+        with:
+          preview: ${{ inputs.preview }}
+          restored: ${{ needs.plan.outputs.restored }}

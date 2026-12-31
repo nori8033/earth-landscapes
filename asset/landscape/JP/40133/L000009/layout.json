@@ -1,0 +1,38 @@
+{
+  "id": "L000009",
+  "title": "福岡市科学館・六本松駅前",
+  "region": "ROPPONMATSU　/　FUKUOKA",
+  "lat": 33.577708,
+  "lon": 130.377157,
+  "offset": 9,
+  "zone": "JST",
+  "eye": [5.795, 1.7, 0.089],
+  "angle": 115,
+  "time": 905,
+  "pitch": 14,
+  "fov": 57,
+  "sites": [
+    ["福岡市科学館", 120, 23],
+    ["六本松駅 3番出口", 181, 3],
+    ["MJR六本松", 190, 23],
+    ["福岡高等裁判所", 151, 7],
+    ["六本松駅 2番出口", 48, 2]
+  ],
+  "building": {
+    "id": "B000025",
+    "name": "福岡市科学館（六本松421）",
+    "center": [94.59, 22.85],
+    "base": 0.13,
+    "height": 47.4,
+    "rotation": 26,
+    "previewAzimuth": 225,
+    "keywords": "六本松421 科学館 プラネタリウム 福岡市中央区 Ropponmatsu 421 Fukuoka City Science Museum"
+  },
+  "sources": [
+    [
+      "国土地理院 地理院地図・空中写真・標高タイル（DEM5A）を加工",
+      "https://maps.gsi.go.jp/#18/33.577709/130.377095/&base=seamlessphoto"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

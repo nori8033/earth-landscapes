@@ -1,0 +1,34 @@
+{
+  "id": "L000021",
+  "title": "パロマー天文台",
+  "region": "PALOMAR MOUNTAIN　/　CALIFORNIA",
+  "lat": 33.3565861,
+  "lon": -116.8645278,
+  "offset": -7,
+  "timeZone": "America/Los_Angeles",
+  "zone": "PDT",
+  "angle": 225,
+  "pitch": 27,
+  "fov": 72,
+  "time": 590,
+  "sites": [
+    ["ヘール望遠鏡ドーム", 224.8, 27],
+    ["見学者入口", 220, 6, 26],
+    ["遊歩道", 3, 3, 68]
+  ],
+  "building": {
+    "id": "B000037",
+    "name": "ヘール望遠鏡ドーム",
+    "center": [-33.72, 33.95],
+    "base": 0,
+    "height": 42.3,
+    "rotation": 130.5,
+    "previewAzimuth": 28,
+    "keywords": "パロマー天文台 Palomar Observatory 200-inch Hale Telescope Caltech カリフォルニア工科大学"
+  },
+  "sources": [
+    ["Esri World Imagery", "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"],
+    ["USGS 3DEP, 1/3 arc second, n34w117", "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n34w117/USGS_13_n34w117.tif"],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

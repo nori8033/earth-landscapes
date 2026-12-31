@@ -1,0 +1,6 @@
+{
+  "id": "L000003", "title": "Yerkes天文台 南庭", "region": "WILLIAMS BAY　/　WISCONSIN",
+  "lat": 42.56976, "lon": -88.55634, "zone": "CDT", "offset": -5,"timeZone": "America/Chicago",
+  "angle": 8, "pitch": 9, "fov": 66,
+  "sites": [["40インチ屈折望遠鏡", 338, 24], ["南玄関", 15, 12], ["南東ドーム", 44, 19], ["芝生と木立", 180, 4]]
+}

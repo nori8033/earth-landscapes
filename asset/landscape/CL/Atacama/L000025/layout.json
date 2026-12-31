@@ -1,0 +1,42 @@
+{
+  "id": "L000025",
+  "title": "アルマ望遠鏡・チャナントール高原",
+  "region": "CHAJNANTOR　/　ATACAMA",
+  "lat": -23.0301302,
+  "lon": -67.7559035,
+  "elevation": 5036,
+  "groundSurfaces": ["c1ae92", "ccbda5", "b6947e", "c6a68e", "b9967e", "a5836d"],
+  "offset": -4,
+  "timeZone": "America/Santiago",
+  "zone": "CLT",
+  "angle": 21,
+  "pitch": 9,
+  "fov": 40,
+  "time": 938,
+  "sites": [
+    ["アルマ望遠鏡 12mアンテナ", 10.3, 13, 36],
+    ["アタカマコンパクトアレイ", 23.6, 1.1, 12],
+    ["トコ山", 345.8, 3.35, 22]
+  ],
+  "building": {
+    "id": "B000050",
+    "name": "アルマ望遠鏡 12mアンテナ",
+    "center": [5.5, -30.23],
+    "base": 0.19,
+    "height": 14.23,
+    "rotation": -33,
+    "previewAzimuth": 28,
+    "keywords": "ALMA チリ アタカマ砂漠 チャナントール高原 電波望遠鏡 ALMA建設予定地 Roberta Atacama Large Millimeter/submillimeter Array Chile"
+  },
+  "sources": [
+    [
+      "Google Maps・観測点とアンテナ配置の参照（移設により変動）",
+      "https://www.google.com/maps/@-23.0301302,-67.7559035,17z/data=!3m1!1e3"
+    ],
+    [
+      "NASA SRTM・AWS Terrain Tiles（Mapzen）標高値を抽出・簡略化",
+      "https://registry.opendata.aws/terrain-tiles/"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

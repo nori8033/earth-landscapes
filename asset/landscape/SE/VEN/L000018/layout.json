@@ -1,0 +1,60 @@
+{
+  "id": "L000018",
+  "title": "ウラニボリ 天文台跡",
+  "region": "VEN　/　SKÅNE",
+  "lat": 55.907868,
+  "lon": 12.696951,
+  "offset": 2,
+  "timeZone": "Europe/Stockholm",
+  "zone": "CEST",
+  "angle": 282,
+  "pitch": 4,
+  "fov": 54,
+  "time": 901,
+  "sites": [
+    [
+      "ウラニボリ跡",
+      271,
+      -2
+    ],
+    [
+      "ティコ・ブラーエ博物館",
+      301,
+      9
+    ],
+    [
+      "復元庭園",
+      55,
+      0
+    ],
+    [
+      "ティコ・ブラーエ像",
+      336,
+      1
+    ]
+  ],
+  "building": {
+    "id": "B000034",
+    "name": "ウラニボリ跡の生垣と基壇",
+    "center": [
+      -20,
+      1
+    ],
+    "base": 0,
+    "height": 1.02,
+    "rotation": 0,
+    "previewAzimuth": 65,
+    "keywords": "Uraniborg Ven Tycho Brahe ヴェン島 ティコ・ブラーエ"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "地形・Mapzen Elevation Tiles",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

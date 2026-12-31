@@ -1,0 +1,36 @@
+{
+  "id": "L000006",
+  "title": "大阪市立科学館前・中之島",
+  "region": "NAKANOSHIMA　/　OSAKA",
+  "lat": 34.69167,
+  "lon": 135.49141,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 159.98,
+  "pitch": 21.5,
+  "time": 657,
+  "fov": 75,
+  "sites": [
+    ["大阪市立科学館", 159.98, 16],
+    ["国立国際美術館", 79, 14],
+    ["大阪中之島美術館", 359, 18],
+    ["関電ビルディング", 43, 36],
+    ["中之島クロス", 298, 26],
+    ["N4タワー", 255, 30]
+  ],
+  "building": {
+    "id": "B000022",
+    "name": "大阪市立科学館",
+    "center": [16, 44],
+    "base": 0,
+    "height": 40.5,
+    "rotation": 31,
+    "previewAzimuth": 163,
+    "keywords": "Osaka Science Museum 中之島 プラネタリウム"
+  },
+  "sources": [
+    ["国土地理院 空中写真", "https://maps.gsi.go.jp/#18/34.69167/135.49141/"],
+    ["© OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

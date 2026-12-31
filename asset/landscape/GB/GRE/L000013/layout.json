@@ -1,0 +1,80 @@
+{
+  "id": "L000013",
+  "title": "グリニッジ天文台 ウルフ広場",
+  "region": "GREENWICH　/　LONDON",
+  "lat": 51.477964,
+  "lon": -0.000734,
+  "offset": 1,
+  "timeZone": "Europe/London",
+  "zone": "BST",
+  "angle": 244,
+  "pitch": 10,
+  "fov": 48,
+  "time": 558,
+  "sites": [
+    [
+      "グリニッジ天文台",
+      225.8,
+      19.5
+    ],
+    [
+      "フラムスティード・ハウス",
+      271.9,
+      10.4
+    ],
+    [
+      "ウルフ将軍像",
+      197.9,
+      18.3
+    ],
+    [
+      "クイーンズ・ハウス",
+      329.5,
+      -3.7
+    ],
+    [
+      "カナリー・ワーフ",
+      336.5,
+      2.5
+    ],
+    [
+      "ミレニアム・ドーム",
+      6,
+      0.6
+    ],
+    [
+      "シティ・オブ・ロンドン",
+      305.1,
+      1.1
+    ]
+  ],
+  "building": {
+    "id": "B000029",
+    "name": "グリニッジ天文台",
+    "center": [
+      -61,
+      10
+    ],
+    "base": 0,
+    "height": 22.18,
+    "rotation": 0,
+    "previewAzimuth": 135,
+    "anchor": [
+      32.6,
+      17,
+      17.6
+    ],
+    "keywords": "Royal Observatory Greenwich Flamsteed House London 英国 イギリス ロンドン 本初子午線 大赤道儀棟 時報球"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors（建物・園路）",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "Mapzen Elevation Tiles（標高）",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

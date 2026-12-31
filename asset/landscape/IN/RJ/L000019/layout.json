@@ -1,0 +1,65 @@
+{
+  "id": "L000019",
+  "title": "ジャンタル・マンタル 大日時計前",
+  "region": "JAIPUR　/　RAJASTHAN",
+  "lat": 26.92475,
+  "lon": 75.82455,
+  "offset": 5.5,
+  "timeZone": "Asia/Kolkata",
+  "zone": "IST",
+  "angle": 128,
+  "pitch": 14,
+  "fov": 54,
+  "time": 567,
+  "sites": [
+    [
+      "ヴリハット・サムラート・ヤントラ",
+      105,
+      29
+    ],
+    [
+      "ジャイ・プラカーシュ・ヤントラ",
+      275,
+      -3
+    ],
+    [
+      "ラーシ・ヴァラヤ・ヤントラ",
+      211,
+      3
+    ],
+    [
+      "チャンドラ・マハル",
+      337,
+      5
+    ],
+    [
+      "小日時計",
+      300,
+      3
+    ]
+  ],
+  "building": {
+    "id": "B000035",
+    "name": "ヴリハット・サムラート・ヤントラ",
+    "center": [
+      34,
+      30
+    ],
+    "base": 0,
+    "height": 27.3,
+    "rotation": 0,
+    "previewAzimuth": -55,
+    "keywords": "ジャンタル・マンタル ジャイプル 大日時計 Jaipur Jantar Mantar Vrihat Samrat Yantra sundial"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "Mapzen Elevation Tiles",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

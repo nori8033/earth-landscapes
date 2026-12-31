@@ -1,0 +1,79 @@
+{
+  "id": "L000007",
+  "title": "札幌市青少年科学館前",
+  "region": "SAPPORO　/　HOKKAIDO",
+  "lat": 43.036312,
+  "lon": 141.472985,
+  "zone": "JST",
+  "offset": 9,
+  "angle": 245,
+  "pitch": 4,
+  "fov": 56,
+  "sites": [
+    [
+      "札幌市青少年科学館",
+      245,
+      14
+    ],
+    [
+      "日時計",
+      235.66,
+      1.56
+    ],
+    [
+      "サンピアザ水族館",
+      305.5,
+      11.84
+    ],
+    [
+      "新札幌駅方面",
+      349.94,
+      3.39
+    ],
+    [
+      "ホテルエミシア札幌",
+      3.45,
+      15.13
+    ],
+    [
+      "プレミストタワー新さっぽろ",
+      49.9,
+      15.99
+    ],
+    [
+      "厚別区役所",
+      93.94,
+      4.19
+    ],
+    [
+      "地下鉄新さっぽろ駅",
+      129.18,
+      2.99
+    ]
+  ],
+  "building": {
+    "id": "B000023",
+    "name": "札幌市青少年科学館",
+    "center": [
+      -62.35,
+      22.46
+    ],
+    "base": 0,
+    "height": 22,
+    "rotation": 115,
+    "previewAzimuth": 21,
+    "keywords": "新さっぽろ 厚別区 科学館公園 Sapporo Science Center"
+  },
+  "sources": [
+    [
+      "地理院地図・空中写真",
+      "https://maps.gsi.go.jp/#17/43.03631/141.47299/&base=seamlessphoto"
+    ],
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "winter": true
+}

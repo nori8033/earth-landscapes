@@ -1,0 +1,7987 @@
+[
+  {
+    "id": "L000001",
+    "name": "科学技術館 屋上",
+    "keywords": "Kitanomaru Science Museum 北の丸公園 千代田区",
+    "path": "asset/landscape/JP/13101/L000001",
+    "plateau": {
+      "buildingID": "13101-bldg-6748",
+      "gml_id": "bldg_051c4801-8160-43b5-bec1-b08f027cc43c",
+      "source": "13101_bldg_lod2_no_texture_data345.b3dm",
+      "year": 2025
+    },
+    "region": "R000001"
+  },
+  {
+    "id": "B000001",
+    "name": "東京タワー",
+    "keywords": "Tokyo Tower 日本電波塔 港区",
+    "path": "asset/building/JP/13103/B000001",
+    "plateau": {
+      "buildingID": "13103-bldg-6915",
+      "gml_id": "bldg_7aff4a51-be8b-405b-abe4-ac489697cbc8",
+      "source": "13103_bldg_lod2_no_texture_data248.b3dm",
+      "year": 2025
+    }
+  },
+  {
+    "id": "B000002",
+    "name": "東京スカイツリー",
+    "keywords": "Tokyo Skytree 墨田区",
+    "path": "asset/building/JP/13107/B000002",
+    "plateau": {
+      "buildingID": "13107-bldg-50205",
+      "gml_id": "bldg_58ab8c46-8369-49c4-86cf-6912bbc4efe1",
+      "source": "13107_bldg_lod2_no_texture_data131.b3dm",
+      "year": 2025
+    }
+  },
+  {
+    "id": "B000003",
+    "name": "九段会館テラス",
+    "keywords": "Kudan Kaikan Terrace 千代田区",
+    "path": "asset/building/JP/13101/B000003",
+    "plateau": {
+      "buildingID": "13101-bldg-7695",
+      "gml_id": "bldg_9e18d22c-18d0-43d1-9998-425bc632da4a",
+      "source": "13101_bldg_lod2_no_texture_data315.b3dm",
+      "year": 2025
+    }
+  },
+  {
+    "id": "L000002",
+    "name": "東京駅 丸の内駅前広場",
+    "keywords": "MARUNOUCHI　/　TOKYO 東京駅 Marunouchi Tokyo Station",
+    "path": "asset/landscape/JP/13101/L000002",
+    "location": "35.68166° N　139.76494° E　JST",
+    "region": "R000001"
+  },
+  {
+    "id": "L000003",
+    "name": "Yerkes天文台 南庭",
+    "keywords": "WILLIAMS BAY　/　WISCONSIN ヤーキス天文台 Yerkes Observatory",
+    "path": "asset/landscape/US/WI/L000003",
+    "location": "42.56976° N　88.55634° W　CDT",
+    "region": "R000002"
+  },
+  {
+    "id": "B000004",
+    "name": "東京駅 丸の内駅舎",
+    "keywords": "Tokyo Station 赤レンガ 北ドーム 南ドーム",
+    "path": "asset/building/JP/13101/B000004",
+    "landscape": "L000002"
+  },
+  {
+    "id": "B000005",
+    "name": "Yerkes天文台",
+    "keywords": "ヤーキス天文台 Yerkes Observatory Wisconsin",
+    "path": "asset/building/US/WI/B000005",
+    "landscape": "L000003"
+  },
+  {
+    "id": "B000006",
+    "name": "丸ビル",
+    "keywords": "丸の内ビルディング Marunouchi Building",
+    "path": "asset/building/JP/13101/B000006",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1194",
+      "gml_id": "bldg_a98349a1-56c0-4ec4-b22c-abe49301bd04"
+    },
+    "center": [
+      94,
+      78
+    ],
+    "height": 179,
+    "sourceCenter": [
+      971.6,
+      -1164.8
+    ]
+  },
+  {
+    "id": "B000007",
+    "name": "新丸ビル",
+    "keywords": "新丸の内ビルディング Shin Marunouchi",
+    "path": "asset/building/JP/13101/B000007",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3114",
+      "gml_id": "bldg_104b6adf-6a30-41d4-9bdc-dc866513368e"
+    },
+    "center": [
+      -82,
+      85
+    ],
+    "height": 201,
+    "sourceCenter": [
+      1016.0,
+      -994.8
+    ]
+  },
+  {
+    "id": "B000008",
+    "name": "JPタワー・KITTE",
+    "keywords": "キッテ 東京中央郵便局 JP Tower",
+    "path": "asset/building/JP/13101/B000008",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2287",
+      "gml_id": "bldg_f0028aa3-e666-4608-8b70-4e981a45d6b5"
+    },
+    "center": [
+      205,
+      -54
+    ],
+    "height": 200,
+    "sourceCenter": [
+      1064.3,
+      -1305.7
+    ]
+  },
+  {
+    "id": "B000009",
+    "name": "三菱ビル",
+    "keywords": "三菱ビルヂング Mitsubishi Building",
+    "path": "asset/building/JP/13101/B000009",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1849",
+      "gml_id": "bldg_eb2fe2f2-0646-41bd-9e20-6eaa630860ca"
+    },
+    "center": [
+      220,
+      58
+    ],
+    "height": 70,
+    "sourceCenter": [
+      953.2,
+      -1292.5
+    ]
+  },
+  {
+    "id": "B000010",
+    "name": "日本生命丸の内ビル",
+    "keywords": "丸の内オアゾ Nissay OAZO",
+    "path": "asset/building/JP/13101/B000010",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-4002",
+      "gml_id": "bldg_df8321c4-9ace-487f-9610-841f61b3d2b0"
+    },
+    "center": [
+      -182,
+      -24
+    ],
+    "height": 164,
+    "sourceCenter": [
+      1152.5,
+      -932.5
+    ]
+  },
+  {
+    "id": "B000011",
+    "name": "丸の内オアゾ・丸ノ内ホテル",
+    "keywords": "丸の内オアゾ OAZO 丸善 Marunouchi Hotel",
+    "path": "asset/building/JP/13101/B000011",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1753",
+      "gml_id": "bldg_6653a54f-6ae8-4fd7-91bc-5130fb086008"
+    },
+    "center": [
+      -234,
+      -71
+    ],
+    "height": 92,
+    "sourceCenter": [
+      1214.8,
+      -896.0
+    ]
+  },
+  {
+    "id": "B000012",
+    "name": "日本工業倶楽部会館",
+    "keywords": "Industry Club of Japan",
+    "path": "asset/building/JP/13101/B000012",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1336",
+      "gml_id": "bldg_f3aeec04-0e48-41fa-a01e-ff6613d29879"
+    },
+    "center": [
+      -196,
+      88
+    ],
+    "height": 25,
+    "sourceCenter": [
+      1049.4,
+      -885.5
+    ],
+    "anchor": [
+      -7,
+      18,
+      24
+    ]
+  },
+  {
+    "id": "B000013",
+    "name": "丸の内北口ビル",
+    "keywords": "丸の内オアゾ OAZO Marunouchi Kitaguchi",
+    "path": "asset/building/JP/13101/B000013",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1415",
+      "gml_id": "bldg_8b3c0aee-c23f-43bc-9022-f9a4f7724e42"
+    },
+    "center": [
+      -297,
+      -94
+    ],
+    "height": 154,
+    "sourceCenter": [
+      1252.1,
+      -843.0
+    ]
+  },
+  {
+    "id": "B000014",
+    "name": "丸の内センタービル",
+    "keywords": "丸の内オアゾ OAZO Marunouchi Center",
+    "path": "asset/building/JP/13101/B000014",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-703",
+      "gml_id": "bldg_b4bc92ce-65d1-4697-8d87-368cacf1af2b"
+    },
+    "center": [
+      -274,
+      -3
+    ],
+    "height": 89,
+    "sourceCenter": [
+      1157.8,
+      -838.6
+    ]
+  },
+  {
+    "id": "B000015",
+    "name": "グラントウキョウ サウスタワー",
+    "keywords": "GranTokyo South Tower 八重洲 リクルート",
+    "path": "asset/building/JP/13101/B000015",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3560",
+      "gml_id": "bldg_cbea6733-379b-4490-b641-a1e68192107d"
+    },
+    "center": [
+      254,
+      -311
+    ],
+    "height": 205,
+    "sourceCenter": [
+      1295.1,
+      -1434.0
+    ],
+    "previewAzimuth": 205
+  },
+  {
+    "id": "B000016",
+    "name": "グラントウキョウ ノースタワー",
+    "keywords": "GranTokyo North Tower 八重洲 大丸東京店",
+    "path": "asset/building/JP/13101/B000016",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1343",
+      "gml_id": "bldg_b5b4d7d4-a078-4ca9-8ec3-87e5bdc63cde"
+    },
+    "center": [
+      -112,
+      -352
+    ],
+    "height": 205,
+    "sourceCenter": [
+      1444.1,
+      -1112.3
+    ],
+    "previewAzimuth": 201
+  },
+  {
+    "id": "B000017",
+    "name": "パシフィックセンチュリープレイス丸の内",
+    "keywords": "Pacific Century Place Marunouchi PCP 八重洲 フォーシーズンズホテル丸の内 東京 Four Seasons",
+    "path": "asset/building/JP/13101/B000017",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3119",
+      "gml_id": "bldg_bc46f2e2-968d-4614-9785-e517e38e57af"
+    },
+    "center": [
+      335,
+      -293
+    ],
+    "height": 150.6,
+    "sourceCenter": [
+      1254.6,
+      -1506.0
+    ],
+    "previewAzimuth": 145
+  },
+  {
+    "id": "B000018",
+    "name": "鉄鋼ビルディング",
+    "keywords": "Tekko Building 鉄鋼ビル 本館 南館 八重洲",
+    "path": "asset/building/JP/13101/B000018",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-514",
+      "gml_id": "bldg_b3f4c119-7707-45c7-8e97-e49844071eed"
+    },
+    "center": [
+      -284,
+      -412
+    ],
+    "height": 131.4,
+    "sourceCenter": [
+      1536.2,
+      -976.6
+    ],
+    "previewAzimuth": 160
+  },
+  {
+    "id": "L000004",
+    "name": "明石市立天文科学館 日時計広場",
+    "region": "R000003",
+    "keywords": "兵庫県 明石 Akashi 子午線 展望 テラス",
+    "location": "34.64941° N　135.00145° E　JST",
+    "path": "asset/landscape/JP/28203/L000004"
+  },
+  {
+    "id": "B000019",
+    "name": "明石市立天文科学館",
+    "keywords": "Akashi Municipal Planetarium 時計塔 ドーム 子午線",
+    "path": "asset/building/JP/28203/B000019",
+    "landscape": "L000004",
+    "center": [
+      0,
+      0
+    ],
+    "height": 54,
+    "rotation": -16.7,
+    "previewAzimuth": 12,
+    "base": 13.7,
+    "anchor": [
+      -18,
+      41,
+      -2.8
+    ]
+  },
+  {
+    "id": "B000020",
+    "name": "明石海峡大橋",
+    "keywords": "Akashi Kaikyo Bridge 淡路島 舞子 パールブリッジ",
+    "path": "asset/building/JP/28203/B000020",
+    "landscape": "L000004",
+    "center": [
+      1786,
+      3625
+    ],
+    "height": 298.3,
+    "rotation": 54.5,
+    "previewAzimuth": 54,
+    "base": 0,
+    "anchor": [
+      995.5,
+      246,
+      -18
+    ]
+  },
+  {
+    "id": "L000005",
+    "name": "名古屋市科学館前・白川公園",
+    "keywords": "NAGOYA　/　AICHI 名古屋 白川公園 伏見 プラネタリウム Nagoya City Science Museum",
+    "location": "35.164328° N　136.899993° E　JST",
+    "path": "asset/landscape/JP/23106/L000005",
+    "region": "R000004"
+  },
+  {
+    "id": "B000021",
+    "name": "名古屋市科学館",
+    "center": [
+      9.693,
+      -84.265
+    ],
+    "base": -0.8,
+    "height": 50.2,
+    "rotation": 5,
+    "previewAzimuth": 14,
+    "keywords": "名古屋 白川公園 伏見 プラネタリウム Nagoya City Science Museum",
+    "path": "asset/building/JP/23106/B000021",
+    "landscape": "L000005"
+  },
+  {
+    "id": "L000006",
+    "name": "大阪市立科学館前・中之島",
+    "keywords": "NAKANOSHIMA　/　OSAKA Osaka Science Museum 中之島 プラネタリウム",
+    "location": "34.69167° N　135.49141° E　JST",
+    "path": "asset/landscape/JP/27127/L000006",
+    "region": "R000005"
+  },
+  {
+    "id": "B000022",
+    "name": "大阪市立科学館",
+    "center": [
+      16,
+      44
+    ],
+    "base": 0,
+    "height": 40.5,
+    "rotation": 31,
+    "previewAzimuth": 163,
+    "keywords": "Osaka Science Museum 中之島 プラネタリウム",
+    "path": "asset/building/JP/27127/B000022",
+    "landscape": "L000006"
+  },
+  {
+    "id": "L000007",
+    "name": "札幌市青少年科学館前",
+    "keywords": "SAPPORO　/　HOKKAIDO 新さっぽろ 厚別区 科学館公園 Sapporo Science Center",
+    "location": "43.036312° N　141.472985° E　JST",
+    "path": "asset/landscape/JP/01108/L000007",
+    "region": "R000006"
+  },
+  {
+    "id": "B000023",
+    "name": "札幌市青少年科学館",
+    "center": [
+      -62.35,
+      22.46
+    ],
+    "base": 0,
+    "height": 22,
+    "rotation": 115,
+    "previewAzimuth": 21,
+    "keywords": "新さっぽろ 厚別区 科学館公園 Sapporo Science Center",
+    "path": "asset/building/JP/01108/B000023",
+    "landscape": "L000007"
+  },
+  {
+    "id": "L000008",
+    "name": "仙台市天文台 惑星広場",
+    "keywords": "SENDAI　/　MIYAGI Sendai Astronomical Observatory ひとみ望遠鏡 錦ケ丘 惑星広場",
+    "location": "38.256186° N　140.755065° E　JST",
+    "path": "asset/landscape/JP/04101/L000008",
+    "region": "R000007"
+  },
+  {
+    "id": "B000024",
+    "name": "仙台市天文台",
+    "center": [
+      23.45,
+      -72.6
+    ],
+    "base": 0,
+    "height": 22.66,
+    "rotation": 0,
+    "previewAzimuth": 38,
+    "keywords": "Sendai Astronomical Observatory ひとみ望遠鏡 錦ケ丘 惑星広場",
+    "path": "asset/building/JP/04101/B000024",
+    "landscape": "L000008"
+  },
+  {
+    "id": "L000009",
+    "name": "福岡市科学館・六本松駅前",
+    "keywords": "ROPPONMATSU　/　FUKUOKA 六本松421 科学館 プラネタリウム 福岡市中央区 Ropponmatsu 421 Fukuoka City Science Museum",
+    "location": "33.577708° N　130.377157° E　JST",
+    "path": "asset/landscape/JP/40133/L000009",
+    "region": "R000008"
+  },
+  {
+    "id": "B000025",
+    "name": "福岡市科学館（六本松421）",
+    "center": [
+      94.59,
+      22.85
+    ],
+    "base": 0.13,
+    "height": 47.4,
+    "rotation": 26,
+    "previewAzimuth": 225,
+    "keywords": "六本松421 科学館 プラネタリウム 福岡市中央区 Ropponmatsu 421 Fukuoka City Science Museum",
+    "path": "asset/building/JP/40133/B000025",
+    "landscape": "L000009"
+  },
+  {
+    "id": "L000010",
+    "name": "石垣島天文台 南側の芝生",
+    "keywords": "ISHIGAKI　/　OKINAWA 国立天文台 むりかぶし望遠鏡 石垣市 前勢岳 八重山 Ishigakijima Astronomical Observatory",
+    "location": "24.373154° N　124.139324° E　JST",
+    "path": "asset/landscape/JP/47207/L000010",
+    "region": "R000009"
+  },
+  {
+    "id": "B000026",
+    "name": "石垣島天文台",
+    "center": [
+      -3.6,
+      -24.1
+    ],
+    "base": -0.32,
+    "height": 12.55,
+    "rotation": 0,
+    "previewAzimuth": 48,
+    "keywords": "国立天文台 むりかぶし望遠鏡 石垣市 前勢岳 八重山 Ishigakijima Astronomical Observatory",
+    "path": "asset/building/JP/47207/B000026",
+    "landscape": "L000010"
+  },
+  {
+    "id": "L000011",
+    "name": "犬吠埼灯台・旧霧笛舎前",
+    "keywords": "CHOSHI　/　CHIBA 銚子 千葉 犬吠崎 犬吠埼灯台 旧霧笛舎 Inubosaki Lighthouse Choshi",
+    "location": "35.708182° N　140.868738° E　JST",
+    "path": "asset/landscape/JP/12202/L000011",
+    "region": "R000010"
+  },
+  {
+    "id": "B000027",
+    "name": "犬吠埼灯台",
+    "center": [
+      -18.43,
+      30.07
+    ],
+    "base": 0,
+    "height": 31.3,
+    "rotation": -69,
+    "previewAzimuth": -53,
+    "keywords": "銚子 千葉 犬吠崎 犬吠埼灯台 旧霧笛舎 Inubosaki Lighthouse Choshi",
+    "path": "asset/building/JP/12202/B000027",
+    "landscape": "L000011"
+  },
+  {
+    "id": "L000012",
+    "name": "シドニー・オペラハウス 大階段上",
+    "keywords": "SYDNEY　/　NEW SOUTH WALES Sydney Opera House Bennelong Point Circular Quay オーストラリア シドニー ハーバーブリッジ",
+    "location": "33.857731° S　151.214428° E　AEST",
+    "path": "asset/landscape/AU/NSW/L000012",
+    "region": "R000011"
+  },
+  {
+    "id": "B000028",
+    "name": "シドニー・オペラハウス",
+    "center": [
+      56.827,
+      -130.563
+    ],
+    "base": 0,
+    "height": 63.4,
+    "rotation": -13,
+    "previewAzimuth": -58,
+    "keywords": "Sydney Opera House Bennelong Point Circular Quay オーストラリア シドニー ハーバーブリッジ",
+    "path": "asset/building/AU/NSW/B000028",
+    "landscape": "L000012"
+  },
+  {
+    "id": "L000013",
+    "name": "グリニッジ天文台 ウルフ広場",
+    "keywords": "GREENWICH　/　LONDON Royal Observatory Greenwich Flamsteed House London 英国 イギリス ロンドン 本初子午線 大赤道儀棟 時報球",
+    "location": "51.477964° N　0.000734° W　BST",
+    "path": "asset/landscape/GB/GRE/L000013",
+    "region": "R000012"
+  },
+  {
+    "id": "B000029",
+    "name": "グリニッジ天文台",
+    "center": [
+      -61,
+      10
+    ],
+    "base": 0,
+    "height": 22.18,
+    "rotation": 0,
+    "previewAzimuth": 135,
+    "anchor": [
+      32.6,
+      17,
+      17.6
+    ],
+    "keywords": "Royal Observatory Greenwich Flamsteed House London 英国 イギリス ロンドン 本初子午線 大赤道儀棟 時報球",
+    "path": "asset/building/GB/GRE/B000029",
+    "landscape": "L000013"
+  },
+  {
+    "id": "L000014",
+    "name": "ロシュナー天文台 観測棟前",
+    "keywords": "LAFAYETTE　/　CALIFORNIA Leuschner Observatory UC Berkeley Lafayette カリフォルニア大学バークレー校",
+    "location": "37.919296° N　122.153783° W　PDT",
+    "path": "asset/landscape/US/CA/L000014",
+    "region": "R000013"
+  },
+  {
+    "id": "B000030",
+    "name": "ロシュナー天文台",
+    "center": [
+      -1.4,
+      -4.7
+    ],
+    "base": 0,
+    "height": 8.9,
+    "rotation": 0,
+    "previewAzimuth": 69,
+    "keywords": "Leuschner Observatory UC Berkeley Lafayette カリフォルニア大学バークレー校",
+    "path": "asset/building/US/CA/B000030",
+    "landscape": "L000014"
+  },
+  {
+    "id": "L000015",
+    "name": "ストーンヘンジ 南西の草地",
+    "keywords": "STONEHENGE　/　WILTSHIRE Stonehenge Wiltshire Amesbury England ストーンサークル 巨石群 イギリス 英国",
+    "location": "51.178652° N　1.826587° W　BST",
+    "path": "asset/landscape/GB/WIL/L000015",
+    "region": "R000014"
+  },
+  {
+    "id": "B000031",
+    "name": "ストーンヘンジ",
+    "center": [
+      26,
+      -22
+    ],
+    "base": 0,
+    "height": 7.35,
+    "rotation": 0,
+    "previewAzimuth": -42,
+    "keywords": "Stonehenge Wiltshire Amesbury England ストーンサークル 巨石群 イギリス 英国",
+    "anchor": [
+      -7.2,
+      4,
+      4.2
+    ],
+    "path": "asset/building/GB/WIL/B000031",
+    "landscape": "L000015"
+  },
+  {
+    "id": "L000016",
+    "name": "キトラ古墳 墳丘前",
+    "keywords": "ASUKA　/　NARA Kitora Kofun 明日香 飛鳥 二段築成円墳",
+    "location": "34.45098° N　135.805235° E　JST",
+    "path": "asset/landscape/JP/29402/L000016",
+    "region": "R000015"
+  },
+  {
+    "id": "B000032",
+    "name": "キトラ古墳",
+    "center": [
+      3,
+      -24
+    ],
+    "base": 5.5,
+    "height": 3.3,
+    "rotation": 0,
+    "previewAzimuth": 16,
+    "keywords": "Kitora Kofun 明日香 飛鳥 二段築成円墳",
+    "path": "asset/building/JP/29402/B000032",
+    "landscape": "L000016"
+  },
+  {
+    "id": "L000017",
+    "name": "チチェン・イッツァ エル・カラコル",
+    "keywords": "CHICHÉN ITZÁ　/　YUCATÁN Chichén Itzá El Caracol Maya Observatory メキシコ ユカタン マヤ 天文台",
+    "location": "20.679371° N　88.57132° W　CST",
+    "path": "asset/landscape/MX/YUC/L000017",
+    "region": "R000016"
+  },
+  {
+    "id": "B000033",
+    "name": "エル・カラコル",
+    "center": [
+      57,
+      -13
+    ],
+    "base": 0,
+    "height": 20.9,
+    "rotation": -115.6,
+    "previewAzimuth": 33,
+    "keywords": "Chichén Itzá El Caracol Maya Observatory メキシコ ユカタン マヤ 天文台",
+    "path": "asset/building/MX/YUC/B000033",
+    "landscape": "L000017"
+  },
+  {
+    "id": "L000018",
+    "name": "ウラニボリ 天文台跡",
+    "keywords": "VEN　/　SKÅNE Uraniborg Ven Tycho Brahe ヴェン島 ティコ・ブラーエ",
+    "location": "55.907868° N　12.696951° E　CEST",
+    "path": "asset/landscape/SE/VEN/L000018",
+    "region": "R000017"
+  },
+  {
+    "id": "B000034",
+    "name": "ウラニボリ跡の生垣と基壇",
+    "center": [
+      -20,
+      1
+    ],
+    "base": 0,
+    "height": 1.02,
+    "rotation": 0,
+    "previewAzimuth": 65,
+    "keywords": "Uraniborg Ven Tycho Brahe ヴェン島 ティコ・ブラーエ",
+    "path": "asset/building/SE/VEN/B000034",
+    "landscape": "L000018"
+  },
+  {
+    "id": "L000019",
+    "name": "ジャンタル・マンタル 大日時計前",
+    "keywords": "JAIPUR　/　RAJASTHAN ジャンタル・マンタル ジャイプル 大日時計 Jaipur Jantar Mantar Vrihat Samrat Yantra sundial",
+    "location": "26.92475° N　75.82455° E　IST",
+    "path": "asset/landscape/IN/RJ/L000019",
+    "region": "R000018"
+  },
+  {
+    "id": "B000035",
+    "name": "ヴリハット・サムラート・ヤントラ",
+    "center": [
+      34,
+      30
+    ],
+    "base": 0,
+    "height": 27.3,
+    "rotation": 0,
+    "previewAzimuth": -55,
+    "keywords": "ジャンタル・マンタル ジャイプル 大日時計 Jaipur Jantar Mantar Vrihat Samrat Yantra sundial",
+    "path": "asset/building/IN/RJ/B000035",
+    "landscape": "L000019"
+  },
+  {
+    "id": "L000020",
+    "name": "国立天文台 三鷹キャンパス",
+    "keywords": "MITAKA　/　TOKYO 国立天文台 三鷹キャンパス 65cm屈折望遠鏡 NAOJ Mitaka Observatory History Museum Large Equatorial Room",
+    "location": "35.674294° N　139.537042° E　JST",
+    "path": "asset/landscape/JP/13204/L000020",
+    "region": "R000019"
+  },
+  {
+    "id": "B000036",
+    "name": "天文台歴史館（大赤道儀室）",
+    "center": [
+      -27.3,
+      1.36
+    ],
+    "base": 0,
+    "height": 19.5,
+    "rotation": 90,
+    "previewAzimuth": 27,
+    "keywords": "国立天文台 三鷹キャンパス 65cm屈折望遠鏡 NAOJ Mitaka Observatory History Museum Large Equatorial Room",
+    "path": "asset/building/JP/13204/B000036",
+    "landscape": "L000020"
+  },
+  {
+    "id": "L000021",
+    "name": "パロマー天文台",
+    "keywords": "PALOMAR MOUNTAIN　/　CALIFORNIA パロマー天文台 Palomar Observatory 200-inch Hale Telescope Caltech カリフォルニア工科大学",
+    "location": "33.3565861° N　116.8645278° W　PDT",
+    "path": "asset/landscape/US/CA/L000021",
+    "region": "R000020"
+  },
+  {
+    "id": "B000037",
+    "name": "ヘール望遠鏡ドーム",
+    "center": [
+      -33.72,
+      33.95
+    ],
+    "base": 0,
+    "height": 42.3,
+    "rotation": 130.5,
+    "previewAzimuth": 28,
+    "keywords": "パロマー天文台 Palomar Observatory 200-inch Hale Telescope Caltech カリフォルニア工科大学",
+    "path": "asset/building/US/CA/B000037",
+    "landscape": "L000021"
+  },
+  {
+    "id": "L000022",
+    "name": "野辺山宇宙電波観測所",
+    "keywords": "NOBEYAMA　/　NAGANO 国立天文台 長野県 南牧村 野辺山宇宙電波観測所 Nobeyama 45-m Radio Telescope NAOJ",
+    "location": "35.9439862° N　138.4719962° E　JST",
+    "path": "asset/landscape/JP/20305/L000022",
+    "region": "R000021"
+  },
+  {
+    "id": "B000038",
+    "name": "野辺山45m電波望遠鏡",
+    "center": [
+      45,
+      -56.6
+    ],
+    "base": 1.62,
+    "height": 50.2,
+    "rotation": -73,
+    "previewAzimuth": -37,
+    "keywords": "国立天文台 長野県 南牧村 野辺山宇宙電波観測所 Nobeyama 45-m Radio Telescope NAOJ",
+    "path": "asset/building/JP/20305/B000038",
+    "landscape": "L000022"
+  },
+  {
+    "id": "B000039",
+    "name": "ハーバーブリッジ",
+    "center": [
+      -350.173,
+      -668.563
+    ],
+    "base": 0,
+    "height": 146,
+    "rotation": 62,
+    "previewAzimuth": 8,
+    "anchor": [
+      0,
+      119,
+      20
+    ],
+    "keywords": "Sydney Harbour Bridge Bradfield Highway",
+    "landscape": "L000012",
+    "path": "asset/building/AU/NSW/B000039"
+  },
+  {
+    "id": "B000040",
+    "name": "サーキュラー・キー",
+    "center": [
+      -339.173,
+      270.437
+    ],
+    "base": 0,
+    "height": 13,
+    "rotation": 0,
+    "previewAzimuth": 152,
+    "anchor": [
+      0,
+      3.51,
+      -42
+    ],
+    "keywords": "Circular Quay Wharves Sydney 埠頭 桟橋",
+    "landscape": "L000012",
+    "path": "asset/building/AU/NSW/B000040"
+  },
+  {
+    "id": "B000041",
+    "name": "千代田区役所",
+    "keywords": "九段第3合同庁舎 千代田図書館 Chiyoda City Office",
+    "path": "asset/building/JP/13101/B000041",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7646",
+      "gml_id": "bldg_274c2940-4f2b-41ea-a5b7-e0d6a485ff28"
+    },
+    "center": [
+      -1003.7,
+      1385.14
+    ],
+    "height": 149.96,
+    "facadeHeight": 104.26,
+    "sourceCenter": [
+      50.0,
+      271.2
+    ],
+    "previewAzimuth": 28,
+    "rotation": -26.1,
+    "groundElevation": 3.75
+  },
+  {
+    "id": "B000042",
+    "name": "九段坂病院",
+    "keywords": "かがやきプラザ KKR Kudanzaka Hospital",
+    "path": "asset/building/JP/13101/B000042",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7600",
+      "gml_id": "bldg_68d2fa04-f6ce-468e-920d-bdc441190fc5"
+    },
+    "center": [
+      -941.64,
+      1511.08
+    ],
+    "height": 64.1,
+    "sourceCenter": [
+      -92.8,
+      252.9
+    ],
+    "previewAzimuth": 28,
+    "rotation": -35.9,
+    "groundElevation": 5.375
+  },
+  {
+    "id": "B000043",
+    "name": "千代田会館ビル",
+    "keywords": "千代田会館 CBC 中部日本放送 Chiyoda Kaikan",
+    "path": "asset/building/JP/13101/B000043",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7520",
+      "gml_id": "bldg_78cded2b-da0b-4c99-802b-ffddc69ca594"
+    },
+    "center": [
+      -936.71,
+      1450.58
+    ],
+    "height": 48.75,
+    "sourceCenter": [
+      -23.4,
+      222.8
+    ],
+    "previewAzimuth": 28,
+    "rotation": -26.5,
+    "groundElevation": 4.875
+  },
+  {
+    "id": "B000044",
+    "name": "三井物産ビル",
+    "keywords": "Otemachi One 大手町 Mitsui & Co.",
+    "path": "asset/building/JP/13101/B000044",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2858",
+      "gml_id": "bldg_884a45d1-dbd4-405f-9cdf-b7e04ad964f5"
+    },
+    "center": [
+      -474.75,
+      399.24
+    ],
+    "height": 158,
+    "sourceCenter": [
+      865.0,
+      -537.8
+    ],
+    "previewAzimuth": 28,
+    "rotation": -12.5,
+    "groundElevation": 3.75
+  },
+  {
+    "id": "B000045",
+    "name": "大手門タワー・ENEOSビル",
+    "keywords": "大手町ホトリア 大手門タワー JX Otemon Tower",
+    "path": "asset/building/JP/13101/B000045",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-822",
+      "gml_id": "bldg_768ebcc0-2ca0-4148-a614-00d29b3449db"
+    },
+    "center": [
+      -394.5,
+      400.32
+    ],
+    "height": 114.86,
+    "sourceCenter": [
+      809.1,
+      -603.3
+    ],
+    "previewAzimuth": 28,
+    "rotation": -12.5,
+    "groundElevation": 4
+  },
+  {
+    "id": "B000046",
+    "name": "パレスホテル東京",
+    "keywords": "Palace Hotel Tokyo 丸の内 和田倉濠",
+    "path": "asset/building/JP/13101/B000046",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3631",
+      "gml_id": "bldg_94b304c9-867e-4a83-8f39-11bd5dbf993e"
+    },
+    "center": [
+      -208.62,
+      413.34
+    ],
+    "height": 115,
+    "sourceCenter": [
+      741.4,
+      -776.9
+    ],
+    "previewAzimuth": 28,
+    "rotation": -9,
+    "groundElevation": 4.25
+  },
+  {
+    "id": "B000047",
+    "name": "パレスビル",
+    "keywords": "Palace Building パレスタワー 丸の内",
+    "path": "asset/building/JP/13101/B000047",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3837",
+      "gml_id": "bldg_70f3937a-6456-4e18-a5dd-75f41784a0a3"
+    },
+    "center": [
+      -273.65,
+      406.67
+    ],
+    "height": 114.9,
+    "sourceCenter": [
+      767.1,
+      -716.8
+    ],
+    "previewAzimuth": 28,
+    "rotation": -9.7,
+    "groundElevation": 4.25
+  },
+  {
+    "id": "L000025",
+    "name": "アルマ望遠鏡・チャナントール高原",
+    "keywords": "CHAJNANTOR　/　ATACAMA ALMA チリ アタカマ砂漠 チャナントール高原 電波望遠鏡 ALMA建設予定地 Roberta Atacama Large Millimeter/submillimeter Array Chile",
+    "location": "23.0301302° S　67.7559035° W　CLT",
+    "path": "asset/landscape/CL/Atacama/L000025",
+    "region": "R000024"
+  },
+  {
+    "id": "B000050",
+    "name": "アルマ望遠鏡 12mアンテナ",
+    "center": [
+      5.5,
+      -30.23
+    ],
+    "base": 0.19,
+    "height": 14.23,
+    "rotation": -33,
+    "previewAzimuth": 28,
+    "keywords": "ALMA チリ アタカマ砂漠 チャナントール高原 電波望遠鏡 ALMA建設予定地 Roberta Atacama Large Millimeter/submillimeter Array Chile",
+    "path": "asset/building/CL/Atacama/B000050",
+    "landscape": "L000025"
+  },
+  {
+    "id": "L000024",
+    "name": "ウェストミンスター橋 南側歩道",
+    "keywords": "WESTMINSTER　/　LONDON London Westminster Bridge Big Ben Elizabeth Tower Houses of Parliament 英国 ロンドン ウェストミンスター橋 ビッグベン 国会議事堂 テムズ川",
+    "location": "51.500759° N　0.12121° W　BST",
+    "path": "asset/landscape/GB/Westminster/L000024",
+    "region": "R000023"
+  },
+  {
+    "id": "B000049",
+    "name": "エリザベス塔（ビッグ・ベン）",
+    "center": [
+      -236,
+      3
+    ],
+    "base": -4.4,
+    "height": 96,
+    "rotation": -6.75,
+    "previewAzimuth": 123,
+    "anchor": [
+      6.6,
+      57.65,
+      0
+    ],
+    "keywords": "London Westminster Bridge Big Ben Elizabeth Tower Houses of Parliament 英国 ロンドン ウェストミンスター橋 ビッグベン 国会議事堂 テムズ川",
+    "path": "asset/building/GB/Westminster/B000049",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000059",
+    "name": "ウェストミンスター宮殿",
+    "center": [
+      -248.6,
+      143.5
+    ],
+    "base": -5.65,
+    "height": 106,
+    "rotation": -6.75,
+    "previewAzimuth": 103,
+    "anchor": [
+      49,
+      31,
+      0
+    ],
+    "keywords": "Palace of Westminster Victoria Tower Parliament 国会議事堂",
+    "path": "asset/building/GB/Westminster/B000059",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000060",
+    "name": "ロンドン・アイ",
+    "center": [
+      101,
+      -304
+    ],
+    "base": -8.8,
+    "height": 135,
+    "rotation": 83,
+    "previewAzimuth": -149,
+    "anchor": [
+      0,
+      71.7,
+      0
+    ],
+    "keywords": "London Eye Millennium Wheel 観覧車",
+    "path": "asset/building/GB/Westminster/B000060",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000061",
+    "name": "カウンティ・ホール",
+    "center": [
+      152,
+      -137
+    ],
+    "base": -4.8,
+    "height": 48.5,
+    "rotation": -8.8,
+    "previewAzimuth": -65,
+    "anchor": [
+      -4,
+      36,
+      0
+    ],
+    "keywords": "County Hall London Lambeth 旧ロンドン市庁舎",
+    "path": "asset/building/GB/Westminster/B000061",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000062",
+    "name": "ポートカリス・ハウス",
+    "center": [
+      -251,
+      -65
+    ],
+    "base": -3.2,
+    "height": 40.12,
+    "rotation": -2.6,
+    "previewAzimuth": 47,
+    "anchor": [
+      39,
+      20,
+      0
+    ],
+    "keywords": "Portcullis House Westminster Station",
+    "path": "asset/building/GB/Westminster/B000062",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000063",
+    "name": "ウェストミンスター橋",
+    "center": [
+      -39.7,
+      -10.7
+    ],
+    "base": -10.854,
+    "height": 17.65,
+    "rotation": -2.57,
+    "previewAzimuth": 34,
+    "anchor": [
+      19.35,
+      15.5,
+      12.68
+    ],
+    "keywords": "Westminster Bridge River Thames Lambeth テムズ川",
+    "path": "asset/building/GB/Westminster/B000063",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000064",
+    "name": "ロンドン橋",
+    "center": [
+      2318,
+      -812
+    ],
+    "height": 17,
+    "base": -9.6,
+    "rotation": -15,
+    "previewAzimuth": 74,
+    "keywords": "London Bridge テムズ川 1973 Southwark City of London",
+    "catalogOnly": true,
+    "path": "asset/building/GB/Westminster/B000064",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000065",
+    "name": "ウォータールー橋",
+    "center": [
+      280,
+      -876
+    ],
+    "height": 22,
+    "base": -9.6,
+    "rotation": -62,
+    "previewAzimuth": 14,
+    "keywords": "Waterloo Bridge London Thames",
+    "catalogOnly": true,
+    "path": "asset/building/GB/Westminster/B000065",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000066",
+    "name": "ハンガーフォード橋とゴールデン・ジュビリー橋",
+    "center": [
+      62,
+      -605
+    ],
+    "height": 37,
+    "base": -8.8,
+    "rotation": -24.4,
+    "previewAzimuth": 18,
+    "anchor": [
+      -67.5,
+      33,
+      17
+    ],
+    "keywords": "Hungerford Bridge Golden Jubilee Footbridges Charing Cross",
+    "path": "asset/building/GB/Westminster/B000066",
+    "landscape": "L000024"
+  },
+  {
+    "id": "B000069",
+    "name": "サピアタワー",
+    "keywords": "Sapia Tower 東京駅 日本橋口",
+    "path": "asset/building/JP/13101/B000069",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3170",
+      "gml_id": "bldg_cf4452eb-fce8-43bc-a075-25406ed1b7d1"
+    },
+    "center": [
+      -315.48,
+      -247.38
+    ],
+    "height": 166.1,
+    "sourceCenter": [
+      1404.4,
+      -869.9
+    ],
+    "rotation": -17,
+    "groundElevation": 3,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "B000070",
+    "name": "丸の内トラストタワー本館",
+    "keywords": "Marunouchi Trust Tower Main シャングリ・ラ 東京",
+    "path": "asset/building/JP/13101/B000070",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2356",
+      "gml_id": "bldg_69c213d2-4c13-46ee-8e04-cee5404a11b1"
+    },
+    "center": [
+      -202.05,
+      -350.78
+    ],
+    "height": 178,
+    "sourceCenter": [
+      1468.5,
+      -1007.3
+    ],
+    "rotation": -16.75,
+    "groundElevation": 3.625,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "B000071",
+    "name": "旧朝日生命大手町ビル",
+    "keywords": "Asahi Life Otemachi Building 旧本社",
+    "path": "asset/building/JP/13101/B000071",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1538",
+      "gml_id": "bldg_810ee053-dfb6-427e-abba-c34dc7de5f1a"
+    },
+    "center": [
+      -403.34,
+      -249.17
+    ],
+    "height": 119,
+    "sourceCenter": [
+      1429.9,
+      -787.5
+    ],
+    "rotation": -16,
+    "groundElevation": 3.375,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "L000027",
+    "name": "かわべ天文公園 コスモポート屋上",
+    "keywords": "HIDAKAGAWA　/　WAKAYAMA かわべ天文台 日高川町 和歌山県 観星塔 Kawabe Observatory",
+    "location": "33.89425° N　135.21695° E　JST",
+    "path": "asset/landscape/JP/30392/L000027",
+    "region": "R000026"
+  },
+  {
+    "id": "B000052",
+    "name": "かわべ天文公園 観星塔",
+    "center": [
+      50.4,
+      -56.7
+    ],
+    "height": 15.2,
+    "base": 0.6,
+    "rotation": 0,
+    "previewAzimuth": -32,
+    "keywords": "かわべ天文台 日高川町 和歌山県 観星塔 Kawabe Observatory",
+    "path": "asset/building/JP/30392/B000052",
+    "landscape": "L000027"
+  },
+  {
+    "id": "B000068",
+    "name": "天文施設・コスモポート",
+    "center": [
+      -3,
+      -26.5
+    ],
+    "base": -7.4,
+    "height": 16,
+    "rotation": 0,
+    "previewAzimuth": -65,
+    "keywords": "かわべ天文公園 宿泊棟 コスモポート プラネタリウム 和歌山県",
+    "path": "asset/building/JP/30392/B000068",
+    "landscape": "L000027"
+  },
+  {
+    "id": "L000026",
+    "name": "宜野湾市立体育館",
+    "keywords": "GINOWAN　/　OKINAWA Ginowan City Gymnasium 宜野湾海浜公園 AECアリーナぎのわん",
+    "location": "26.280421° N　127.736667° E　JST",
+    "path": "asset/landscape/JP/47205/L000026",
+    "region": "R000025"
+  },
+  {
+    "id": "B000051",
+    "name": "宜野湾市立体育館",
+    "center": [
+      -76.35,
+      21.36
+    ],
+    "base": 0,
+    "height": 29.6,
+    "rotation": 105,
+    "previewAzimuth": 17,
+    "anchor": [
+      0,
+      10,
+      39.6
+    ],
+    "keywords": "Ginowan City Gymnasium 宜野湾海浜公園 AECアリーナぎのわん",
+    "path": "asset/building/JP/47205/B000051",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000067",
+    "name": "宜野湾市立多目的運動場",
+    "center": [
+      -17,
+      -85
+    ],
+    "base": 0,
+    "height": 17.75,
+    "rotation": 31,
+    "previewAzimuth": 17,
+    "anchor": [
+      0,
+      7.2,
+      35
+    ],
+    "keywords": "ユニオンですからドーム宜野湾 Ginowan indoor practice field",
+    "path": "asset/building/JP/47205/B000067",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000075",
+    "name": "歓海門",
+    "center": [
+      24.6,
+      89
+    ],
+    "base": 0,
+    "height": 8.36,
+    "rotation": -168,
+    "previewAzimuth": 22,
+    "anchor": [
+      0,
+      6.27,
+      0
+    ],
+    "keywords": "Kankaimon Ginowan Seaside Park",
+    "path": "asset/building/JP/47205/B000075",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000076",
+    "name": "ラグナガーデンホテル",
+    "center": [
+      146,
+      -23
+    ],
+    "base": 0,
+    "height": 47,
+    "rotation": -77,
+    "previewAzimuth": 22,
+    "anchor": [
+      0,
+      35,
+      12
+    ],
+    "keywords": "Laguna Garden Hotel 沖縄",
+    "path": "asset/building/JP/47205/B000076",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000077",
+    "name": "宜野湾海浜公園 中央広場の東屋",
+    "center": [
+      21.4,
+      -2.5
+    ],
+    "base": 0,
+    "height": 4.8,
+    "rotation": -78,
+    "previewAzimuth": 22,
+    "anchor": [
+      0,
+      4,
+      0
+    ],
+    "keywords": "Ginowan pavilion 休憩所",
+    "path": "asset/building/JP/47205/B000077",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000082",
+    "name": "中央広場 北東の付属棟",
+    "center": [
+      13.1,
+      -22.7
+    ],
+    "base": 0,
+    "height": 5.24,
+    "rotation": -78,
+    "previewAzimuth": 46,
+    "anchor": [
+      0,
+      3,
+      4
+    ],
+    "keywords": "宜野湾海浜公園",
+    "path": "asset/building/JP/47205/B000082",
+    "landscape": "L000026"
+  },
+  {
+    "id": "B000078",
+    "name": "丸の内パークビルディング",
+    "keywords": "Marunouchi Park Building 丸の内パークビル",
+    "path": "asset/building/JP/13101/B000078",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2340",
+      "gml_id": "bldg_66be0e64-a0f8-4974-9b90-cd0da900205d"
+    },
+    "center": [
+      330.06,
+      71.06
+    ],
+    "height": 170,
+    "sourceCenter": [
+      908.2,
+      -1393.1
+    ],
+    "rotation": -17,
+    "groundElevation": 3.6,
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000079",
+    "name": "東京ビル TOKIA",
+    "keywords": "Tokyo Building トキア 東京ビルディング",
+    "path": "asset/building/JP/13101/B000079",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3556",
+      "gml_id": "bldg_5d5dd52d-bfdd-4bb6-9cbf-f865fb6946fb"
+    },
+    "center": [
+      328.5,
+      -105.46
+    ],
+    "height": 164.1,
+    "sourceCenter": [
+      1076.7,
+      -1443.7
+    ],
+    "rotation": -17,
+    "groundElevation": 3.5,
+    "previewAzimuth": -58,
+    "anchor": [
+      5,
+      133,
+      -52
+    ]
+  },
+  {
+    "id": "B000080",
+    "name": "東京ミッドタウン八重洲 八重洲セントラルタワー",
+    "keywords": "Tokyo Midtown Yaesu ブルガリホテル東京",
+    "path": "asset/building/JP/13102/B000080",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13102-bldg-3742",
+      "gml_id": "bldg_25d370de-2c35-457b-b756-3444a3d02eb3"
+    },
+    "center": [
+      162.2,
+      -444.34
+    ],
+    "height": 240,
+    "sourceCenter": [
+      1450.4,
+      -1386.3
+    ],
+    "rotation": -17,
+    "groundElevation": 3.2,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "B000081",
+    "name": "丸の内トラストタワーN館",
+    "keywords": "Marunouchi Trust Tower North",
+    "path": "asset/building/JP/13101/B000081",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1033",
+      "gml_id": "bldg_3ed88f4f-503b-46a4-9392-a31d01af5992"
+    },
+    "center": [
+      -297.99,
+      -364.89
+    ],
+    "height": 99.6,
+    "sourceCenter": [
+      1510.8,
+      -923.1
+    ],
+    "rotation": -17,
+    "groundElevation": 3.2,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "L000023",
+    "name": "ミレニアム・パーク　クラウド・ゲート前",
+    "keywords": "CHICAGO　/　ILLINOIS Chicago Millennium Park Cloud Gate The Bean Anish Kapoor シカゴ ミレニアムパーク ビーン アニッシュ・カプーア",
+    "location": "41.8827° N　87.62306° W　CDT",
+    "path": "asset/landscape/US/Chicago/L000023",
+    "region": "R000022"
+  },
+  {
+    "id": "B000048",
+    "name": "クラウド・ゲート",
+    "center": [
+      -22.4,
+      0
+    ],
+    "base": 0.81,
+    "height": 10.06,
+    "rotation": 0,
+    "previewAzimuth": 90,
+    "keywords": "Chicago Millennium Park Cloud Gate The Bean Anish Kapoor シカゴ ミレニアムパーク ビーン アニッシュ・カプーア",
+    "path": "asset/building/US/Chicago/B000048",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000170",
+    "name": "シックス・ノース・ミシガン",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -160.4,
+      40
+    ],
+    "base": 0,
+    "height": 80,
+    "rotation": 0,
+    "anchor": [
+      0,
+      65.6,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000170",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000171",
+    "name": "ミシガン通り 20番地",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -160.4,
+      -29
+    ],
+    "base": 0,
+    "height": 88,
+    "rotation": 0,
+    "anchor": [
+      0,
+      72.2,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000171",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000172",
+    "name": "ピッツフィールド・ビル",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -217.4,
+      -29
+    ],
+    "base": 0,
+    "height": 165,
+    "rotation": 0,
+    "anchor": [
+      0,
+      135.3,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000172",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000173",
+    "name": "ミシガン通り 中央低層棟",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -160.4,
+      5.5
+    ],
+    "base": 0,
+    "height": 31,
+    "rotation": 0,
+    "anchor": [
+      0,
+      25.4,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000173",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000174",
+    "name": "ミシガン通り 北側街区",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -160.4,
+      -57
+    ],
+    "base": 0,
+    "height": 58,
+    "rotation": 0,
+    "anchor": [
+      0,
+      47.6,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000174",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000175",
+    "name": "シカゴ文化センター",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -159.4,
+      -137
+    ],
+    "base": 0,
+    "height": 26,
+    "rotation": 0,
+    "anchor": [
+      0,
+      21.3,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000175",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000176",
+    "name": "ヘリテージ・アット・ミレニアムパーク",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -207.4,
+      -132
+    ],
+    "base": 0,
+    "height": 188,
+    "rotation": 0,
+    "anchor": [
+      0,
+      154.2,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000176",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000177",
+    "name": "ウィロビー・タワー",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -160.4,
+      85
+    ],
+    "base": 0,
+    "height": 130,
+    "rotation": 0,
+    "anchor": [
+      0,
+      106.6,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000177",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000178",
+    "name": "シカゴ・アスレチック・アソシエーション",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -161.4,
+      116
+    ],
+    "base": 0,
+    "height": 45,
+    "rotation": 0,
+    "anchor": [
+      0,
+      36.9,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000178",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000179",
+    "name": "レガシー・タワー",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -217.4,
+      136
+    ],
+    "base": 0,
+    "height": 257,
+    "rotation": 0,
+    "anchor": [
+      0,
+      210.7,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000179",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000180",
+    "name": "ミシガン通り 南街区北棟",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -166.4,
+      152
+    ],
+    "base": 0,
+    "height": 52,
+    "rotation": 0,
+    "anchor": [
+      0,
+      42.6,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000180",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000181",
+    "name": "ミシガン通り 南街区中央棟",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -162.4,
+      202
+    ],
+    "base": 0,
+    "height": 64,
+    "rotation": 0,
+    "anchor": [
+      0,
+      52.5,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000181",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000182",
+    "name": "ミシガン通り 美術館前北棟",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -158.4,
+      257
+    ],
+    "base": 0,
+    "height": 66,
+    "rotation": 0,
+    "anchor": [
+      0,
+      54.1,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000182",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000183",
+    "name": "ミシガン通り 美術館前南棟",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -159.4,
+      315
+    ],
+    "base": 0,
+    "height": 82,
+    "rotation": 0,
+    "anchor": [
+      0,
+      67.2,
+      0
+    ],
+    "previewAzimuth": 64,
+    "path": "asset/building/US/Chicago/B000183",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000184",
+    "name": "クレイン・コミュニケーションズ・ビル",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -144.4,
+      -300
+    ],
+    "base": 0,
+    "height": 177,
+    "rotation": 0,
+    "anchor": [
+      0,
+      145.1,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000184",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000185",
+    "name": "ワン・プルデンシャル・プラザ",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -20.4,
+      -244
+    ],
+    "base": 0,
+    "height": 277,
+    "rotation": 0,
+    "anchor": [
+      0,
+      158,
+      20
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000185",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000186",
+    "name": "ツー・プルデンシャル・プラザ",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      33.6,
+      -302
+    ],
+    "base": 0,
+    "height": 303,
+    "rotation": 0,
+    "anchor": [
+      0,
+      245,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000186",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000187",
+    "name": "AONセンター",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      138.6,
+      -287
+    ],
+    "base": 0,
+    "height": 341,
+    "rotation": 0,
+    "anchor": [
+      0,
+      279.6,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000187",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000188",
+    "name": "ブルークロス・ブルーシールド・タワー",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      238.6,
+      -280
+    ],
+    "base": 0,
+    "height": 240,
+    "rotation": 0,
+    "anchor": [
+      0,
+      196.8,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000188",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000189",
+    "name": "ジェイ・プリツカー・パビリオン",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      101.6,
+      0
+    ],
+    "base": 0,
+    "height": 39,
+    "rotation": 0,
+    "anchor": [
+      -3,
+      21,
+      -87
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000189",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000190",
+    "name": "ニコルズ・ブリッジウェイ",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      45.6,
+      170
+    ],
+    "base": 0,
+    "height": 11,
+    "rotation": 0,
+    "anchor": [
+      0,
+      5,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000190",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000191",
+    "name": "シカゴ美術館 本館北面",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      -31.4,
+      272
+    ],
+    "base": 0,
+    "height": 15,
+    "rotation": 0,
+    "anchor": [
+      0,
+      12.3,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000191",
+    "landscape": "L000023"
+  },
+  {
+    "id": "B000192",
+    "name": "シカゴ美術館 モダン・ウィング",
+    "keywords": "Chicago Millennium Park",
+    "center": [
+      105.6,
+      280
+    ],
+    "base": 0,
+    "height": 19,
+    "rotation": 0,
+    "anchor": [
+      0,
+      15.6,
+      0
+    ],
+    "previewAzimuth": 23,
+    "path": "asset/building/US/Chicago/B000192",
+    "landscape": "L000023"
+  },
+  {
+    "id": "L000029",
+    "name": "アピセ・関 屋上",
+    "keywords": "SEKI　/　GIFU アピセ 関市 岐阜県 平和通 Apise Seki APS",
+    "location": "35.484711° N　136.911648° E　JST",
+    "path": "asset/landscape/JP/21205/L000029",
+    "region": "R000028"
+  },
+  {
+    "id": "B000054",
+    "name": "アピセ・関",
+    "center": [
+      -11.18,
+      2.43
+    ],
+    "base": -10.275,
+    "height": 10.49,
+    "rotation": 4,
+    "previewAzimuth": -24,
+    "keywords": "アピセ 関市 岐阜県 平和通 Apise Seki APS",
+    "path": "asset/building/JP/21205/B000054",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000073",
+    "name": "アピセ・関 南東隣の建物",
+    "center": [
+      18.3,
+      18.9
+    ],
+    "base": -10.275,
+    "height": 7.94,
+    "rotation": 5,
+    "previewAzimuth": -134,
+    "keywords": "関市 平和通 アピセ・関 隣棟 Seki",
+    "path": "asset/building/JP/21205/B000073",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000090",
+    "name": "平和通・北庭の切妻屋根",
+    "center": [
+      11.8,
+      -38.3
+    ],
+    "base": -10.275,
+    "height": 8.07,
+    "rotation": -7,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北庭の切妻屋根 Seki",
+    "path": "asset/building/JP/21205/B000090",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000091",
+    "name": "平和通・北東角の寄棟住宅",
+    "center": [
+      30.8,
+      -30.8
+    ],
+    "base": -10.275,
+    "height": 8.45,
+    "rotation": -9,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北東角の寄棟住宅 Seki",
+    "path": "asset/building/JP/21205/B000091",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000092",
+    "name": "平和通・北東の小屋",
+    "center": [
+      20.3,
+      -30
+    ],
+    "base": -10.275,
+    "height": 4.22,
+    "rotation": -8,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北東の小屋 Seki",
+    "path": "asset/building/JP/21205/B000092",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000093",
+    "name": "平和通・路地奥の白壁住宅",
+    "center": [
+      25,
+      -50
+    ],
+    "base": -10.275,
+    "height": 9.44,
+    "rotation": -10,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・路地奥の白壁住宅 Seki",
+    "path": "asset/building/JP/21205/B000093",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000094",
+    "name": "平和通・北側の瓦屋根",
+    "center": [
+      10,
+      -50
+    ],
+    "base": -10.275,
+    "height": 7.64,
+    "rotation": -11,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北側の瓦屋根 Seki",
+    "path": "asset/building/JP/21205/B000094",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000095",
+    "name": "平和通・北路地の灰壁住宅",
+    "center": [
+      18.3,
+      -63
+    ],
+    "base": -10.275,
+    "height": 8.22,
+    "rotation": -8,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北路地の灰壁住宅 Seki",
+    "path": "asset/building/JP/21205/B000095",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000096",
+    "name": "平和通・東側の青灰色の屋根",
+    "center": [
+      42,
+      -55
+    ],
+    "base": -10.275,
+    "height": 8.59,
+    "rotation": 79,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東側の青灰色の屋根 Seki",
+    "path": "asset/building/JP/21205/B000096",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000097",
+    "name": "平和通・街路角の寄棟住宅",
+    "center": [
+      51,
+      -52
+    ],
+    "base": -10.275,
+    "height": 7.6,
+    "rotation": 80,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・街路角の寄棟住宅 Seki",
+    "path": "asset/building/JP/21205/B000097",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000098",
+    "name": "平和通・東駐車場脇の小棟",
+    "center": [
+      37,
+      -9
+    ],
+    "base": -10.275,
+    "height": 4.19,
+    "rotation": -9,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東駐車場脇の小棟 Seki",
+    "path": "asset/building/JP/21205/B000098",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000099",
+    "name": "平和通・隣棟東の細長い屋根",
+    "center": [
+      37,
+      12
+    ],
+    "base": -10.275,
+    "height": 5.17,
+    "rotation": 82,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・隣棟東の細長い屋根 Seki",
+    "path": "asset/building/JP/21205/B000099",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000120",
+    "name": "平和通・交差点南東の白壁住宅",
+    "center": [
+      83,
+      -52
+    ],
+    "base": -10.275,
+    "height": 9.11,
+    "rotation": -9,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・交差点南東の白壁住宅 Seki",
+    "path": "asset/building/JP/21205/B000120",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000121",
+    "name": "平和通・東向かいの狭小住宅",
+    "center": [
+      79,
+      -35
+    ],
+    "base": -10.275,
+    "height": 8.04,
+    "rotation": 80,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東向かいの狭小住宅 Seki",
+    "path": "asset/building/JP/21205/B000121",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000122",
+    "name": "平和通・東向かいの銀色屋根",
+    "center": [
+      75,
+      -6
+    ],
+    "base": -10.275,
+    "height": 8.37,
+    "rotation": 80,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東向かいの銀色屋根 Seki",
+    "path": "asset/building/JP/21205/B000122",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000123",
+    "name": "平和通・東向かいの茶壁住宅",
+    "center": [
+      73,
+      10
+    ],
+    "base": -10.275,
+    "height": 8.64,
+    "rotation": 81,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東向かいの茶壁住宅 Seki",
+    "path": "asset/building/JP/21205/B000123",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000124",
+    "name": "平和通・東向かいの黒瓦住宅",
+    "center": [
+      72,
+      22
+    ],
+    "base": -10.275,
+    "height": 8.18,
+    "rotation": 0,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東向かいの黒瓦住宅 Seki",
+    "path": "asset/building/JP/21205/B000124",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000125",
+    "name": "平和通・南東の長屋根",
+    "center": [
+      72,
+      35
+    ],
+    "base": -10.275,
+    "height": 8.87,
+    "rotation": 9,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・南東の長屋根 Seki",
+    "path": "asset/building/JP/21205/B000125",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000126",
+    "name": "平和通・南駐車場向かいの住宅",
+    "center": [
+      19,
+      52
+    ],
+    "base": -10.275,
+    "height": 8.94,
+    "rotation": 4,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・南駐車場向かいの住宅 Seki",
+    "path": "asset/building/JP/21205/B000126",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000127",
+    "name": "平和通・南の寄棟の住宅",
+    "center": [
+      31,
+      53
+    ],
+    "base": -10.275,
+    "height": 8.62,
+    "rotation": 7,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・南の寄棟の住宅 Seki",
+    "path": "asset/building/JP/21205/B000127",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000128",
+    "name": "平和通・南の赤い屋根",
+    "center": [
+      0,
+      56
+    ],
+    "base": -10.275,
+    "height": 5.62,
+    "rotation": 39,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・南の赤い屋根 Seki",
+    "path": "asset/building/JP/21205/B000128",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000129",
+    "name": "平和通・南西の小工場",
+    "center": [
+      -51,
+      58
+    ],
+    "base": -10.275,
+    "height": 10.18,
+    "rotation": 1,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・南西の小工場 Seki",
+    "path": "asset/building/JP/21205/B000129",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000130",
+    "name": "平和通・国道南側の白い切妻",
+    "center": [
+      -24.5,
+      74
+    ],
+    "base": -10.275,
+    "height": 9.24,
+    "rotation": 39,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・国道南側の白い切妻 Seki",
+    "path": "asset/building/JP/21205/B000130",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000131",
+    "name": "平和通・西の作業場",
+    "center": [
+      -83,
+      15
+    ],
+    "base": -10.275,
+    "height": 7.73,
+    "rotation": 16,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・西の作業場 Seki",
+    "path": "asset/building/JP/21205/B000131",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000132",
+    "name": "平和通・西の陸屋根棟",
+    "center": [
+      -99,
+      1
+    ],
+    "base": -10.275,
+    "height": 9.79,
+    "rotation": 48,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・西の陸屋根棟 Seki",
+    "path": "asset/building/JP/21205/B000132",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000133",
+    "name": "平和通・国道北西の角棟",
+    "center": [
+      -73,
+      -33
+    ],
+    "base": -10.275,
+    "height": 7.35,
+    "rotation": 39,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・国道北西の角棟 Seki",
+    "path": "asset/building/JP/21205/B000133",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000134",
+    "name": "平和通・北西駐車場の小棟",
+    "center": [
+      -105,
+      -84
+    ],
+    "base": -10.275,
+    "height": 6.27,
+    "rotation": -9,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・北西駐車場の小棟 Seki",
+    "path": "asset/building/JP/21205/B000134",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000135",
+    "name": "貴船町・木立東の住宅",
+    "center": [
+      13,
+      -91
+    ],
+    "base": -10.275,
+    "height": 8.28,
+    "rotation": 83,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 貴船町・木立東の住宅 Seki",
+    "path": "asset/building/JP/21205/B000135",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000136",
+    "name": "貴船町・北通りの切妻屋根",
+    "center": [
+      26,
+      -88
+    ],
+    "base": -10.275,
+    "height": 9.33,
+    "rotation": -9,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 貴船町・北通りの切妻屋根 Seki",
+    "path": "asset/building/JP/21205/B000136",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000137",
+    "name": "貴船町・角の瓦屋根",
+    "center": [
+      47,
+      -84
+    ],
+    "base": -10.275,
+    "height": 7.82,
+    "rotation": 83,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 貴船町・角の瓦屋根 Seki",
+    "path": "asset/building/JP/21205/B000137",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000138",
+    "name": "平和通・東の路地の平屋根",
+    "center": [
+      87,
+      -21
+    ],
+    "base": -10.275,
+    "height": 7.63,
+    "rotation": -9,
+    "previewAzimuth": -32,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・東の路地の平屋根 Seki",
+    "path": "asset/building/JP/21205/B000138",
+    "landscape": "L000029"
+  },
+  {
+    "id": "B000139",
+    "name": "平和通・国道南の瓦屋根",
+    "center": [
+      -38,
+      81
+    ],
+    "base": -10.275,
+    "height": 8.18,
+    "rotation": 6,
+    "previewAzimuth": 27,
+    "keywords": "岐阜県関市 アピセ・関 周辺 平和通・国道南の瓦屋根 Seki",
+    "path": "asset/building/JP/21205/B000139",
+    "landscape": "L000029"
+  },
+  {
+    "id": "L000030",
+    "name": "わかくさ・プラザ 屋上",
+    "keywords": "SEKI　/　GIFU 関市 学習情報館 コスモホール 天体観測広場 総合福祉会館 アテナ工業アリーナ 岐阜 Wakakusa Plaza Seki",
+    "location": "35.495417° N　136.916347° E　JST",
+    "path": "asset/landscape/JP/21205/L000030",
+    "region": "R000029"
+  },
+  {
+    "id": "B000055",
+    "name": "わかくさ・プラザ 学習情報館",
+    "center": [
+      -26.346,
+      2.623
+    ],
+    "height": 23.36,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 65,
+    "keywords": "関市 学習情報館 コスモホール 天体観測広場 総合福祉会館 アテナ工業アリーナ 岐阜 Wakakusa Plaza Seki",
+    "path": "asset/building/JP/21205/B000055",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000074",
+    "name": "関市役所",
+    "center": [
+      133.4,
+      -36.1
+    ],
+    "base": 0,
+    "height": 35.5,
+    "rotation": -5.2,
+    "previewAzimuth": -52,
+    "keywords": "岐阜 関市庁舎 Seki City Hall",
+    "path": "asset/building/JP/21205/B000074",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000100",
+    "name": "総合福祉会館",
+    "center": [
+      -17.648,
+      -70.891
+    ],
+    "height": 21.9,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 58,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 総合福祉会館",
+    "path": "asset/building/JP/21205/B000100",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000101",
+    "name": "アテナ工業アリーナ",
+    "center": [
+      -98.5,
+      -32.059
+    ],
+    "height": 22,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 64,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki アテナ工業アリーナ",
+    "path": "asset/building/JP/21205/B000101",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000102",
+    "name": "中濃公設地方卸売市場",
+    "center": [
+      -214.931,
+      -10.523
+    ],
+    "height": 10,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 70,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 中濃公設地方卸売市場",
+    "path": "asset/building/JP/21205/B000102",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000103",
+    "name": "卸売市場 北棟",
+    "center": [
+      -198.168,
+      -150.58
+    ],
+    "height": 10,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 18,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 卸売市場 北棟",
+    "path": "asset/building/JP/21205/B000103",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000104",
+    "name": "若草通 西の事業所",
+    "center": [
+      -209.596,
+      63.264
+    ],
+    "height": 9.4,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 西の事業所",
+    "path": "asset/building/JP/21205/B000104",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000105",
+    "name": "若草通 市庁舎東棟",
+    "center": [
+      222.721,
+      -30.942
+    ],
+    "height": 8.4,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 市庁舎東棟",
+    "path": "asset/building/JP/21205/B000105",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000106",
+    "name": "若草通 北西の倉庫",
+    "center": [
+      -232.119,
+      -152.666
+    ],
+    "height": 11.3,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 北西の倉庫",
+    "path": "asset/building/JP/21205/B000106",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000107",
+    "name": "若草通 市場脇の倉庫",
+    "center": [
+      -168.11,
+      -149.853
+    ],
+    "height": 8.8,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 市場脇の倉庫",
+    "path": "asset/building/JP/21205/B000107",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000108",
+    "name": "若草通 東の事業所",
+    "center": [
+      278.931,
+      101.699
+    ],
+    "height": 9.4,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 東の事業所",
+    "path": "asset/building/JP/21205/B000108",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000109",
+    "name": "若草通 北東の倉庫",
+    "center": [
+      295.704,
+      -148.812
+    ],
+    "height": 9.8,
+    "base": 0,
+    "rotation": -5.2,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 若草通 北東の倉庫",
+    "path": "asset/building/JP/21205/B000109",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000140",
+    "name": "西本郷通 水路沿いの建物1",
+    "center": [
+      -150.129,
+      115.971
+    ],
+    "height": 7.4,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物1",
+    "path": "asset/building/JP/21205/B000140",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000141",
+    "name": "西本郷通 水路沿いの建物2",
+    "center": [
+      -135.932,
+      112.242
+    ],
+    "height": 7.1,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物2",
+    "path": "asset/building/JP/21205/B000141",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000142",
+    "name": "西本郷通 水路沿いの建物3",
+    "center": [
+      -124.344,
+      111.791
+    ],
+    "height": 8.4,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物3",
+    "path": "asset/building/JP/21205/B000142",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000143",
+    "name": "西本郷通 水路沿いの建物4",
+    "center": [
+      -107.947,
+      110.371
+    ],
+    "height": 8.3,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物4",
+    "path": "asset/building/JP/21205/B000143",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000144",
+    "name": "西本郷通 水路沿いの建物5",
+    "center": [
+      -98.903,
+      108.081
+    ],
+    "height": 8.6,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物5",
+    "path": "asset/building/JP/21205/B000144",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000145",
+    "name": "西本郷通 水路沿いの建物6",
+    "center": [
+      -89.93,
+      105.484
+    ],
+    "height": 5.6,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物6",
+    "path": "asset/building/JP/21205/B000145",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000146",
+    "name": "西本郷通 水路沿いの建物7",
+    "center": [
+      -79.048,
+      105.068
+    ],
+    "height": 9.0,
+    "base": 0,
+    "rotation": 8,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物7",
+    "path": "asset/building/JP/21205/B000146",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000147",
+    "name": "西本郷通 水路沿いの建物8",
+    "center": [
+      -57.392,
+      106.537
+    ],
+    "height": 6.6,
+    "base": 0,
+    "rotation": -6,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物8",
+    "path": "asset/building/JP/21205/B000147",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000148",
+    "name": "西本郷通 水路沿いの建物9",
+    "center": [
+      -40.624,
+      102.138
+    ],
+    "height": 7.4,
+    "base": 0,
+    "rotation": -6,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物9",
+    "path": "asset/building/JP/21205/B000148",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000149",
+    "name": "西本郷通 水路沿いの建物10",
+    "center": [
+      -26.763,
+      103.199
+    ],
+    "height": 9.0,
+    "base": 0,
+    "rotation": -6,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物10",
+    "path": "asset/building/JP/21205/B000149",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000150",
+    "name": "西本郷通 水路沿いの建物11",
+    "center": [
+      -10.632,
+      125.654
+    ],
+    "height": 8.3,
+    "base": 0,
+    "rotation": 1,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物11",
+    "path": "asset/building/JP/21205/B000150",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000151",
+    "name": "西本郷通 水路沿いの倉庫12",
+    "center": [
+      48.77,
+      110.676
+    ],
+    "height": 9.6,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫12",
+    "path": "asset/building/JP/21205/B000151",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000152",
+    "name": "西本郷通 水路沿いの倉庫13",
+    "center": [
+      64.088,
+      114.48
+    ],
+    "height": 8.0,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫13",
+    "path": "asset/building/JP/21205/B000152",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000153",
+    "name": "西本郷通 水路沿いの倉庫14",
+    "center": [
+      74.228,
+      117.812
+    ],
+    "height": 8.9,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫14",
+    "path": "asset/building/JP/21205/B000153",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000154",
+    "name": "西本郷通 水路沿いの建物15",
+    "center": [
+      101.868,
+      120.83
+    ],
+    "height": 8.8,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物15",
+    "path": "asset/building/JP/21205/B000154",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000155",
+    "name": "西本郷通 水路沿いの倉庫16",
+    "center": [
+      111.238,
+      123.791
+    ],
+    "height": 5.3,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫16",
+    "path": "asset/building/JP/21205/B000155",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000156",
+    "name": "西本郷通 水路沿いの建物17",
+    "center": [
+      123.587,
+      123.811
+    ],
+    "height": 7.1,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物17",
+    "path": "asset/building/JP/21205/B000156",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000157",
+    "name": "西本郷通 水路沿いの建物18",
+    "center": [
+      150.511,
+      138.009
+    ],
+    "height": 8.6,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの建物18",
+    "path": "asset/building/JP/21205/B000157",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000158",
+    "name": "西本郷通 水路沿いの倉庫19",
+    "center": [
+      164.744,
+      131.673
+    ],
+    "height": 6.0,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫19",
+    "path": "asset/building/JP/21205/B000158",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000159",
+    "name": "西本郷通 水路沿いの倉庫20",
+    "center": [
+      168.808,
+      147.707
+    ],
+    "height": 8.3,
+    "base": 0,
+    "rotation": -15,
+    "previewAzimuth": 36,
+    "keywords": "関市 岐阜 若草通 西本郷通 Seki 西本郷通 水路沿いの倉庫20",
+    "path": "asset/building/JP/21205/B000159",
+    "landscape": "L000030"
+  },
+  {
+    "id": "B000083",
+    "name": "旧東京海上日動ビルディング 本館",
+    "keywords": "Tokio Marine 旧本館",
+    "path": "asset/building/JP/13101/B000083",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-604",
+      "gml_id": "bldg_3de83faa-99f4-488f-86e1-3e2d4bcdbc9d"
+    },
+    "center": [
+      -53.65,
+      204.72
+    ],
+    "height": 108,
+    "sourceCenter": [
+      894.7,
+      -986.6
+    ],
+    "rotation": -16,
+    "groundElevation": 4,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "B000085",
+    "name": "丸の内永楽ビルディング",
+    "keywords": "Marunouchi Eiraku iiyo",
+    "path": "asset/building/JP/13101/B000085",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1719",
+      "gml_id": "bldg_32ba8db3-4a5a-4eab-9b6a-a095bcdd165b"
+    },
+    "center": [
+      -285.42,
+      92.46
+    ],
+    "height": 150,
+    "sourceCenter": [
+      1070.1,
+      -802.8
+    ],
+    "rotation": -16,
+    "groundElevation": 3.9,
+    "previewAzimuth": -58,
+    "anchor": [
+      20,
+      133,
+      0
+    ]
+  },
+  {
+    "id": "B000086",
+    "name": "大手町タワー",
+    "keywords": "Otemachi Tower アマン東京",
+    "path": "asset/building/JP/13101/B000086",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-89",
+      "gml_id": "bldg_0cb73b02-64ee-4516-a3fb-d014b24e5779"
+    },
+    "center": [
+      -420.92,
+      84.49
+    ],
+    "height": 199.7,
+    "sourceCenter": [
+      1118.9,
+      -672.2
+    ],
+    "rotation": -16,
+    "groundElevation": 4,
+    "previewAzimuth": -58,
+    "anchor": [
+      14,
+      181,
+      0
+    ]
+  },
+  {
+    "id": "B000087",
+    "name": "常盤橋タワー",
+    "keywords": "TOKYO TORCH Tokiwabashi Tower",
+    "path": "asset/building/JP/13101/B000087",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2162",
+      "gml_id": "bldg_ec8404da-2e2f-444d-8ddb-583dfe5500a7"
+    },
+    "center": [
+      -429.73,
+      -406.18
+    ],
+    "height": 212,
+    "sourceCenter": [
+      1585.1,
+      -808.1
+    ],
+    "rotation": -16,
+    "groundElevation": 3,
+    "previewAzimuth": -58,
+    "anchor": [
+      7,
+      172,
+      0
+    ]
+  },
+  {
+    "id": "B000088",
+    "name": "京橋エドグラン",
+    "keywords": "Kyobashi Edogrand 明治屋京橋ビル",
+    "path": "asset/building/JP/13102/B000088",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13102-bldg-10689",
+      "gml_id": "bldg_fe0ea6d6-70d5-4b78-b676-6f01387a98ff"
+    },
+    "center": [
+      331.31,
+      -550.42
+    ],
+    "height": 170.37,
+    "sourceCenter": [
+      1501.2,
+      -1580.5
+    ],
+    "rotation": -26,
+    "groundElevation": 3.7,
+    "previewAzimuth": -58
+  },
+  {
+    "id": "B000084",
+    "name": "三菱UFJ信託銀行本店ビル",
+    "keywords": "Mitsubishi UFJ Trust and Banking",
+    "path": "asset/building/JP/13101/B000084",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1336",
+      "gml_id": "bldg_f3aeec04-0e48-41fa-a01e-ff6613d29879"
+    },
+    "center": [
+      -196,
+      88
+    ],
+    "height": 149,
+    "sourceCenter": [
+      1049.4,
+      -885.5
+    ],
+    "anchor": [
+      14,
+      113,
+      21
+    ]
+  },
+  {
+    "id": "L000032",
+    "name": "ディスカバリーパーク焼津",
+    "keywords": "YAIZU　/　SHIZUOKA やいづ 田尻浜海岸 Yaizu Discovery Park Planetarium 天文台 プラネタリウム",
+    "location": "34.822184° N　138.331797° E　JST",
+    "path": "asset/landscape/JP/22212/L000032",
+    "region": "R000031"
+  },
+  {
+    "id": "B000057",
+    "name": "ディスカバリーパーク焼津 天文科学館",
+    "center": [
+      -14,
+      -67
+    ],
+    "base": -2.65,
+    "height": 32.4,
+    "rotation": -39,
+    "previewAzimuth": -26,
+    "keywords": "やいづ 田尻浜海岸 Yaizu Discovery Park Planetarium 天文台 プラネタリウム",
+    "anchor": [
+      4.833,
+      16.86,
+      9.5
+    ],
+    "path": "asset/building/JP/22212/B000057",
+    "landscape": "L000032"
+  },
+  {
+    "id": "B000230",
+    "name": "田尻浜海岸の休憩所",
+    "center": [
+      -3.455,
+      -2.21
+    ],
+    "base": 0,
+    "height": 2.85,
+    "rotation": -32.6,
+    "previewAzimuth": 55,
+    "keywords": "焼津 海岸 東屋 Tajirihama",
+    "path": "asset/building/JP/22212/B000230",
+    "landscape": "L000032"
+  },
+  {
+    "id": "B000231",
+    "name": "ディスカバリーパーク焼津 南駐車場トイレ",
+    "center": [
+      -40.7,
+      -11.76
+    ],
+    "base": -2.67,
+    "height": 5.67,
+    "rotation": -39,
+    "previewAzimuth": 35,
+    "keywords": "焼津 松林 田尻浜",
+    "path": "asset/building/JP/22212/B000231",
+    "landscape": "L000032"
+  },
+  {
+    "id": "B000232",
+    "name": "中央広場の天体モニュメント",
+    "center": [
+      -45.57,
+      -28.91
+    ],
+    "base": -2.58,
+    "height": 12.526,
+    "rotation": -39,
+    "previewAzimuth": 18,
+    "keywords": "焼津 ディスカバリーパーク 天文科学館",
+    "anchor": [
+      -3.81,
+      4.5,
+      3.81
+    ],
+    "path": "asset/building/JP/22212/B000232",
+    "landscape": "L000032"
+  },
+  {
+    "id": "L000028",
+    "name": "ビーナス・ブリッジ",
+    "keywords": "KOBE　/　HYOGO 神戸 諏訪山公園 ビーナスブリッジ ビーナステラス 夜景 兵庫 Kobe Venus Bridge Suwayama",
+    "location": "34.697184° N　135.18074° E　JST",
+    "path": "asset/landscape/JP/28110/L000028",
+    "region": "R000027"
+  },
+  {
+    "id": "B000053",
+    "name": "ビーナス・ブリッジ",
+    "center": [
+      0,
+      -0.64
+    ],
+    "base": -19,
+    "anchor": [
+      0,
+      20.215,
+      2.482
+    ],
+    "height": 24.6,
+    "rotation": 0,
+    "previewAzimuth": 24,
+    "keywords": "神戸 諏訪山公園 ビーナスブリッジ ビーナステラス 夜景 兵庫 Kobe Venus Bridge Suwayama",
+    "path": "asset/building/JP/28110/B000053",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000110",
+    "name": "諏訪山公園レストハウス",
+    "center": [
+      -80.54,
+      -39.22
+    ],
+    "base": 0.75,
+    "height": 16,
+    "rotation": 43,
+    "previewAzimuth": 29,
+    "keywords": "ビーナステラス 山の上のレストラン 神戸北野ホテル 神戸 兵庫 Kobe",
+    "anchor": [
+      4,
+      13.85,
+      -4
+    ],
+    "path": "asset/building/JP/28110/B000110",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000111",
+    "name": "ビーナステラス",
+    "center": [
+      -15.1,
+      -35.9
+    ],
+    "base": -5.85,
+    "height": 16.84,
+    "rotation": 0,
+    "previewAzimuth": 29,
+    "keywords": "愛の鍵モニュメント Venus Terrace 神戸 兵庫 Kobe",
+    "anchor": [
+      2.27,
+      9.1,
+      14.14
+    ],
+    "path": "asset/building/JP/28110/B000111",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000112",
+    "name": "兵庫県庁1号館",
+    "center": [
+      228,
+      668
+    ],
+    "base": -126.25,
+    "height": 53.5,
+    "rotation": 45,
+    "previewAzimuth": 21,
+    "keywords": "兵庫県 本庁舎 Hyogo Prefectural Office 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      45,
+      -11
+    ],
+    "path": "asset/building/JP/28110/B000112",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000113",
+    "name": "兵庫県庁2号館",
+    "center": [
+      283,
+      586
+    ],
+    "base": -126.25,
+    "height": 53.5,
+    "rotation": 38,
+    "previewAzimuth": 21,
+    "keywords": "兵庫県 本庁舎 Hyogo Prefectural Office 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      45,
+      -11
+    ],
+    "path": "asset/building/JP/28110/B000113",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000114",
+    "name": "兵庫県庁3号館",
+    "center": [
+      362,
+      523
+    ],
+    "base": -130.25,
+    "height": 57,
+    "rotation": 39,
+    "previewAzimuth": 21,
+    "keywords": "兵庫県 本庁舎 Hyogo Prefectural Office 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      51,
+      -12
+    ],
+    "path": "asset/building/JP/28110/B000114",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000115",
+    "name": "兵庫県警察本部庁舎",
+    "center": [
+      290,
+      803
+    ],
+    "base": -132.25,
+    "height": 110.1,
+    "rotation": 27,
+    "previewAzimuth": 21,
+    "keywords": "兵庫県警 Headquarters 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      85,
+      -21
+    ],
+    "path": "asset/building/JP/28110/B000115",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000116",
+    "name": "ホテルオークラ神戸",
+    "center": [
+      671,
+      1489
+    ],
+    "base": -150.25,
+    "height": 135,
+    "rotation": 12,
+    "previewAzimuth": 21,
+    "keywords": "Hotel Okura Kobe 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      122,
+      -16
+    ],
+    "path": "asset/building/JP/28110/B000116",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000117",
+    "name": "神戸ポートタワー",
+    "center": [
+      548,
+      1615
+    ],
+    "base": -152.25,
+    "height": 108,
+    "rotation": 0,
+    "previewAzimuth": 21,
+    "keywords": "Kobe Port Tower 神戸港 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      94,
+      0
+    ],
+    "path": "asset/building/JP/28110/B000117",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000118",
+    "name": "トア山手 ザ・神戸タワー",
+    "center": [
+      626,
+      389
+    ],
+    "base": -135.25,
+    "height": 123.4,
+    "rotation": 17,
+    "previewAzimuth": 21,
+    "keywords": "トア山手 ザ・神戸タワー Toa Yamate 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      99,
+      0
+    ],
+    "path": "asset/building/JP/28110/B000118",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000119",
+    "name": "神戸市立こうべ小学校",
+    "center": [
+      190,
+      445
+    ],
+    "base": -120.25,
+    "height": 19.7,
+    "rotation": 0,
+    "previewAzimuth": 21,
+    "keywords": "こうべ小学校 Kobe Elementary School 神戸 兵庫 Kobe",
+    "anchor": [
+      -29,
+      16,
+      -36
+    ],
+    "path": "asset/building/JP/28110/B000119",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000160",
+    "name": "神戸中華同文学校",
+    "center": [
+      -134,
+      616
+    ],
+    "base": -114.65,
+    "height": 18.6,
+    "rotation": 106,
+    "previewAzimuth": 21,
+    "keywords": "神戸中華同文学校 Tongwen 神戸 兵庫 Kobe",
+    "anchor": [
+      32,
+      15,
+      0
+    ],
+    "path": "asset/building/JP/28110/B000160",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000161",
+    "name": "ライオンズマンション相楽園",
+    "center": [
+      125,
+      379
+    ],
+    "base": -114.25,
+    "height": 29.63,
+    "rotation": 31,
+    "previewAzimuth": 21,
+    "keywords": "相楽園 Lions Mansion Sorakuen 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      24,
+      2
+    ],
+    "path": "asset/building/JP/28110/B000161",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000162",
+    "name": "神港学園高等学校",
+    "center": [
+      220,
+      290
+    ],
+    "base": -121.25,
+    "height": 18.22,
+    "rotation": 0,
+    "previewAzimuth": 21,
+    "keywords": "神港学園 Shinko Gakuen 神戸 兵庫 Kobe",
+    "anchor": [
+      -4,
+      15,
+      8
+    ],
+    "path": "asset/building/JP/28110/B000162",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000163",
+    "name": "聖ミカエルこども園",
+    "center": [
+      30,
+      602
+    ],
+    "base": -119.25,
+    "height": 10.8,
+    "rotation": 17,
+    "previewAzimuth": 21,
+    "keywords": "聖ミカエル保育園 St Michael 神戸 兵庫 Kobe",
+    "anchor": [
+      -12,
+      9.8,
+      -9
+    ],
+    "path": "asset/building/JP/28110/B000163",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000164",
+    "name": "旧小寺家厩舎",
+    "center": [
+      106,
+      440
+    ],
+    "base": -117.25,
+    "height": 14.52,
+    "rotation": 30,
+    "previewAzimuth": 21,
+    "keywords": "相楽園 旧小寺家厩舎 Kodera stable 神戸 兵庫 Kobe",
+    "anchor": [
+      -10.62,
+      11,
+      -0.48
+    ],
+    "path": "asset/building/JP/28110/B000164",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000165",
+    "name": "旧北野小学校",
+    "center": [
+      592,
+      180
+    ],
+    "base": -124.25,
+    "height": 14.9,
+    "rotation": 115,
+    "previewAzimuth": 21,
+    "keywords": "神戸北野ノスタ 北野工房のまち Kitano 神戸 兵庫 Kobe",
+    "anchor": [
+      -4,
+      11,
+      0
+    ],
+    "path": "asset/building/JP/28110/B000165",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000166",
+    "name": "神戸市立山の手小学校",
+    "center": [
+      -462,
+      732
+    ],
+    "base": -114.25,
+    "height": 25,
+    "rotation": 26,
+    "previewAzimuth": 21,
+    "keywords": "山の手小学校 Yamanote 神戸 兵庫 Kobe",
+    "anchor": [
+      28,
+      19,
+      29
+    ],
+    "path": "asset/building/JP/28110/B000166",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000167",
+    "name": "神戸マリナーズ厚生会病院",
+    "center": [
+      -274,
+      798
+    ],
+    "base": -128.25,
+    "height": 23.99,
+    "rotation": 6,
+    "previewAzimuth": 21,
+    "keywords": "Mariners Hospital 神戸 兵庫 Kobe",
+    "anchor": [
+      3.9,
+      23.99,
+      7.09
+    ],
+    "path": "asset/building/JP/28110/B000167",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000168",
+    "name": "聖ミカエル国際学校",
+    "center": [
+      593,
+      220
+    ],
+    "base": -126.25,
+    "height": 16.7,
+    "rotation": 25,
+    "previewAzimuth": 21,
+    "keywords": "St Michael International School 神戸 兵庫 Kobe",
+    "anchor": [
+      0,
+      10,
+      -5.6
+    ],
+    "path": "asset/building/JP/28110/B000168",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000169",
+    "name": "光尊寺",
+    "center": [
+      435,
+      14
+    ],
+    "base": -109.25,
+    "height": 10.74,
+    "rotation": 107,
+    "previewAzimuth": 21,
+    "keywords": "光尊寺 Kosonji 神戸 兵庫 Kobe",
+    "anchor": [
+      9,
+      9.74,
+      6
+    ],
+    "path": "asset/building/JP/28110/B000169",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000260",
+    "name": "ブリリアタワー神戸元町",
+    "center": [
+      164,
+      812
+    ],
+    "base": -130.25,
+    "anchor": [
+      0,
+      103.7,
+      0
+    ],
+    "height": 119.19,
+    "rotation": 25,
+    "previewAzimuth": 28,
+    "keywords": "ブリリアタワー神戸元町 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000260",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000261",
+    "name": "ライオンズタワー神戸元町",
+    "center": [
+      454,
+      1134
+    ],
+    "base": -151.35,
+    "anchor": [
+      0,
+      105.25,
+      0
+    ],
+    "height": 120.98,
+    "rotation": 22,
+    "previewAzimuth": 28,
+    "keywords": "ライオンズタワー神戸元町 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000261",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000262",
+    "name": "神戸ハーバータワー",
+    "center": [
+      183,
+      1537
+    ],
+    "base": -152.65,
+    "anchor": [
+      0,
+      102.78,
+      0
+    ],
+    "height": 118.14,
+    "rotation": 72,
+    "previewAzimuth": 28,
+    "keywords": "神戸ハーバータワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000262",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000263",
+    "name": "ザ・パークハウス神戸ハーバーランドタワー",
+    "center": [
+      316,
+      2106
+    ],
+    "base": -151.75,
+    "anchor": [
+      0,
+      107.31,
+      0
+    ],
+    "height": 123.346,
+    "rotation": 98,
+    "previewAzimuth": 28,
+    "keywords": "ザ・パークハウス神戸ハーバーランドタワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000263",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000264",
+    "name": "クレヴィアタワー神戸ハーバーランド",
+    "center": [
+      96,
+      2168
+    ],
+    "base": -151.75,
+    "anchor": [
+      0,
+      60.94,
+      0
+    ],
+    "height": 70.05,
+    "rotation": 91,
+    "previewAzimuth": -42,
+    "keywords": "クレヴィアタワー神戸ハーバーランド 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000264",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000265",
+    "name": "神戸クリスタルタワー",
+    "center": [
+      -70,
+      1839
+    ],
+    "base": -151.05,
+    "anchor": [
+      0,
+      117.45,
+      0
+    ],
+    "height": 135.0,
+    "rotation": 148,
+    "previewAzimuth": -42,
+    "keywords": "神戸クリスタルタワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000265",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000266",
+    "name": "ザ・パークハウス神戸タワー",
+    "center": [
+      -41,
+      1643
+    ],
+    "base": -151.45,
+    "anchor": [
+      0,
+      101.75,
+      0
+    ],
+    "height": 116.95,
+    "rotation": 58,
+    "previewAzimuth": 28,
+    "keywords": "ザ・パークハウス神戸タワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000266",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000267",
+    "name": "ジ・アーバネックスタワー神戸元町通",
+    "center": [
+      8,
+      1555
+    ],
+    "base": -151.15,
+    "anchor": [
+      0,
+      78.3,
+      0
+    ],
+    "height": 90.0,
+    "rotation": 150,
+    "previewAzimuth": 28,
+    "keywords": "ジ・アーバネックスタワー神戸元町通 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000267",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000268",
+    "name": "ベイシティタワーズ神戸WEST",
+    "center": [
+      1192,
+      1447
+    ],
+    "base": -152.45,
+    "anchor": [
+      0,
+      86.99,
+      0
+    ],
+    "height": 99.99,
+    "rotation": 120,
+    "previewAzimuth": 28,
+    "keywords": "ベイシティタワーズ神戸WEST 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000268",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000269",
+    "name": "ベイシティタワーズ神戸EAST",
+    "center": [
+      1328,
+      1433
+    ],
+    "base": -152.55,
+    "anchor": [
+      0,
+      86.99,
+      0
+    ],
+    "height": 99.99,
+    "rotation": 121,
+    "previewAzimuth": 28,
+    "keywords": "ベイシティタワーズ神戸EAST 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000269",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000270",
+    "name": "神戸商工貿易センタービル",
+    "center": [
+      1742,
+      994
+    ],
+    "base": -150.75,
+    "anchor": [
+      20,
+      101.95,
+      -15.67
+    ],
+    "height": 107.0,
+    "rotation": 174,
+    "previewAzimuth": 28,
+    "keywords": "神戸商工貿易センタービル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000270",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000271",
+    "name": "神戸国際会館",
+    "center": [
+      1379,
+      554
+    ],
+    "base": -146.25,
+    "anchor": [
+      -3,
+      101.02,
+      -13
+    ],
+    "height": 116.12,
+    "rotation": 26,
+    "previewAzimuth": 28,
+    "keywords": "神戸国際会館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000271",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000272",
+    "name": "神戸市役所1号館",
+    "center": [
+      1375,
+      861
+    ],
+    "base": -147.75,
+    "anchor": [
+      0,
+      114.84,
+      0
+    ],
+    "height": 132.0,
+    "rotation": 111,
+    "previewAzimuth": 28,
+    "keywords": "神戸市役所1号館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000272",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000273",
+    "name": "NTT西日本神戸中央ビル",
+    "center": [
+      1214,
+      1188
+    ],
+    "base": -152.35,
+    "anchor": [
+      0,
+      96,
+      0
+    ],
+    "height": 118.15,
+    "rotation": 87,
+    "previewAzimuth": 28,
+    "keywords": "NTT西日本神戸中央ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000273",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000274",
+    "name": "D’グラフォート神戸三宮タワー",
+    "center": [
+      1491,
+      734
+    ],
+    "base": -147.85,
+    "anchor": [
+      0,
+      132.21,
+      0
+    ],
+    "height": 151.97,
+    "rotation": 180,
+    "previewAzimuth": 28,
+    "keywords": "D’グラフォート神戸三宮タワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000274",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000275",
+    "name": "神戸朝日ビル",
+    "center": [
+      1058,
+      854
+    ],
+    "base": -150.35,
+    "anchor": [
+      0,
+      97.4,
+      0
+    ],
+    "height": 111.95,
+    "rotation": 177,
+    "previewAzimuth": 28,
+    "keywords": "神戸朝日ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000275",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000276",
+    "name": "神戸三宮阪急ビル",
+    "center": [
+      1174,
+      366
+    ],
+    "base": -141.85,
+    "anchor": [
+      0,
+      104.4,
+      0
+    ],
+    "height": 120.0,
+    "rotation": 54,
+    "previewAzimuth": 28,
+    "keywords": "神戸三宮阪急ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000276",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000277",
+    "name": "アーバンライフ神戸三宮ザ・タワー",
+    "center": [
+      1404,
+      1136
+    ],
+    "base": -151.45,
+    "anchor": [
+      0,
+      99.44,
+      0
+    ],
+    "height": 114.3,
+    "rotation": 151,
+    "previewAzimuth": 28,
+    "keywords": "アーバンライフ神戸三宮ザ・タワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000277",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000278",
+    "name": "三宮ミュージアムタワー",
+    "center": [
+      1566,
+      886
+    ],
+    "base": -153.15,
+    "anchor": [
+      0,
+      123.8,
+      0
+    ],
+    "height": 142.3,
+    "rotation": 121,
+    "previewAzimuth": 28,
+    "keywords": "三宮ミュージアムタワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000278",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000279",
+    "name": "ライオンズタワー神戸旧居留地",
+    "center": [
+      1265,
+      1112
+    ],
+    "base": -152.35,
+    "anchor": [
+      0,
+      80.47,
+      0
+    ],
+    "height": 92.5,
+    "rotation": 177,
+    "previewAzimuth": 28,
+    "keywords": "ライオンズタワー神戸旧居留地 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000279",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000280",
+    "name": "BELISTA神戸旧居留地",
+    "center": [
+      1352,
+      1205
+    ],
+    "base": -152.35,
+    "anchor": [
+      18.47,
+      78.91,
+      -2.91
+    ],
+    "height": 80.69,
+    "rotation": 178,
+    "previewAzimuth": 28,
+    "keywords": "BELISTA神戸旧居留地 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000280",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000281",
+    "name": "シティタワー神戸三宮",
+    "center": [
+      1586,
+      60
+    ],
+    "base": -141.55,
+    "anchor": [
+      0,
+      165.3,
+      0
+    ],
+    "height": 190.0,
+    "rotation": 115,
+    "previewAzimuth": 28,
+    "keywords": "シティタワー神戸三宮 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000281",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000282",
+    "name": "ANAクラウンプラザホテル神戸",
+    "center": [
+      1338,
+      -826
+    ],
+    "base": -115.25,
+    "anchor": [
+      0,
+      137.46,
+      0
+    ],
+    "height": 158.0,
+    "rotation": 35,
+    "previewAzimuth": 28,
+    "keywords": "ANAクラウンプラザホテル神戸 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000282",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000283",
+    "name": "神戸芸術センター",
+    "center": [
+      1613,
+      -782
+    ],
+    "base": -117.25,
+    "anchor": [
+      0,
+      114.09,
+      0
+    ],
+    "height": 131.14,
+    "rotation": 110,
+    "previewAzimuth": 28,
+    "keywords": "神戸芸術センター 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000283",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000284",
+    "name": "プロメナ神戸",
+    "center": [
+      26,
+      1934
+    ],
+    "base": -151.55,
+    "anchor": [
+      0,
+      91.35,
+      0
+    ],
+    "height": 105.0,
+    "rotation": 46,
+    "previewAzimuth": 28,
+    "keywords": "プロメナ神戸 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000284",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000285",
+    "name": "神戸情報文化ビル",
+    "center": [
+      131,
+      2106
+    ],
+    "base": -151.75,
+    "anchor": [
+      5,
+      77.73,
+      -4
+    ],
+    "height": 89.35,
+    "rotation": 124,
+    "previewAzimuth": 28,
+    "keywords": "神戸情報文化ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000285",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000286",
+    "name": "ワコーレ ザ・神戸旧居留地レジデンスタワー",
+    "center": [
+      736,
+      1214
+    ],
+    "base": -152.85,
+    "anchor": [
+      0,
+      52.18,
+      0
+    ],
+    "height": 59.98,
+    "rotation": 4,
+    "previewAzimuth": 28,
+    "keywords": "ワコーレ ザ・神戸旧居留地レジデンスタワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000286",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000287",
+    "name": "三井住友銀行神戸本部ビル",
+    "center": [
+      1055,
+      939
+    ],
+    "base": -151.35,
+    "anchor": [
+      -20,
+      75.25,
+      0
+    ],
+    "height": 86.5,
+    "rotation": 88,
+    "previewAzimuth": -42,
+    "keywords": "三井住友銀行神戸本部ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000287",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000288",
+    "name": "三宮センタープラザ東館",
+    "center": [
+      1063,
+      604
+    ],
+    "base": -146.75,
+    "anchor": [
+      6,
+      78.39,
+      -8
+    ],
+    "height": 90.1,
+    "rotation": 20,
+    "previewAzimuth": 28,
+    "keywords": "三宮センタープラザ東館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000288",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000289",
+    "name": "ダイワロイネットホテル神戸三宮PREMIER",
+    "center": [
+      1113,
+      759
+    ],
+    "base": -148.75,
+    "anchor": [
+      0,
+      49.59,
+      0
+    ],
+    "height": 58.5,
+    "rotation": 24,
+    "previewAzimuth": 28,
+    "keywords": "ダイワロイネットホテル神戸三宮PREMIER 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000289",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000290",
+    "name": "神戸ルミナスホテル三宮",
+    "center": [
+      1228,
+      839
+    ],
+    "base": -150.75,
+    "anchor": [
+      0,
+      60.29,
+      0
+    ],
+    "height": 69.3,
+    "rotation": 87,
+    "previewAzimuth": 28,
+    "keywords": "神戸ルミナスホテル三宮 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000290",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000291",
+    "name": "東町・江戸町ビル",
+    "center": [
+      1279,
+      869
+    ],
+    "base": -151.05,
+    "anchor": [
+      11.25,
+      70.79,
+      -7.98
+    ],
+    "height": 71.6,
+    "rotation": 86,
+    "previewAzimuth": 28,
+    "keywords": "東町・江戸町ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000291",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000292",
+    "name": "ミント神戸",
+    "center": [
+      1403,
+      302
+    ],
+    "base": -142.35,
+    "anchor": [
+      0,
+      80.04,
+      0
+    ],
+    "height": 92.0,
+    "rotation": 115,
+    "previewAzimuth": 28,
+    "keywords": "ミント神戸 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000292",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000293",
+    "name": "神戸関電ビルディング",
+    "center": [
+      1435,
+      1201
+    ],
+    "base": -152.25,
+    "anchor": [
+      0,
+      76,
+      0
+    ],
+    "height": 170.0,
+    "rotation": 178,
+    "previewAzimuth": 28,
+    "keywords": "神戸関電ビルディング 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000293",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000294",
+    "name": "三宮ビル南館",
+    "center": [
+      1442,
+      501
+    ],
+    "base": -145.95,
+    "anchor": [
+      0,
+      62.64,
+      0
+    ],
+    "height": 73.2,
+    "rotation": 117,
+    "previewAzimuth": -42,
+    "keywords": "三宮ビル南館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000294",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000295",
+    "name": "ザ・パークハウス神戸三宮",
+    "center": [
+      1526,
+      773
+    ],
+    "base": -149.65,
+    "anchor": [
+      -11,
+      57.53,
+      -4.48
+    ],
+    "height": 59.96,
+    "rotation": 31,
+    "previewAzimuth": 28,
+    "keywords": "ザ・パークハウス神戸三宮 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000295",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000296",
+    "name": "神戸メリケンパークオリエンタルホテル",
+    "center": [
+      730,
+      1921
+    ],
+    "base": -151.75,
+    "anchor": [
+      4.28,
+      57.31,
+      8.08
+    ],
+    "height": 59.5,
+    "rotation": 124,
+    "previewAzimuth": 28,
+    "keywords": "神戸メリケンパークオリエンタルホテル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000296",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000297",
+    "name": "ザ・レジデンス神戸元町通",
+    "center": [
+      -4,
+      1589
+    ],
+    "base": -151.55,
+    "anchor": [
+      -8.82,
+      73.05,
+      -7.99
+    ],
+    "height": 75.65,
+    "rotation": 61,
+    "previewAzimuth": 28,
+    "keywords": "ザ・レジデンス神戸元町通 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000297",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000298",
+    "name": "神戸旧居留地25番館",
+    "center": [
+      1119,
+      1046
+    ],
+    "base": -151.65,
+    "anchor": [
+      4.3,
+      79.79,
+      -21.86
+    ],
+    "height": 80.0,
+    "rotation": 88,
+    "previewAzimuth": 28,
+    "keywords": "神戸旧居留地25番館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000298",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000299",
+    "name": "アパタワーズ神戸三宮",
+    "center": [
+      1536,
+      910
+    ],
+    "base": -149.55,
+    "anchor": [
+      0,
+      58.05,
+      0
+    ],
+    "height": 66.725,
+    "rotation": 120,
+    "previewAzimuth": 28,
+    "keywords": "アパタワーズ神戸三宮 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000299",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000300",
+    "name": "ワコーレ神戸三宮トラッドタワー",
+    "center": [
+      1609,
+      943
+    ],
+    "base": -151.25,
+    "anchor": [
+      0,
+      52.19,
+      0
+    ],
+    "height": 59.99,
+    "rotation": 117,
+    "previewAzimuth": 28,
+    "keywords": "ワコーレ神戸三宮トラッドタワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000300",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000301",
+    "name": "ワコーレシティ神戸三宮",
+    "center": [
+      1677,
+      1046
+    ],
+    "base": -152.05,
+    "anchor": [
+      -3,
+      52.15,
+      -14
+    ],
+    "height": 59.94,
+    "rotation": 131,
+    "previewAzimuth": 28,
+    "keywords": "ワコーレシティ神戸三宮 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000301",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000302",
+    "name": "ワールド本社ビル",
+    "center": [
+      3014,
+      3377
+    ],
+    "base": -150.65,
+    "anchor": [
+      0,
+      102.16,
+      0
+    ],
+    "height": 117.43,
+    "rotation": 116,
+    "previewAzimuth": 28,
+    "keywords": "ワールド本社ビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000302",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000303",
+    "name": "神戸ポートピアホテル 本館",
+    "center": [
+      3034,
+      3535
+    ],
+    "base": -150.35,
+    "anchor": [
+      0,
+      96.92,
+      0
+    ],
+    "height": 111.4,
+    "rotation": 25,
+    "previewAzimuth": 28,
+    "keywords": "神戸ポートピアホテル 本館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000303",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000304",
+    "name": "神戸ポートピアホテル南館",
+    "center": [
+      3118,
+      3609
+    ],
+    "base": -150.05,
+    "anchor": [
+      0,
+      53.94,
+      0
+    ],
+    "height": 62.0,
+    "rotation": 117,
+    "previewAzimuth": 28,
+    "keywords": "神戸ポートピアホテル南館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000304",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000305",
+    "name": "パークホームズ神戸 ザ レジデンス",
+    "center": [
+      12,
+      1678
+    ],
+    "base": -151.55,
+    "anchor": [
+      20.2,
+      56.69,
+      12.26
+    ],
+    "height": 59.99,
+    "rotation": 58,
+    "previewAzimuth": 28,
+    "keywords": "パークホームズ神戸 ザ レジデンス 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000305",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000306",
+    "name": "ジークレフ新神戸タワー",
+    "center": [
+      1490,
+      -973
+    ],
+    "base": -111.25,
+    "anchor": [
+      0,
+      131.24,
+      0
+    ],
+    "height": 150.85,
+    "rotation": 28,
+    "previewAzimuth": 28,
+    "keywords": "ジークレフ新神戸タワー 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000306",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000307",
+    "name": "神戸ハーバーランドセンタービル",
+    "center": [
+      -3,
+      2034
+    ],
+    "base": -152.45,
+    "anchor": [
+      10.87,
+      98.98,
+      -16.87
+    ],
+    "height": 100.25,
+    "rotation": 46,
+    "previewAzimuth": 28,
+    "keywords": "神戸ハーバーランドセンタービル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000307",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000308",
+    "name": "ハーバーランド ダイヤニッセイビル",
+    "center": [
+      71,
+      1950
+    ],
+    "base": -151.85,
+    "anchor": [
+      0,
+      81.87,
+      0
+    ],
+    "height": 94.1,
+    "rotation": 46,
+    "previewAzimuth": 28,
+    "keywords": "ハーバーランド ダイヤニッセイビル 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000308",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000309",
+    "name": "神戸駅前JUSTスクエア",
+    "center": [
+      -61,
+      1794
+    ],
+    "base": -150.75,
+    "anchor": [
+      0,
+      47.85,
+      0
+    ],
+    "height": 55.0,
+    "rotation": 148,
+    "previewAzimuth": 28,
+    "keywords": "神戸駅前JUSTスクエア 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000309",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000310",
+    "name": "神戸マリオットホテル（旧ホテルクラウンパレス神戸）",
+    "center": [
+      -91,
+      2062
+    ],
+    "base": -151.95,
+    "anchor": [
+      -21.98,
+      73.5,
+      -13.81
+    ],
+    "height": 75.0,
+    "rotation": 46,
+    "previewAzimuth": 28,
+    "keywords": "神戸マリオットホテル（旧ホテルクラウンパレス神戸） 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000310",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000311",
+    "name": "ポートピアプラザA棟",
+    "center": [
+      2668,
+      3562
+    ],
+    "base": -151.05,
+    "anchor": [
+      0,
+      64.81,
+      0
+    ],
+    "height": 74.5,
+    "rotation": 26,
+    "previewAzimuth": 28,
+    "keywords": "ポートピアプラザA棟 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000311",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000312",
+    "name": "ポートピアプラザB棟",
+    "center": [
+      2597,
+      3419
+    ],
+    "base": -151.35,
+    "anchor": [
+      0,
+      64.81,
+      0
+    ],
+    "height": 74.5,
+    "rotation": 116,
+    "previewAzimuth": 28,
+    "keywords": "ポートピアプラザB棟 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000312",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000313",
+    "name": "ポートピアプラザC棟",
+    "center": [
+      2667,
+      3420
+    ],
+    "base": -151.25,
+    "anchor": [
+      0,
+      64.81,
+      0
+    ],
+    "height": 74.5,
+    "rotation": 116,
+    "previewAzimuth": 28,
+    "keywords": "ポートピアプラザC棟 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000313",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000314",
+    "name": "ポートピアプラザD棟",
+    "center": [
+      2766,
+      3346
+    ],
+    "base": -151.15,
+    "anchor": [
+      0,
+      64.81,
+      0
+    ],
+    "height": 74.5,
+    "rotation": 26,
+    "previewAzimuth": 28,
+    "keywords": "ポートピアプラザD棟 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000314",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000315",
+    "name": "神戸パークシティA棟",
+    "center": [
+      3118,
+      3182
+    ],
+    "base": -151.65,
+    "anchor": [
+      0,
+      62.64,
+      0
+    ],
+    "height": 72.0,
+    "rotation": 116,
+    "previewAzimuth": 28,
+    "keywords": "神戸パークシティA棟 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000315",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000316",
+    "name": "パークタワー新神戸",
+    "center": [
+      1521,
+      -1006
+    ],
+    "base": -104.65,
+    "anchor": [
+      -15.48,
+      66.72,
+      -7.52
+    ],
+    "height": 68.46,
+    "rotation": 28,
+    "previewAzimuth": 28,
+    "keywords": "パークタワー新神戸 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000316",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000317",
+    "name": "海岸通・エレガーノ神戸",
+    "center": [
+      163,
+      1579
+    ],
+    "base": -152.25,
+    "anchor": [
+      0,
+      76.9,
+      0
+    ],
+    "height": 88.39,
+    "rotation": 72,
+    "previewAzimuth": 28,
+    "keywords": "海岸通・エレガーノ神戸 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000317",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000318",
+    "name": "プラウドタワー神戸県庁前",
+    "center": [
+      428,
+      641
+    ],
+    "base": -135.15,
+    "anchor": [
+      0,
+      84.53,
+      0
+    ],
+    "height": 97.16,
+    "rotation": 29,
+    "previewAzimuth": 28,
+    "keywords": "プラウドタワー神戸県庁前 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000318",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000319",
+    "name": "エルグレース神戸三宮タワーステージ",
+    "center": [
+      1885,
+      504
+    ],
+    "base": -151.35,
+    "anchor": [
+      0,
+      83.43,
+      0
+    ],
+    "height": 95.9,
+    "rotation": 25,
+    "previewAzimuth": 28,
+    "keywords": "エルグレース神戸三宮タワーステージ 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000319",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000320",
+    "name": "フレール新開地6丁目",
+    "center": [
+      -477,
+      2333
+    ],
+    "base": -149.35,
+    "anchor": [
+      0,
+      50.46,
+      0
+    ],
+    "height": 58.0,
+    "rotation": 163,
+    "previewAzimuth": 28,
+    "keywords": "フレール新開地6丁目 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000320",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000321",
+    "name": "エステムコート神戸三宮プライム",
+    "center": [
+      1766,
+      219
+    ],
+    "base": -144.15,
+    "anchor": [
+      0,
+      47.85,
+      0
+    ],
+    "height": 55.0,
+    "rotation": 27,
+    "previewAzimuth": 28,
+    "keywords": "エステムコート神戸三宮プライム 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000321",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000322",
+    "name": "三宮ビル北館",
+    "center": [
+      1404,
+      431
+    ],
+    "base": -144.25,
+    "anchor": [
+      0,
+      53.97,
+      0
+    ],
+    "height": 62.036,
+    "rotation": 116,
+    "previewAzimuth": 28,
+    "keywords": "三宮ビル北館 神戸 兵庫 Kobe",
+    "path": "asset/building/JP/28110/B000322",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000460",
+    "name": "御影タワーレジデンス",
+    "center": [
+      6801,
+      -2091
+    ],
+    "base": -139.25,
+    "height": 170.0,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 御影タワーレジデンス",
+    "path": "asset/building/JP/28110/B000460",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000461",
+    "name": "RICイーストコート3番街",
+    "center": [
+      8125,
+      558
+    ],
+    "base": -152.25,
+    "height": 140.0,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe RICイーストコート3番街",
+    "path": "asset/building/JP/28110/B000461",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000462",
+    "name": "ウエストコート3番街1番館",
+    "center": [
+      7972,
+      553
+    ],
+    "base": -152.25,
+    "height": 123.2,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ウエストコート3番街1番館",
+    "path": "asset/building/JP/28110/B000462",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000463",
+    "name": "ウェルブ六甲道1番街",
+    "center": [
+      5228,
+      -1827
+    ],
+    "base": -132.25,
+    "height": 122.4,
+    "rotation": 21,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ウェルブ六甲道1番街",
+    "path": "asset/building/JP/28110/B000463",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000464",
+    "name": "RICセントラルタワー",
+    "center": [
+      7962,
+      742
+    ],
+    "base": -152.25,
+    "height": 120.0,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe RICセントラルタワー",
+    "path": "asset/building/JP/28110/B000464",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000465",
+    "name": "キャナルタウン中央",
+    "center": [
+      -1537,
+      3326
+    ],
+    "base": -150.25,
+    "height": 118.75,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe キャナルタウン中央",
+    "path": "asset/building/JP/28110/B000465",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000466",
+    "name": "キャナルタウンウエスト 7号棟",
+    "center": [
+      -1780,
+      3505
+    ],
+    "base": -150.25,
+    "height": 118.55,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe キャナルタウンウエスト 7号棟",
+    "path": "asset/building/JP/28110/B000466",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000467",
+    "name": "HAT神戸灘の浜2番館",
+    "center": [
+      3521,
+      -509
+    ],
+    "base": -150.25,
+    "height": 114.25,
+    "rotation": 20,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe HAT神戸灘の浜2番館",
+    "path": "asset/building/JP/28110/B000467",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000468",
+    "name": "アスタ新長田タワーズコート3番館 スカイマークタワー",
+    "center": [
+      -3057,
+      4815
+    ],
+    "base": -150.25,
+    "height": 113.4,
+    "rotation": -30,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe アスタ新長田タワーズコート3番館 スカイマークタワー",
+    "path": "asset/building/JP/28110/B000468",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000469",
+    "name": "ウェルブ六甲道2番街",
+    "center": [
+      5348,
+      -1880
+    ],
+    "base": -136.25,
+    "height": 111.4,
+    "rotation": 24,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ウェルブ六甲道2番街",
+    "path": "asset/building/JP/28110/B000469",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000470",
+    "name": "HAT神戸脇の浜18号棟",
+    "center": [
+      2583,
+      21
+    ],
+    "base": -150.25,
+    "height": 108.56,
+    "rotation": 21,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe HAT神戸脇の浜18号棟",
+    "path": "asset/building/JP/28110/B000470",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000471",
+    "name": "ピフレ新長田",
+    "center": [
+      -3208,
+      4464
+    ],
+    "base": -147.25,
+    "height": 107.2,
+    "rotation": -34,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ピフレ新長田",
+    "path": "asset/building/JP/28110/B000471",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000472",
+    "name": "ワコーレKOBE灘タワー",
+    "center": [
+      3156,
+      -977
+    ],
+    "base": -127.25,
+    "height": 104.6,
+    "rotation": 21,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ワコーレKOBE灘タワー",
+    "path": "asset/building/JP/28110/B000472",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000473",
+    "name": "KiLaLa住吉",
+    "center": [
+      7377,
+      -2387
+    ],
+    "base": -131.25,
+    "height": 103.38,
+    "rotation": 22,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe KiLaLa住吉",
+    "path": "asset/building/JP/28110/B000473",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000474",
+    "name": "HAT神戸灘の浜1番館",
+    "center": [
+      3438,
+      -493
+    ],
+    "base": -150.25,
+    "height": 103.0,
+    "rotation": 20,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe HAT神戸灘の浜1番館",
+    "path": "asset/building/JP/28110/B000474",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000475",
+    "name": "アスタプラザ ウエスト",
+    "center": [
+      -3284,
+      4698
+    ],
+    "base": -147.25,
+    "height": 101.75,
+    "rotation": -30,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe アスタプラザ ウエスト",
+    "path": "asset/building/JP/28110/B000475",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000476",
+    "name": "キャナルタウンイースト シティハイツキャナルタウン",
+    "center": [
+      -1394,
+      3233
+    ],
+    "base": -150.25,
+    "height": 100.8,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe キャナルタウンイースト シティハイツキャナルタウン",
+    "path": "asset/building/JP/28110/B000476",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000477",
+    "name": "プラウドタワー住吉",
+    "center": [
+      7934,
+      -2556
+    ],
+    "base": -130.25,
+    "height": 99.95,
+    "rotation": 22,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe プラウドタワー住吉",
+    "path": "asset/building/JP/28110/B000477",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000478",
+    "name": "住吉川リバーサイドフォーラム ザ・レジデンス",
+    "center": [
+      7842,
+      -2494
+    ],
+    "base": -131.25,
+    "height": 98.95,
+    "rotation": 21,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 住吉川リバーサイドフォーラム ザ・レジデンス",
+    "path": "asset/building/JP/28110/B000478",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000479",
+    "name": "ビュータワー住吉館",
+    "center": [
+      7708,
+      -2535
+    ],
+    "base": -129.25,
+    "height": 91.6,
+    "rotation": 22,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ビュータワー住吉館",
+    "path": "asset/building/JP/28110/B000479",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000480",
+    "name": "イーストコート8番街1番館",
+    "center": [
+      8527,
+      1049
+    ],
+    "base": -150.25,
+    "height": 87.0,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe イーストコート8番街1番館",
+    "path": "asset/building/JP/28110/B000480",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000481",
+    "name": "新長田ジョイプラザ",
+    "center": [
+      -3319,
+      4525
+    ],
+    "base": -147.25,
+    "height": 82.0,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 新長田ジョイプラザ",
+    "path": "asset/building/JP/28110/B000481",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000483",
+    "name": "アスタ新長田タワーズコート6番館 ノーススクエア",
+    "center": [
+      -3065,
+      4937
+    ],
+    "base": -150.25,
+    "height": 70.0,
+    "rotation": -31,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe アスタ新長田タワーズコート6番館 ノーススクエア",
+    "path": "asset/building/JP/28110/B000483",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000484",
+    "name": "アスタ新長田タワーズコート2番館タワー棟",
+    "center": [
+      -3177,
+      4796
+    ],
+    "base": -148.25,
+    "height": 70.0,
+    "rotation": -31,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe アスタ新長田タワーズコート2番館タワー棟",
+    "path": "asset/building/JP/28110/B000484",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000485",
+    "name": "HAT神戸脇の浜2号棟",
+    "center": [
+      2627,
+      -7
+    ],
+    "base": -150.25,
+    "height": 71.64,
+    "rotation": 23,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe HAT神戸脇の浜2号棟",
+    "path": "asset/building/JP/28110/B000485",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000486",
+    "name": "イーストコート4番街8番館",
+    "center": [
+      8394,
+      519
+    ],
+    "base": -152.25,
+    "height": 59.160000000000004,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe イーストコート4番街8番館",
+    "path": "asset/building/JP/28110/B000486",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000487",
+    "name": "RICイーストコート11番街",
+    "center": [
+      8249,
+      1140
+    ],
+    "base": -150.25,
+    "height": 62.28,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe RICイーストコート11番街",
+    "path": "asset/building/JP/28110/B000487",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000491",
+    "name": "サンシティタワー神戸",
+    "center": [
+      2830,
+      -135
+    ],
+    "base": -150.25,
+    "height": 131.8,
+    "rotation": 20,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe サンシティタワー神戸",
+    "path": "asset/building/JP/28110/B000491",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000492",
+    "name": "旧P&G日本本社 テクニカルセンター",
+    "center": [
+      8172,
+      715
+    ],
+    "base": -151.25,
+    "height": 131.4,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 旧P&G日本本社 テクニカルセンター",
+    "path": "asset/building/JP/28110/B000492",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000493",
+    "name": "須磨コーストタワー",
+    "center": [
+      -5097,
+      5788
+    ],
+    "base": -150.25,
+    "height": 115.92,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 須磨コーストタワー",
+    "path": "asset/building/JP/28110/B000493",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000494",
+    "name": "シティタワーグラン須磨鷹取",
+    "center": [
+      -4243,
+      4951
+    ],
+    "base": -145.25,
+    "height": 96.25,
+    "rotation": -35,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe シティタワーグラン須磨鷹取",
+    "path": "asset/building/JP/28110/B000494",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000495",
+    "name": "神戸ベイシェラトン ホテル&タワーズ",
+    "center": [
+      8187,
+      826
+    ],
+    "base": -151.25,
+    "height": 93.85,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 神戸ベイシェラトン ホテル&タワーズ",
+    "path": "asset/building/JP/28110/B000495",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000496",
+    "name": "シマブンビル",
+    "center": [
+      3392,
+      -642
+    ],
+    "base": -148.25,
+    "height": 84.5,
+    "rotation": 22,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe シマブンビル",
+    "path": "asset/building/JP/28110/B000496",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000497",
+    "name": "神戸ファッションプラザ",
+    "center": [
+      8245,
+      984
+    ],
+    "base": -150.25,
+    "height": 81.01,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 神戸ファッションプラザ",
+    "path": "asset/building/JP/28110/B000497",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000498",
+    "name": "兵庫駅前ビル",
+    "center": [
+      -1410,
+      3095
+    ],
+    "base": -150.25,
+    "height": 71.0,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 兵庫駅前ビル",
+    "path": "asset/building/JP/28110/B000498",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000499",
+    "name": "ローレルハイツ神戸 1号棟",
+    "center": [
+      -1693,
+      3280
+    ],
+    "base": -150.25,
+    "height": 70.1,
+    "rotation": -32,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe ローレルハイツ神戸 1号棟",
+    "path": "asset/building/JP/28110/B000499",
+    "landscape": "L000028"
+  },
+  {
+    "id": "B000500",
+    "name": "神戸女子学生会館 学生寮",
+    "center": [
+      8013,
+      1141
+    ],
+    "base": -150.25,
+    "height": 62.28,
+    "rotation": 18,
+    "previewAzimuth": -38,
+    "keywords": "神戸市 Kobe 神戸女子学生会館 学生寮",
+    "path": "asset/building/JP/28110/B000500",
+    "landscape": "L000028"
+  },
+  {
+    "id": "L000031",
+    "name": "つくばエキスポセンター",
+    "keywords": "TSUKUBA　/　IBARAKI つくば市 吾妻 つくばエキスポセンター Tsukuba Expo Center プラネタリウム つくば博",
+    "location": "36.086397° N　140.110027° E　JST",
+    "path": "asset/landscape/JP/08220/L000031",
+    "region": "R000030"
+  },
+  {
+    "id": "B000056",
+    "name": "つくばエキスポセンター",
+    "center": [
+      33.36,
+      -7.55
+    ],
+    "base": 0,
+    "height": 25.06,
+    "rotation": 28,
+    "previewAzimuth": -9,
+    "keywords": "つくば市 吾妻 つくばエキスポセンター Tsukuba Expo Center プラネタリウム つくば博",
+    "path": "asset/building/JP/08220/B000056",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000200",
+    "name": "H-IIロケット実物大模型",
+    "center": [
+      99.4,
+      23.5
+    ],
+    "base": 0,
+    "height": 52.61,
+    "rotation": -104,
+    "previewAzimuth": 12,
+    "keywords": "つくば市 吾妻 H-IIロケット実物大模型 H2 NIPPON",
+    "path": "asset/building/JP/08220/B000200",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000201",
+    "name": "中央公園レストハウス",
+    "center": [
+      25.2,
+      104.6
+    ],
+    "base": 0,
+    "height": 9.1,
+    "rotation": -15,
+    "previewAzimuth": 159,
+    "keywords": "つくば市 吾妻 中央公園レストハウス 市民ギャラリー",
+    "path": "asset/building/JP/08220/B000201",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000202",
+    "name": "ダイアパレスつくば学園都市",
+    "center": [
+      -151.8,
+      -59.4
+    ],
+    "base": 0,
+    "height": 46,
+    "rotation": 28,
+    "previewAzimuth": -43,
+    "keywords": "つくば市 吾妻 ダイアパレスつくば学園都市 ",
+    "path": "asset/building/JP/08220/B000202",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000203",
+    "name": "関財吾妻3丁目住宅 825号棟",
+    "center": [
+      -68.9,
+      -78.6
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 825号棟 ",
+    "path": "asset/building/JP/08220/B000203",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000204",
+    "name": "関財吾妻3丁目住宅 826号棟",
+    "center": [
+      -31.8,
+      -97.4
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 826号棟 ",
+    "path": "asset/building/JP/08220/B000204",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000205",
+    "name": "関財吾妻3丁目住宅 827号棟",
+    "center": [
+      1.9,
+      -112.3
+    ],
+    "base": 0,
+    "height": 12.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 827号棟 ",
+    "path": "asset/building/JP/08220/B000205",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000206",
+    "name": "関財吾妻3丁目住宅 828号棟",
+    "center": [
+      -82.9,
+      -104.6
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 828号棟 ",
+    "path": "asset/building/JP/08220/B000206",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000207",
+    "name": "関財吾妻3丁目住宅 829号棟",
+    "center": [
+      -45.8,
+      -122.9
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 829号棟 ",
+    "path": "asset/building/JP/08220/B000207",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000208",
+    "name": "関財吾妻3丁目住宅 830号棟",
+    "center": [
+      -97.8,
+      -132.1
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 830号棟 ",
+    "path": "asset/building/JP/08220/B000208",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000209",
+    "name": "関財吾妻3丁目住宅 831号棟",
+    "center": [
+      -60.2,
+      -149.9
+    ],
+    "base": 0,
+    "height": 15.9,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 831号棟 ",
+    "path": "asset/building/JP/08220/B000209",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000210",
+    "name": "関財吾妻3丁目住宅 832号棟",
+    "center": [
+      37.1,
+      -130.6
+    ],
+    "base": 0,
+    "height": 26.4,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 関財吾妻3丁目住宅 832号棟 ",
+    "path": "asset/building/JP/08220/B000210",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000211",
+    "name": "つくば文化会館アルス",
+    "center": [
+      213,
+      207
+    ],
+    "base": 0,
+    "height": 16.7,
+    "rotation": 28,
+    "previewAzimuth": 67,
+    "keywords": "つくば市 吾妻 つくば文化会館アルス つくば市立中央図書館 茨城県つくば美術館",
+    "path": "asset/building/JP/08220/B000211",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000212",
+    "name": "つくば市立吾妻小学校",
+    "center": [
+      -37,
+      216
+    ],
+    "base": 0,
+    "height": 11.6,
+    "rotation": -15,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 つくば市立吾妻小学校 ",
+    "path": "asset/building/JP/08220/B000212",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000213",
+    "name": "日本国際学園大学 つくばキャンパス",
+    "center": [
+      -158,
+      -221
+    ],
+    "base": 0,
+    "height": 16.4,
+    "rotation": 28,
+    "previewAzimuth": 19,
+    "keywords": "つくば市 吾妻 日本国際学園大学 つくばキャンパス ",
+    "path": "asset/building/JP/08220/B000213",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000400",
+    "name": "つくばビルディング（旧つくば三井ビル）",
+    "center": [
+      183,
+      761
+    ],
+    "base": 0,
+    "height": 88,
+    "rotation": 27,
+    "previewAzimuth": 47,
+    "keywords": "茨城県 つくば市 つくば駅 つくばビルディング（旧つくば三井ビル）",
+    "path": "asset/building/JP/08220/B000400",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000401",
+    "name": "レ・ジェイドつくば Station Front",
+    "center": [
+      129,
+      681
+    ],
+    "base": 0,
+    "height": 59.4,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 レ・ジェイドつくば Station Front",
+    "path": "asset/building/JP/08220/B000401",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000402",
+    "name": "ダイワロイネットホテルつくば",
+    "center": [
+      50,
+      498
+    ],
+    "base": 0,
+    "height": 36.6,
+    "rotation": 27,
+    "previewAzimuth": 155,
+    "keywords": "茨城県 つくば市 つくば駅 ダイワロイネットホテルつくば",
+    "path": "asset/building/JP/08220/B000402",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000403",
+    "name": "トナリエつくばスクエア CREO",
+    "center": [
+      204,
+      637
+    ],
+    "base": 0,
+    "height": 39,
+    "rotation": 27,
+    "previewAzimuth": 142,
+    "keywords": "茨城県 つくば市 つくば駅 トナリエつくばスクエア CREO",
+    "path": "asset/building/JP/08220/B000403",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000404",
+    "name": "つくば南1駐車場",
+    "center": [
+      79,
+      572
+    ],
+    "base": 0,
+    "height": 20.4,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 つくば南1駐車場",
+    "path": "asset/building/JP/08220/B000404",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000405",
+    "name": "d_ll TSUKUBA（ディールつくば）",
+    "center": [
+      82,
+      389
+    ],
+    "base": 0,
+    "height": 23.9,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 d_ll TSUKUBA（ディールつくば）",
+    "path": "asset/building/JP/08220/B000405",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000406",
+    "name": "大和ハウスつくば駅前ビル",
+    "center": [
+      59,
+      341
+    ],
+    "base": 0,
+    "height": 19.1,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 大和ハウスつくば駅前ビル",
+    "path": "asset/building/JP/08220/B000406",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000407",
+    "name": "D-Parking つくば駅前ビル駐車場",
+    "center": [
+      26,
+      350
+    ],
+    "base": 0,
+    "height": 18.1,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 D-Parking つくば駅前ビル駐車場",
+    "path": "asset/building/JP/08220/B000407",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000408",
+    "name": "つくば北1駐車場",
+    "center": [
+      13,
+      409
+    ],
+    "base": 0,
+    "height": 12.6,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 つくば北1駐車場",
+    "path": "asset/building/JP/08220/B000408",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000409",
+    "name": "メイツつくば",
+    "center": [
+      -146,
+      633
+    ],
+    "base": 0,
+    "height": 45.1,
+    "rotation": -63,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 メイツつくば",
+    "path": "asset/building/JP/08220/B000409",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000410",
+    "name": "つくばテラス アリーナレジデンス",
+    "center": [
+      -75,
+      777
+    ],
+    "base": 0,
+    "height": 35.1,
+    "rotation": -63,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 つくばテラス アリーナレジデンス",
+    "path": "asset/building/JP/08220/B000410",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000411",
+    "name": "つくばテラス ブルーム・カーム・ディライトレジデンス",
+    "center": [
+      -6,
+      765
+    ],
+    "base": 0,
+    "height": 44.9,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 つくばテラス ブルーム・カーム・ディライトレジデンス",
+    "path": "asset/building/JP/08220/B000411",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000412",
+    "name": "URつくば・吾妻一丁目",
+    "center": [
+      -99,
+      714
+    ],
+    "base": 0,
+    "height": 32.4,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 URつくば・吾妻一丁目",
+    "path": "asset/building/JP/08220/B000412",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000413",
+    "name": "旧吾妻二丁目住宅 701号棟",
+    "center": [
+      -181,
+      523
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 701号棟",
+    "path": "asset/building/JP/08220/B000413",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000414",
+    "name": "旧吾妻二丁目住宅 702号棟",
+    "center": [
+      -197,
+      497
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 702号棟",
+    "path": "asset/building/JP/08220/B000414",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000415",
+    "name": "旧吾妻二丁目住宅 703号棟",
+    "center": [
+      -211,
+      470
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 703号棟",
+    "path": "asset/building/JP/08220/B000415",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000416",
+    "name": "旧吾妻二丁目住宅 704号棟",
+    "center": [
+      -230,
+      448
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 704号棟",
+    "path": "asset/building/JP/08220/B000416",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000417",
+    "name": "旧吾妻二丁目住宅 705号棟",
+    "center": [
+      -241,
+      420
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 705号棟",
+    "path": "asset/building/JP/08220/B000417",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000418",
+    "name": "旧吾妻二丁目住宅 706号棟",
+    "center": [
+      -115,
+      493
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 706号棟",
+    "path": "asset/building/JP/08220/B000418",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000419",
+    "name": "旧吾妻二丁目住宅 707号棟",
+    "center": [
+      -72,
+      473
+    ],
+    "base": 0,
+    "height": 15.39,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 707号棟",
+    "path": "asset/building/JP/08220/B000419",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000420",
+    "name": "旧吾妻二丁目住宅 708号棟",
+    "center": [
+      -99,
+      437
+    ],
+    "base": 0,
+    "height": 29.63,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 708号棟",
+    "path": "asset/building/JP/08220/B000420",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000421",
+    "name": "旧吾妻二丁目住宅 709号棟",
+    "center": [
+      -141,
+      349
+    ],
+    "base": 0,
+    "height": 29.63,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 709号棟",
+    "path": "asset/building/JP/08220/B000421",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000422",
+    "name": "旧吾妻二丁目住宅 710号棟",
+    "center": [
+      -289,
+      380
+    ],
+    "base": 0,
+    "height": 29.63,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 710号棟",
+    "path": "asset/building/JP/08220/B000422",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000423",
+    "name": "旧吾妻二丁目住宅 711号棟",
+    "center": [
+      -235,
+      324
+    ],
+    "base": 0,
+    "height": 47.1,
+    "rotation": -37,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 711号棟",
+    "path": "asset/building/JP/08220/B000423",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000424",
+    "name": "旧吾妻二丁目住宅 712号棟",
+    "center": [
+      -288,
+      294
+    ],
+    "base": 0,
+    "height": 47.1,
+    "rotation": -37,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 712号棟",
+    "path": "asset/building/JP/08220/B000424",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000425",
+    "name": "旧吾妻二丁目住宅 713号棟",
+    "center": [
+      -209,
+      250
+    ],
+    "base": 0,
+    "height": 47.1,
+    "rotation": -37,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 旧吾妻二丁目住宅 713号棟",
+    "path": "asset/building/JP/08220/B000425",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000426",
+    "name": "筑波銀行つくば本部ビル",
+    "center": [
+      133,
+      779
+    ],
+    "base": 0,
+    "height": 49.5,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 筑波銀行つくば本部ビル",
+    "path": "asset/building/JP/08220/B000426",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000427",
+    "name": "トナリエつくばスクエア Q’t",
+    "center": [
+      151,
+      513
+    ],
+    "base": 0,
+    "height": 20.1,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 トナリエつくばスクエア Q’t",
+    "path": "asset/building/JP/08220/B000427",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000428",
+    "name": "トナリエつくばスクエア MOG",
+    "center": [
+      116,
+      553
+    ],
+    "base": 0,
+    "height": 17,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 トナリエつくばスクエア MOG",
+    "path": "asset/building/JP/08220/B000428",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000429",
+    "name": "BiViつくば",
+    "center": [
+      250,
+      529
+    ],
+    "base": 0,
+    "height": 23.5,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 BiViつくば",
+    "path": "asset/building/JP/08220/B000429",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000430",
+    "name": "OSIつくば吾妻Ⅱ",
+    "center": [
+      71,
+      724
+    ],
+    "base": 0,
+    "height": 35,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 OSIつくば吾妻Ⅱ",
+    "path": "asset/building/JP/08220/B000430",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000431",
+    "name": "T.S BUIL",
+    "center": [
+      257,
+      578
+    ],
+    "base": 0,
+    "height": 33.5,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 T.S BUIL",
+    "path": "asset/building/JP/08220/B000431",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000432",
+    "name": "ホテル日航つくば 本館",
+    "center": [
+      337,
+      440
+    ],
+    "base": 0,
+    "height": 44.8,
+    "rotation": 27,
+    "previewAzimuth": -27,
+    "keywords": "茨城県 つくば市 つくば駅 ホテル日航つくば 本館",
+    "path": "asset/building/JP/08220/B000432",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000501",
+    "name": "吾妻二丁目住宅 801号棟",
+    "center": [
+      321,
+      259
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 801号棟",
+    "path": "asset/building/JP/08220/B000501",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000502",
+    "name": "吾妻二丁目住宅 802号棟",
+    "center": [
+      357,
+      241
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 802号棟",
+    "path": "asset/building/JP/08220/B000502",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000503",
+    "name": "吾妻二丁目住宅 803号棟",
+    "center": [
+      303,
+      225
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 803号棟",
+    "path": "asset/building/JP/08220/B000503",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000504",
+    "name": "吾妻二丁目住宅 804号棟",
+    "center": [
+      293,
+      208
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 804号棟",
+    "path": "asset/building/JP/08220/B000504",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000505",
+    "name": "吾妻二丁目住宅 805号棟",
+    "center": [
+      402,
+      200
+    ],
+    "height": 37,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 805号棟",
+    "anchor": [
+      0,
+      32.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000505",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000506",
+    "name": "吾妻二丁目住宅 806号棟",
+    "center": [
+      346,
+      181
+    ],
+    "height": 34,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 806号棟",
+    "anchor": [
+      0,
+      29.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000506",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000507",
+    "name": "吾妻二丁目住宅 807号棟",
+    "center": [
+      291,
+      177
+    ],
+    "height": 37,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 807号棟",
+    "anchor": [
+      0,
+      32.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000507",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000508",
+    "name": "吾妻二丁目住宅 808号棟",
+    "center": [
+      385,
+      130
+    ],
+    "height": 24,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 808号棟",
+    "path": "asset/building/JP/08220/B000508",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000509",
+    "name": "吾妻二丁目住宅 809号棟",
+    "center": [
+      336,
+      76
+    ],
+    "height": 24,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 809号棟",
+    "path": "asset/building/JP/08220/B000509",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000510",
+    "name": "吾妻二丁目住宅 810号棟",
+    "center": [
+      309,
+      26
+    ],
+    "height": 24,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 810号棟",
+    "path": "asset/building/JP/08220/B000510",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000511",
+    "name": "吾妻二丁目住宅 811号棟",
+    "center": [
+      234,
+      146
+    ],
+    "height": 12.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 811号棟",
+    "path": "asset/building/JP/08220/B000511",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000512",
+    "name": "吾妻二丁目住宅 812号棟",
+    "center": [
+      316,
+      111
+    ],
+    "height": 12.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 812号棟",
+    "path": "asset/building/JP/08220/B000512",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000513",
+    "name": "吾妻二丁目住宅 813号棟",
+    "center": [
+      277,
+      108
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 813号棟",
+    "path": "asset/building/JP/08220/B000513",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000514",
+    "name": "吾妻二丁目住宅 814号棟",
+    "center": [
+      236,
+      102
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 814号棟",
+    "path": "asset/building/JP/08220/B000514",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000515",
+    "name": "吾妻二丁目住宅 815号棟",
+    "center": [
+      200,
+      95
+    ],
+    "height": 12.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 815号棟",
+    "path": "asset/building/JP/08220/B000515",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000516",
+    "name": "吾妻二丁目住宅 816号棟",
+    "center": [
+      288,
+      68
+    ],
+    "height": 12.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 816号棟",
+    "path": "asset/building/JP/08220/B000516",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000517",
+    "name": "吾妻二丁目住宅 817号棟",
+    "center": [
+      248,
+      62
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 817号棟",
+    "path": "asset/building/JP/08220/B000517",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000518",
+    "name": "吾妻二丁目住宅 818号棟",
+    "center": [
+      206,
+      55
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 818号棟",
+    "path": "asset/building/JP/08220/B000518",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000519",
+    "name": "吾妻二丁目住宅 819号棟",
+    "center": [
+      258,
+      31
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 819号棟",
+    "path": "asset/building/JP/08220/B000519",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000520",
+    "name": "吾妻二丁目住宅 820号棟",
+    "center": [
+      216,
+      20
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 820号棟",
+    "path": "asset/building/JP/08220/B000520",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000521",
+    "name": "吾妻二丁目住宅 821号棟",
+    "center": [
+      264,
+      -10
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 821号棟",
+    "path": "asset/building/JP/08220/B000521",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000522",
+    "name": "吾妻二丁目住宅 822号棟",
+    "center": [
+      222,
+      -19
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 822号棟",
+    "path": "asset/building/JP/08220/B000522",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000523",
+    "name": "吾妻二丁目住宅 823号棟",
+    "center": [
+      275,
+      -41
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 823号棟",
+    "path": "asset/building/JP/08220/B000523",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000524",
+    "name": "吾妻二丁目住宅 824号棟",
+    "center": [
+      233,
+      -53
+    ],
+    "height": 15.9,
+    "base": 0,
+    "rotation": -13,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻二丁目住宅 824号棟",
+    "path": "asset/building/JP/08220/B000524",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000525",
+    "name": "つくば市立吾妻幼稚園",
+    "center": [
+      461,
+      146
+    ],
+    "height": 8.5,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 つくば市立吾妻幼稚園",
+    "path": "asset/building/JP/08220/B000525",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000526",
+    "name": "デュオヒルズつくば吾妻",
+    "center": [
+      606,
+      201
+    ],
+    "height": 38,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 デュオヒルズつくば吾妻",
+    "anchor": [
+      0,
+      33.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000526",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000527",
+    "name": "コルサムSIつくば吾妻",
+    "center": [
+      517,
+      244
+    ],
+    "height": 33,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 コルサムSIつくば吾妻",
+    "anchor": [
+      0,
+      28.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000527",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000528",
+    "name": "サーパス吾妻学園都市",
+    "center": [
+      492,
+      370
+    ],
+    "height": 47,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 サーパス吾妻学園都市",
+    "anchor": [
+      0,
+      42.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000528",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000529",
+    "name": "筑波地方合同庁舎",
+    "center": [
+      459,
+      294
+    ],
+    "height": 16.4,
+    "base": 0,
+    "rotation": 117,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 筑波地方合同庁舎",
+    "path": "asset/building/JP/08220/B000529",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000530",
+    "name": "セントラルビルつくば",
+    "center": [
+      421,
+      274
+    ],
+    "height": 23,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 セントラルビルつくば",
+    "path": "asset/building/JP/08220/B000530",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000531",
+    "name": "筑波学園郵便局",
+    "center": [
+      509,
+      396
+    ],
+    "height": 14,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 筑波学園郵便局",
+    "path": "asset/building/JP/08220/B000531",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000532",
+    "name": "常陽銀行 研究学園都市支店",
+    "center": [
+      478,
+      444
+    ],
+    "height": 36,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 常陽銀行 研究学園都市支店",
+    "anchor": [
+      0,
+      31.6,
+      0
+    ],
+    "path": "asset/building/JP/08220/B000532",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000533",
+    "name": "パークヒルつくば吾妻 3号棟",
+    "center": [
+      380,
+      -146
+    ],
+    "height": 27,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 パークヒルつくば吾妻 3号棟",
+    "path": "asset/building/JP/08220/B000533",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000534",
+    "name": "吾妻東児童館",
+    "center": [
+      661,
+      -153
+    ],
+    "height": 5,
+    "base": 0,
+    "rotation": 27,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 吾妻東児童館",
+    "path": "asset/building/JP/08220/B000534",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000535",
+    "name": "OSIつくば吾妻Ⅲ",
+    "center": [
+      763,
+      173
+    ],
+    "height": 29,
+    "base": 0,
+    "rotation": -16,
+    "previewAzimuth": -30,
+    "keywords": "茨城県 つくば市 吾妻 OSIつくば吾妻Ⅲ",
+    "path": "asset/building/JP/08220/B000535",
+    "landscape": "L000031"
+  },
+  {
+    "id": "B000536",
+    "name": "九段第2合同庁舎",
+    "keywords": "東京法務局 九段南 Kudan",
+    "path": "asset/building/JP/13101/B000536",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7548",
+      "gml_id": "bldg_40b8518d-f3f8-4734-b6ce-8a1dc1979e70"
+    },
+    "center": [
+      -986.85,
+      1300.48
+    ],
+    "height": 60.5,
+    "sourceCenter": [
+      125.8125,
+      229.9375
+    ],
+    "rotation": -25,
+    "previewAzimuth": 28,
+    "groundElevation": 4.625,
+    "anchor": [
+      0,
+      55,
+      0
+    ]
+  },
+  {
+    "id": "B000537",
+    "name": "九段合同庁舎",
+    "keywords": "東京地方検察庁九段庁舎 特別捜査部",
+    "path": "asset/building/JP/13101/B000537",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7429",
+      "gml_id": "bldg_6028223a-0602-4308-a242-49b0eba41f03"
+    },
+    "center": [
+      -979.61,
+      1221.58
+    ],
+    "height": 63.75,
+    "sourceCenter": [
+      199.0,
+      199.5625
+    ],
+    "rotation": -27,
+    "previewAzimuth": 28,
+    "groundElevation": 4.5,
+    "anchor": [
+      0,
+      51,
+      0
+    ]
+  },
+  {
+    "id": "B000538",
+    "name": "東京パークタワー",
+    "keywords": "神保町 Tokyo Park Tower",
+    "path": "asset/building/JP/13101/B000538",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7791",
+      "gml_id": "bldg_74ced382-a5a4-4dfc-bd0b-5ede9b959d1a"
+    },
+    "center": [
+      -1176.65,
+      917.67
+    ],
+    "height": 104.375,
+    "sourceCenter": [
+      547.75,
+      297.3125
+    ],
+    "rotation": 1,
+    "previewAzimuth": 28,
+    "groundElevation": 4.0,
+    "anchor": [
+      0,
+      90,
+      -6
+    ]
+  },
+  {
+    "id": "B000539",
+    "name": "共立女子大学 本館",
+    "keywords": "神田一ツ橋 Kyoritsu",
+    "path": "asset/building/JP/13101/B000539",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7501",
+      "gml_id": "bldg_3ce93b54-f7ce-4f94-851b-756ef1d61d41"
+    },
+    "center": [
+      -1070.51,
+      985.42
+    ],
+    "height": 69.875,
+    "sourceCenter": [
+      451.5,
+      216.125
+    ],
+    "rotation": 7,
+    "previewAzimuth": 28,
+    "groundElevation": 3.5,
+    "anchor": [
+      0,
+      54,
+      0
+    ]
+  },
+  {
+    "id": "B000540",
+    "name": "神保町三井ビルディング",
+    "keywords": "神田神保町 Jimbocho Mitsui",
+    "path": "asset/building/JP/13101/B000540",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7801",
+      "gml_id": "bldg_28349c1f-842e-481e-be63-819660f9a129"
+    },
+    "center": [
+      -1208.76,
+      814.36
+    ],
+    "height": 101.25,
+    "sourceCenter": [
+      655.9375,
+      297.25
+    ],
+    "rotation": 1,
+    "previewAzimuth": 28,
+    "groundElevation": 1.75,
+    "anchor": [
+      0,
+      92,
+      0
+    ]
+  },
+  {
+    "id": "B000541",
+    "name": "テラススクエア",
+    "keywords": "神田錦町 旧博報堂本館 Terrace Square",
+    "path": "asset/building/JP/13101/B000541",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7409",
+      "gml_id": "bldg_2e813bd9-ad04-4c9d-98e7-443221d0c15f"
+    },
+    "center": [
+      -1113.86,
+      804.44
+    ],
+    "height": 78.625,
+    "sourceCenter": [
+      637.1875,
+      203.6875
+    ],
+    "rotation": 2,
+    "previewAzimuth": 28,
+    "groundElevation": 4.5,
+    "anchor": [
+      0,
+      68,
+      -18
+    ]
+  },
+  {
+    "id": "B000542",
+    "name": "学術総合センター",
+    "keywords": "一橋大学 千代田キャンパス 国立情報学研究所 一橋講堂",
+    "path": "asset/building/JP/13101/B000542",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7060",
+      "gml_id": "bldg_105d0a6a-dcfb-4b98-b340-b066df6e43c7"
+    },
+    "center": [
+      -955.43,
+      953.05
+    ],
+    "height": 113.375,
+    "sourceCenter": [
+      448.1875,
+      96.625
+    ],
+    "rotation": 10,
+    "previewAzimuth": 28,
+    "groundElevation": 3.5,
+    "anchor": [
+      -12,
+      105,
+      -13
+    ]
+  },
+  {
+    "id": "B000543",
+    "name": "住友商事竹橋ビル",
+    "keywords": "一ツ橋 Sumitomo Takebashi",
+    "path": "asset/building/JP/13101/B000543",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6820",
+      "gml_id": "bldg_36eafd32-c83d-4ca3-b617-8d7cf7cac32f"
+    },
+    "center": [
+      -865.86,
+      1040.56
+    ],
+    "height": 79.125,
+    "sourceCenter": [
+      338.0,
+      37.125
+    ],
+    "rotation": -7,
+    "previewAzimuth": 28,
+    "groundElevation": 2.875,
+    "anchor": [
+      -24,
+      66,
+      -15
+    ]
+  },
+  {
+    "id": "B000544",
+    "name": "丸紅ビル",
+    "keywords": "丸紅東京本社 Marubeni Takebashi",
+    "path": "asset/building/JP/13101/B000544",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6591",
+      "gml_id": "bldg_ca6c0db9-47da-4dda-89c1-bc278635abb4"
+    },
+    "center": [
+      -813.64,
+      752.56
+    ],
+    "height": 111.75,
+    "sourceCenter": [
+      597.4375,
+      -98.375
+    ],
+    "rotation": -2,
+    "previewAzimuth": 28,
+    "groundElevation": 4.25,
+    "anchor": [
+      0,
+      96,
+      0
+    ]
+  },
+  {
+    "id": "B000545",
+    "name": "日経ビル",
+    "keywords": "日本経済新聞社 東京本社 日経ホール Nikkei",
+    "path": "asset/building/JP/13101/B000545",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3630",
+      "gml_id": "bldg_d07a05ac-f485-44bf-95d4-235212a0c7d9"
+    },
+    "center": [
+      -679.08,
+      459.48
+    ],
+    "height": 150.625,
+    "sourceCenter": [
+      837.25,
+      -314.0
+    ],
+    "rotation": -6,
+    "previewAzimuth": 28,
+    "groundElevation": 1.25,
+    "anchor": [
+      0,
+      139,
+      0
+    ]
+  },
+  {
+    "id": "B000546",
+    "name": "JR神田万世橋ビル",
+    "keywords": "神田須田町 Manseibashi",
+    "path": "asset/building/JP/13101/B000546",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-713",
+      "gml_id": "bldg_d5cd10e1-e2f0-4fc4-8dd5-64744f0d6a12"
+    },
+    "center": [
+      -1753.68,
+      61.27
+    ],
+    "height": 82.375,
+    "sourceCenter": [
+      1537.0,
+      593.5625
+    ],
+    "rotation": -37,
+    "previewAzimuth": 28,
+    "groundElevation": 5.375,
+    "anchor": [
+      0,
+      74,
+      0
+    ]
+  },
+  {
+    "id": "B000556",
+    "name": "丸の内二重橋ビル",
+    "keywords": "Marunouchi Nijubashi",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-586",
+      "gml_id": "bldg_39bebf14-baf1-44d3-a45a-f83f590af963"
+    },
+    "sourceCenter": [
+      759.88,
+      -1530.31
+    ],
+    "path": "asset/building/JP/13101/B000556",
+    "center": [
+      497.82,
+      159.68
+    ],
+    "height": 151,
+    "rotation": -15,
+    "groundElevation": 3.0,
+    "anchor": [
+      0,
+      135.9,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000557",
+    "name": "東京ミッドタウン日比谷",
+    "keywords": "Tokyo Midtown Hibiya",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-3475",
+      "gml_id": "bldg_4ceebd36-bcd4-427a-baac-e16aefbbe170"
+    },
+    "sourceCenter": [
+      543.94,
+      -1988.88
+    ],
+    "path": "asset/building/JP/13101/B000557",
+    "center": [
+      996.01,
+      227.86
+    ],
+    "height": 193,
+    "rotation": -39,
+    "groundElevation": 2.0,
+    "anchor": [
+      0,
+      173.7,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000558",
+    "name": "虎ノ門ヒルズ ビジネスタワー",
+    "keywords": "Toranomon Hills Business Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-2741700000",
+      "gml_id": "bldg_b292bc75-5708-4a3b-a7ba-7166c829d25a"
+    },
+    "sourceCenter": [
+      -276.12,
+      -2642.0
+    ],
+    "path": "asset/building/JP/13103/B000558",
+    "center": [
+      1875.46,
+      832.76
+    ],
+    "height": 185,
+    "rotation": -21,
+    "groundElevation": 4.5,
+    "anchor": [
+      0,
+      166.5,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000559",
+    "name": "虎ノ門ヒルズ レジデンシャルタワー",
+    "keywords": "Toranomon Hills Residential Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-7001500000",
+      "gml_id": "bldg_70d240ff-cce9-408b-99c4-51c90077e09f"
+    },
+    "sourceCenter": [
+      -414.56,
+      -2832.25
+    ],
+    "path": "asset/building/JP/13103/B000559",
+    "center": [
+      2098.85,
+      901.99
+    ],
+    "height": 220,
+    "rotation": -24,
+    "groundElevation": 5.25,
+    "anchor": [
+      0,
+      198.0,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000560",
+    "name": "虎ノ門ヒルズ ステーションタワー",
+    "keywords": "Toranomon Hills Station Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-7000000000",
+      "gml_id": "bldg_fbf728df-a130-4f36-88e4-7267715cbf34"
+    },
+    "sourceCenter": [
+      -559.25,
+      -2667.56
+    ],
+    "path": "asset/building/JP/13103/B000560",
+    "center": [
+      1977.19,
+      1094.28
+    ],
+    "height": 266,
+    "rotation": -24,
+    "groundElevation": 4.125,
+    "anchor": [
+      0,
+      239.4,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000561",
+    "name": "霞が関ビルディング",
+    "keywords": "Kasumigaseki Building",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-1591",
+      "gml_id": "bldg_9cca769e-a7ac-4fb1-8ec5-c61b6677d18d"
+    },
+    "sourceCenter": [
+      -538.12,
+      -2254.12
+    ],
+    "path": "asset/building/JP/13101/B000561",
+    "center": [
+      1582.43,
+      1195.65
+    ],
+    "height": 148,
+    "rotation": -39,
+    "groundElevation": 7.5,
+    "anchor": [
+      0,
+      133.2,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000562",
+    "name": "オークラ プレステージタワー",
+    "keywords": "The Okura Tokyo Prestige Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-3862",
+      "gml_id": "bldg_8f1f7ae9-9540-4301-98e5-f6269903407b"
+    },
+    "sourceCenter": [
+      -797.56,
+      -2741.25
+    ],
+    "path": "asset/building/JP/13103/B000562",
+    "center": [
+      2127.16,
+      1296.26
+    ],
+    "height": 188,
+    "rotation": -27,
+    "groundElevation": 13.5,
+    "anchor": [
+      0,
+      169.2,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000563",
+    "name": "麻布台ヒルズ 森JPタワー",
+    "keywords": "Azabudai Hills Mori JP Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-11321",
+      "gml_id": "bldg_433bc5b3-db73-4644-ac24-a28d51b7ecd5"
+    },
+    "sourceCenter": [
+      -1139.44,
+      -3402.75
+    ],
+    "path": "asset/building/JP/13103/B000563",
+    "center": [
+      2854.6,
+      1426.15
+    ],
+    "height": 330,
+    "rotation": -25,
+    "groundElevation": 18.25,
+    "anchor": [
+      0,
+      297.0,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000564",
+    "name": "赤坂インターシティAIR",
+    "keywords": "Akasaka Intercity AIR",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-4788",
+      "gml_id": "bldg_5114fe31-9147-4b40-a814-dfd0118598e5"
+    },
+    "sourceCenter": [
+      -946.19,
+      -2402.81
+    ],
+    "path": "asset/building/JP/13103/B000564",
+    "center": [
+      1849.17,
+      1540.34
+    ],
+    "height": 182,
+    "rotation": -41,
+    "groundElevation": 8.125,
+    "anchor": [
+      0,
+      163.8,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000565",
+    "name": "山王パークタワー",
+    "keywords": "Sanno Park Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-4512",
+      "gml_id": "bldg_a6d57725-d221-4573-bdda-64180ab6cefd"
+    },
+    "sourceCenter": [
+      -1127.38,
+      -2052.12
+    ],
+    "path": "asset/building/JP/13101/B000565",
+    "center": [
+      1554.65,
+      1814.2
+    ],
+    "height": 183,
+    "rotation": -37,
+    "groundElevation": 8.375,
+    "anchor": [
+      0,
+      164.7,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000566",
+    "name": "赤坂Bizタワー",
+    "keywords": "Akasaka Biz Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13103-bldg-6570",
+      "gml_id": "bldg_cdacd3e0-8bdf-475f-b742-4505d6253f37"
+    },
+    "sourceCenter": [
+      -1510.56,
+      -2038.88
+    ],
+    "path": "asset/building/JP/13103/B000566",
+    "center": [
+      1666.81,
+      2187.75
+    ],
+    "height": 179,
+    "rotation": 14,
+    "groundElevation": 11.125,
+    "anchor": [
+      0,
+      161.1,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000567",
+    "name": "プルデンシャルタワー",
+    "keywords": "Prudential Tower",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-4674",
+      "gml_id": "bldg_cdbaa52e-2059-4d96-9f1e-e06fdef9e115"
+    },
+    "sourceCenter": [
+      -1313.44,
+      -1723.12
+    ],
+    "path": "asset/building/JP/13101/B000567",
+    "center": [
+      1305.91,
+      2093.85
+    ],
+    "height": 148,
+    "rotation": 28,
+    "groundElevation": 8.75,
+    "anchor": [
+      0,
+      133.2,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000568",
+    "name": "虎ノ門ヒルズ 森タワー",
+    "keywords": "Toranomon Hills Mori Tower",
+    "landscape": "L000002",
+    "independent": true,
+    "path": "asset/building/JP/13103/B000568",
+    "center": [
+      1996.16,
+      843.55
+    ],
+    "height": 255,
+    "rotation": -24,
+    "groundElevation": 5,
+    "anchor": [
+      0,
+      229.5,
+      0
+    ],
+    "previewAzimuth": 135
+  },
+  {
+    "id": "B000576",
+    "name": "パークコート千代田一番町",
+    "keywords": "東京 科学技術館 北の丸公園 半蔵門 一番町 富士山",
+    "path": "asset/building/JP/13101/B000576",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2500287",
+      "gml_id": "bldg_b1f27fd7-54dc-40a5-8d63-0c1be3e1c2f8"
+    },
+    "center": [
+      -5.98,
+      2239.25
+    ],
+    "height": 50.6,
+    "sourceCenter": [
+      -1062.1,
+      -427.4
+    ],
+    "rotation": 20.0,
+    "groundElevation": 27.25,
+    "anchor": [
+      0,
+      45.54,
+      0
+    ]
+  },
+  {
+    "id": "B000577",
+    "name": "ザ・パークハウス グラン 千鳥ヶ淵",
+    "keywords": "東京 科学技術館 北の丸公園 三番町 千鳥ケ淵",
+    "path": "asset/building/JP/13101/B000577",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6393",
+      "gml_id": "bldg_8c35a86a-f869-4162-afa9-4da9e24df846"
+    },
+    "center": [
+      -323.76,
+      1911.29
+    ],
+    "height": 50.9,
+    "sourceCenter": [
+      -651.2,
+      -223.8
+    ],
+    "rotation": 40.5,
+    "groundElevation": 20.125,
+    "anchor": [
+      0,
+      45.81,
+      0
+    ]
+  },
+  {
+    "id": "B000578",
+    "name": "千鳥ヶ淵ハウス",
+    "keywords": "東京 科学技術館 北の丸公園 三番町 千鳥ケ淵",
+    "path": "asset/building/JP/13101/B000578",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6480",
+      "gml_id": "bldg_574af63d-a390-40d1-bc51-559ae86a8473"
+    },
+    "center": [
+      -388.06,
+      1910.91
+    ],
+    "height": 51.2,
+    "sourceCenter": [
+      -634.2,
+      -160.7
+    ],
+    "rotation": -9.0,
+    "groundElevation": 24.0,
+    "anchor": [
+      0,
+      46.08,
+      0
+    ]
+  },
+  {
+    "id": "B000579",
+    "name": "三番町KSビル",
+    "keywords": "東京 科学技術館 北の丸公園 千鳥ケ淵 半蔵門",
+    "path": "asset/building/JP/13101/B000579",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6582",
+      "gml_id": "bldg_11c25fd2-d38f-4f7d-9490-ab26e70483f0"
+    },
+    "center": [
+      -447.82,
+      1924.29
+    ],
+    "height": 45.4,
+    "sourceCenter": [
+      -630.0,
+      -99.2
+    ],
+    "rotation": -9.0,
+    "groundElevation": 25.375,
+    "anchor": [
+      0,
+      40.86,
+      0
+    ]
+  },
+  {
+    "id": "B000580",
+    "name": "東京海上日動三番町ビル",
+    "keywords": "東京 科学技術館 北の丸公園 ラ・メール三番町",
+    "path": "asset/building/JP/13101/B000580",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6711",
+      "gml_id": "bldg_c5644a81-378e-49c4-b2f2-185b468fbf6d"
+    },
+    "center": [
+      -482.96,
+      2013.2
+    ],
+    "height": 60.3,
+    "sourceCenter": [
+      -704.7,
+      -40.7
+    ],
+    "rotation": -8.5,
+    "groundElevation": 26.0,
+    "anchor": [
+      0,
+      54.27,
+      0
+    ]
+  },
+  {
+    "id": "B000581",
+    "name": "パークマンション千鳥ヶ淵",
+    "keywords": "東京 科学技術館 北の丸公園 ギャラリー冊 九段南",
+    "path": "asset/building/JP/13101/B000581",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-6793",
+      "gml_id": "bldg_aba597f4-8af6-4947-8428-9e180b4438e0"
+    },
+    "center": [
+      -567.63,
+      1898.18
+    ],
+    "height": 52.5,
+    "sourceCenter": [
+      -569.0,
+      7.0
+    ],
+    "rotation": -8.5,
+    "groundElevation": 21.625,
+    "anchor": [
+      0,
+      47.25,
+      0
+    ]
+  },
+  {
+    "id": "B000582",
+    "name": "二松學舍大学 九段キャンパス1号館",
+    "keywords": "東京 科学技術館 北の丸公園 二松学舎大学 九段南",
+    "path": "asset/building/JP/13101/B000582",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-7030",
+      "gml_id": "bldg_0e59fb0a-a847-49fa-a163-46bbab78a768"
+    },
+    "center": [
+      -600.98,
+      2007.65
+    ],
+    "height": 60.1,
+    "sourceCenter": [
+      -664.1,
+      71.8
+    ],
+    "rotation": -9.5,
+    "groundElevation": 22.0,
+    "anchor": [
+      0,
+      54.09,
+      0
+    ]
+  },
+  {
+    "id": "B000583",
+    "name": "イタリア文化会館",
+    "keywords": "東京 科学技術館 北の丸公園 九段南 Istituto Italiano di Cultura",
+    "path": "asset/building/JP/13101/B000583",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2503886",
+      "gml_id": "bldg_a88c76ac-c298-450d-afa5-981fe86313b2"
+    },
+    "center": [
+      -609.2,
+      1943.12
+    ],
+    "height": 48.2,
+    "sourceCenter": [
+      -600.1,
+      60.6
+    ],
+    "rotation": -9.5,
+    "groundElevation": 21.5,
+    "anchor": [
+      0,
+      43.38,
+      0
+    ]
+  },
+  {
+    "id": "B000584",
+    "name": "ブリリア一番町",
+    "keywords": "東京 科学技術館 北の丸公園 Brillia 半蔵門",
+    "path": "asset/building/JP/13101/B000584",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2504077",
+      "gml_id": "bldg_d665c8e6-9693-4d43-b5ba-415c4762cdfa"
+    },
+    "center": [
+      -185.91,
+      2196.41
+    ],
+    "height": 61.1,
+    "sourceCenter": [
+      -971.1,
+      -269.6
+    ],
+    "rotation": 19.0,
+    "groundElevation": 25.875,
+    "anchor": [
+      0,
+      54.99,
+      0
+    ]
+  },
+  {
+    "id": "B000585",
+    "name": "住友不動産麹町ガーデンタワー",
+    "keywords": "東京 科学技術館 北の丸公園 麹町",
+    "path": "asset/building/JP/13101/B000585",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-2500327",
+      "gml_id": "bldg_fea0b0bc-3f92-4875-8b9b-fa2950e63164"
+    },
+    "center": [
+      672.44,
+      2646.14
+    ],
+    "height": 124.4,
+    "sourceCenter": [
+      -1650.9,
+      -954.2
+    ],
+    "rotation": -21.5,
+    "groundElevation": 16.5,
+    "anchor": [
+      0,
+      111.96,
+      0
+    ]
+  },
+  {
+    "id": "B000586",
+    "name": "麹町ミレニアムガーデン",
+    "keywords": "東京 科学技術館 北の丸公園 麹町",
+    "path": "asset/building/JP/13101/B000586",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-5426",
+      "gml_id": "bldg_de1ae16c-76a9-4149-b697-4d325c21a2cc"
+    },
+    "center": [
+      509.47,
+      2698.36
+    ],
+    "height": 91.3,
+    "sourceCenter": [
+      -1654.4,
+      -783.0
+    ],
+    "rotation": -23.0,
+    "groundElevation": 29.75,
+    "anchor": [
+      0,
+      82.17,
+      0
+    ]
+  },
+  {
+    "id": "B000587",
+    "name": "法政大学 ボアソナード・タワー",
+    "keywords": "東京 科学技術館 北の丸公園 市ケ谷キャンパス",
+    "path": "asset/building/JP/13101/B000587",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-8248",
+      "gml_id": "bldg_eedf9016-092e-426b-91d2-8d9063842f09"
+    },
+    "center": [
+      -790.78,
+      2559.18
+    ],
+    "height": 118.2,
+    "sourceCenter": [
+      -1128.8,
+      420.5
+    ],
+    "rotation": 22.0,
+    "groundElevation": 17.5,
+    "anchor": [
+      7,
+      103,
+      0
+    ]
+  },
+  {
+    "id": "B000588",
+    "name": "パークコート千代田富士見 ザ タワー",
+    "keywords": "東京 科学技術館 北の丸公園 飯田橋",
+    "path": "asset/building/JP/13101/B000588",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-9824",
+      "gml_id": "bldg_90717d1e-e667-47dc-ab03-4d0c45da28ce"
+    },
+    "center": [
+      -1169.94,
+      2445.61
+    ],
+    "height": 142.1,
+    "sourceCenter": [
+      -914.0,
+      749.1
+    ],
+    "rotation": -39.0,
+    "groundElevation": 15.5,
+    "anchor": [
+      0,
+      127.89,
+      0
+    ]
+  },
+  {
+    "id": "B000589",
+    "name": "飯田橋グラン・ブルーム",
+    "keywords": "東京 科学技術館 北の丸公園 飯田橋サクラテラス",
+    "path": "asset/building/JP/13101/B000589",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-10093",
+      "gml_id": "bldg_f2985e06-db5f-420f-b96c-87b9a7a0f871"
+    },
+    "center": [
+      -1263.32,
+      2398.27
+    ],
+    "height": 139.5,
+    "sourceCenter": [
+      -840.6,
+      828.0
+    ],
+    "rotation": -39.5,
+    "groundElevation": 13.625,
+    "anchor": [
+      0,
+      125.55,
+      0
+    ]
+  },
+  {
+    "id": "B000590",
+    "name": "プラウドタワー千代田富士見",
+    "keywords": "東京 科学技術館 北の丸公園 飯田橋",
+    "path": "asset/building/JP/13101/B000590",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-11377",
+      "gml_id": "bldg_8e074091-dffe-4651-85df-b5a72f7604ea"
+    },
+    "center": [
+      -1474.18,
+      2347.91
+    ],
+    "height": 130.1,
+    "sourceCenter": [
+      -729.3,
+      1006.7
+    ],
+    "rotation": 3.0,
+    "groundElevation": 8.875,
+    "anchor": [
+      0,
+      117.09,
+      0
+    ]
+  },
+  {
+    "id": "B000591",
+    "name": "ガーデンエアタワー",
+    "keywords": "東京 科学技術館 北の丸公園 飯田橋 アイガーデンエア",
+    "path": "asset/building/JP/13101/B000591",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13101-bldg-11222",
+      "gml_id": "bldg_da3f3c99-701a-4ad0-9392-b0c170403825"
+    },
+    "center": [
+      -1596.6,
+      1866.26
+    ],
+    "height": 145.3,
+    "sourceCenter": [
+      -230.0,
+      980.3
+    ],
+    "rotation": -21.0,
+    "groundElevation": 2.625,
+    "anchor": [
+      0,
+      130.77,
+      0
+    ]
+  },
+  {
+    "id": "B000592",
+    "name": "新宿パークタワー",
+    "keywords": "東京 科学技術館 北の丸公園 西新宿",
+    "path": "asset/building/JP/13104/B000592",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13104-bldg-1797",
+      "gml_id": "bldg_545b3745-9753-45c1-b43f-728a24df165b"
+    },
+    "center": [
+      1589.28,
+      6538.69
+    ],
+    "height": 238.9,
+    "sourceCenter": [
+      -5641.5,
+      -671.9
+    ],
+    "rotation": 30,
+    "groundElevation": 38.25,
+    "anchor": [
+      0,
+      204,
+      41
+    ]
+  },
+  {
+    "id": "B000593",
+    "name": "東京都庁 第一本庁舎",
+    "keywords": "東京 科学技術館 北の丸公園 新宿 西新宿 都庁",
+    "path": "asset/building/JP/13104/B000593",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13104-bldg-554",
+      "gml_id": "bldg_94caaf2f-dec2-41a7-8b0f-06ecd0fac6c7"
+    },
+    "center": [
+      1138.27,
+      6587.52
+    ],
+    "height": 260.7,
+    "sourceCenter": [
+      -5554.0,
+      -226.8
+    ],
+    "rotation": 11,
+    "groundElevation": 33.125,
+    "anchor": [
+      0,
+      223,
+      -35
+    ]
+  },
+  {
+    "id": "B000594",
+    "name": "新宿センタービル",
+    "keywords": "東京 科学技術館 北の丸公園 西新宿",
+    "path": "asset/building/JP/13104/B000594",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13104-bldg-1531",
+      "gml_id": "bldg_894e93d9-1141-4534-b03c-1953ef7696ac"
+    },
+    "center": [
+      803.51,
+      6337.25
+    ],
+    "height": 233.4,
+    "sourceCenter": [
+      -5215.5,
+      18.4
+    ],
+    "rotation": 8,
+    "groundElevation": 38.375,
+    "anchor": [
+      0,
+      210.06,
+      0
+    ]
+  },
+  {
+    "id": "B000595",
+    "name": "サンシャイン60",
+    "keywords": "東京 科学技術館 北の丸公園 池袋 サンシャインシティ",
+    "path": "asset/building/JP/13116/B000595",
+    "landscape": "L000002",
+    "plateau": {
+      "buildingID": "13116-bldg-2315",
+      "gml_id": "bldg_ac8d4b0e-6f5b-4caf-b9c8-9af3a82685ac"
+    },
+    "center": [
+      -3799.91,
+      5616.8
+    ],
+    "height": 260.4,
+    "sourceCenter": [
+      -3069.5,
+      4168.6
+    ],
+    "rotation": -34.0,
+    "groundElevation": 25.125,
+    "anchor": [
+      0,
+      234.36,
+      0
+    ]
+  }
+]

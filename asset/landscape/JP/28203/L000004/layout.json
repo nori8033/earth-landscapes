@@ -1,0 +1,65 @@
+{
+  "id": "L000004",
+  "title": "明石市立天文科学館 日時計広場",
+  "region": "AKASHI　/　HYOGO",
+  "lat": 34.64941,
+  "lon": 135.00145,
+  "zone": "JST",
+  "offset": 9,
+  "eye": [
+    -3,
+    29,
+    -2
+  ],
+  "angle": 153,
+  "time": 720,
+  "pitch": -8,
+  "fov": 45,
+  "sites": [
+    [
+      "明石海峡大橋",
+      150.8,
+      1.8
+    ],
+    [
+      "明石市立天文科学館",
+      293,
+      54
+    ],
+    [
+      "日時計",
+      135,
+      -17
+    ],
+    [
+      "淡路島",
+      181,
+      1
+    ],
+    [
+      "明石駅方面",
+      259,
+      2
+    ],
+    [
+      "日本標準時子午線",
+      180,
+      0
+    ]
+  ],
+  "sources": [
+    [
+      "国土地理院 標高タイル",
+      "https://maps.gsi.go.jp/development/ichiran.html"
+    ],
+    [
+      "国土地理院 ベクトルタイル（建物）",
+      "https://github.com/gsi-cyberjapan/gsimaps-vector-experiment"
+    ],
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link
+    rel="icon"
+    href="data:,"
+  /><title>科学技術館 屋上 ｜ Earth Landscapes</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      overflow: hidden;
+      color: white;
+      background: #15243b;
+      font:
+        14px system-ui,
+        'Noto Sans JP',
+        sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      touch-action: none;
+    }
+    canvas:active {
+      cursor: grabbing;
+    }
+    #hud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(#08132275, transparent 20%, transparent 74%, #06111e90);
+    }
+    button,
+    input,
+    summary,
+    details {
+      pointer-events: auto;
+    }
+    button {
+      color: inherit;
+      background: none;
+      border: 0;
+      padding: 9px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font: inherit;
+    }
+    button:hover,
+    button.on {
+      background: #ffffff26;
+    }
+    header {
+      position: absolute;
+      top: 25px;
+      left: 3%;
+      line-height: 1.6;
+    }
+    header b {
+      font-size: 21px;
+      letter-spacing: 1px;
+    }
+    small {
+      font: 11px system-ui;
+      letter-spacing: 1.6px;
+      color: #c9e6ee;
+    }
+    #compass {
+      position: absolute;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 350px;
+      text-align: center;
+      overflow: hidden;
+      height: 80px;
+      mask-image: linear-gradient(90deg, transparent, black 17%, black 83%, transparent);
+    }
+    #compass span {
+      position: absolute;
+      top: 32px;
+      font-size: 12px;
+      transform: translateX(-50%);
+      border-top: 6px solid #ffffff77;
+      min-width: 1px;
+      padding-top: 5px;
+    }
+    #compass span:empty {
+      height: 4px;
+      border-top-width: 4px;
+    }
+    #az {
+      font: bold 18px system-ui;
+      color: #ffdc9e;
+    }
+    #marks button {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      background: #122336cb;
+      border: 1px solid #ffffff4a;
+      white-space: nowrap;
+      font-size: 13px;
+      border-radius: 20px;
+      padding: 6px 13px;
+    }
+    #marks .model {
+      background: #092936ed;
+      border-color: #73e0d8;
+      border-radius: 9px;
+      font-weight: 600;
+    }
+    #marks .model small {
+      display: block;
+      color: #96f4e9;
+      font: 12px monospace;
+    }
+    #marks button:after {
+      position: absolute;
+      content: '';
+      left: calc(50% + var(--anchor, 0px));
+      top: 100%;
+      height: calc(28px + var(--lift, 0px));
+      border-left: 1px solid #fff;
+    }
+    #marks button:before {
+      position: absolute;
+      content: '';
+      left: calc(50% - 3px + var(--anchor, 0px));
+      top: calc(100% + 26px + var(--lift, 0px));
+      width: 7px;
+      height: 7px;
+      border-radius: 9px;
+      background: #ffd594;
+    }
+    .panel {
+      background: #0c1b2de8;
+      backdrop-filter: blur(16px);
+      border: 1px solid #ffffff2a;
+      box-shadow: 0 6px 24px #00112233;
+      border-radius: 19px;
+    }
+    #zoom {
+      position: absolute;
+      right: 3%;
+      top: 43%;
+      display: grid;
+      text-align: center;
+      align-items: center;
+      font-size: 12px;
+    }
+    #zoom button {
+      font: 23px system-ui;
+    }
+    #dock {
+      position: absolute;
+      bottom: max(20px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 15px 22px;
+      width: min(850px, 94%);
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .row + .row {
+      border-top: 1px solid #ffffff22;
+      margin-top: 10px;
+      padding-top: 10px;
+    }
+    #clock {
+      font: 500 31px system-ui;
+    }
+    #time {
+      width: 100%;
+      appearance: none;
+      border-radius: 9px;
+      height: 8px;
+      background: linear-gradient(
+        90deg,
+        #354571 12%,
+        #ef9967 24%,
+        #77c8f6 33%,
+        #a3def6 52%,
+        #88c3eb 64%,
+        #ffb26c 74%,
+        #4a5990 82%,
+        #354571
+      );
+      margin: 12px 0;
+      cursor: pointer;
+    }
+    #time::-webkit-slider-thumb {
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      background: white;
+      border-radius: 100%;
+      box-shadow: 0 0 0 4px #fff4;
+    }
+    .track {
+      flex: 1;
+    }
+    .ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      color: #bfd0dc;
+    }
+    #light {
+      border: 1px solid #ffffff40;
+    }
+    #light.on {
+      background: #ffda9c;
+      color: #2d2417;
+    }
+    details {
+      position: absolute;
+      right: 3%;
+      top: 26px;
+      padding: 11px 16px;
+      max-width: min(390px, 93%);
+      line-height: 1.8;
+      font-size: 13px;
+    }
+    summary {
+      cursor: pointer;
+    }
+    #date {
+      pointer-events: auto;
+      color-scheme: dark;
+      background: none;
+      border: none;
+      color: inherit;
+      font: inherit;
+      padding: 0;
+    }
+    #speed {
+      margin: 0;
+      padding: 4px 6px;
+      font-size: 12px;
+    }
+    #sunlight {
+      font-size: 12px;
+      color: #d5e3ee;
+      pointer-events: auto;
+    }
+    #sunlight:empty {
+      display: none;
+    }
+    #load {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      background: #112137;
+      z-index: 10;
+    }
+    a {
+      color: #bbe7fa;
+    }
+    #aim {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font: 22px system-ui;
+      color: #ffffffa6;
+      text-shadow: 0 1px 3px #123;
+    }
+    #picked {
+      position: absolute;
+      top: calc(50% + 20px);
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: #112137cc;
+      font: 12px/1.5 system-ui;
+      text-align: center;
+      white-space: pre;
+      user-select: text;
+    }
+    #sources {
+      border-top: 1px solid #ffffff29;
+      padding-top: 10px;
+    }
+    #sources, #loc {
+      font-size: 12px;
+    }
+    @media (max-width: 800px) {
+      header {
+        top: 10px;
+      }
+      header b {
+        font-size: 16px;
+      }
+      #compass {
+        top: 70px;
+        width: 245px;
+      }
+      details {
+        top: 12px;
+      }
+      #dock {
+        padding: 10px;
+        bottom: max(12px, env(safe-area-inset-bottom));
+      }
+      .row {
+        gap: 4px;
+        flex-wrap: wrap;
+      }
+      button {
+        font-size: 12px;
+        padding: 7px;
+      }
+      #clock {
+        font-size: 22px;
+      }
+      .wide {
+        display: none;
+      }
+      .track {
+        min-width: 110px;
+      }
+    }
+    select {
+      pointer-events: auto;
+      display: block;
+      margin-top: 9px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #10243caa;
+      border: 1px solid #ffffff55;
+      color: white;
+    }
+    option {
+      background: #10243c;
+    }
+    #elev {
+      font-size: 12px;
+      margin-top: 3px;
+    }
+    #compass span {
+      border: none;
+    }
+    #compass span:before {
+      content: '';
+      height: 6px;
+      border-left: 1px solid #ffffff8a;
+      position: absolute;
+      top: -4px;
+      left: 50%;
+    }
+    #compass span:empty {
+      border: none;
+    }
+    details {
+      z-index: 6;
+    }
+    .options label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 12px 0;
+      gap: 12px;
+    }
+    details[open] {
+      max-height: 76vh;
+      overflow: auto;
+    }
+    input {
+      accent-color: #ffd394;
+    }
+    #dock {
+      width: min(900px, 94%);
+    }
+    @media (max-width: 650px) {
+      #dock button {
+        font-size: 11px;
+        padding: 6px 5px;
+      }
+      #zoom {
+        top: 35%;
+      }
+      summary {
+        font-size: 11px;
+      }
+      #compass {
+        top: 110px;
+      }
+    }
+    #pivot {
+      display: none;
+      font-size: 12px;
+      margin-top: 8px;
+      text-shadow: 0 1px 3px #123;
+    }
+    .isolated #pivot {
+      display: block;
+    }
+    #level {
+      width: 114px;
+      display: block;
+      margin: 6px 0;
+    }
+    #solo {
+      margin-top: 6px;
+      font-size: 13px;
+      padding: 5px 12px;
+    }
+    .isolated :is(#compass, #loc, #elev, #aim, #picked, #marks, #sun, #roof, #labels, #modelIds) {
+      display: none;
+    }
+    #lenses {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #signals {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    #signals i {
+      position: absolute;
+      width: var(--diameter);
+      height: var(--diameter);
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: #ff5140;
+      box-shadow: 0 0 1.8px #ff240088;
+      animation: pulse 1.6s infinite linear;
+    }
+    #signals i.white {
+      background: #fff;
+      box-shadow: 0 0 3px 1px #b7dfffaa;
+      animation-name: flash;
+    }
+    #signals i[data-site='0'] {
+      width: var(--diameter, 2px);
+      height: var(--diameter, 2px);
+    }
+    #signals i.low {
+      animation: none;
+      background: #ff382d;
+      box-shadow: 0 0 1px #ee160950;
+      opacity: var(--power);
+    }
+    @keyframes pulse {
+      0%,
+      39%,
+      100% {
+        opacity: 0;
+      }
+      4%,
+      33% {
+        opacity: var(--power);
+      }
+    }
+    @keyframes flash {
+      0%,
+      23%,
+      100% {
+        opacity: 0;
+      }
+      2%,
+      19% {
+        opacity: var(--power);
+      }
+    }
+    #signals.steady i {
+      animation: none;
+      opacity: var(--power);
+    }
+    #blink {
+      margin: 0;
+    }
+    #status {
+      font-size: 11px;
+      color: #ffda9c;
+    }
+    #library {
+      position: fixed;
+      inset: 0;
+      border: none;
+      width: 100%;
+      height: 100%;
+      z-index: 15;
+      background: #0d1722;
+    }
+    #browse {
+      font-size: 12px;
+      padding: 6px 10px;
+      margin-left: 5px;
+    }
+    #legend {
+      position: absolute;
+      left: 3%;
+      top: 32%;
+      padding: 10px 16px;
+      font-size: 12px;
+      line-height: 1.85;
+    }
+    #legend span {
+      display: block;
+    }
+    #legend span:before {
+      content: '●';
+      color: var(--dot);
+      margin-right: 8px;
+    }
+    .isolated #legend {
+      display: none;
+    }
+    @media (max-width: 650px) {
+      #legend {
+        top: 36%;
+        font-size: 10px;
+        line-height: 1.35;
+      }
+    }
+    #toplink { display:none; pointer-events:auto; color:inherit }
+    html[data-static-site] #toplink { display:inline }
+  </style>
+  <canvas></canvas>
+  <div id="signals"></div>
+  <svg id="lenses" aria-hidden="true"></svg>
+  <div id="hud">
+    <header>
+      <small><a id="toplink" href="index.html">← TOP　/　</a>KITANOMARU　/　TOKYO</small><br /><b id="title">科学技術館 屋上</b
+      ><button class="panel" id="browse">目次</button>
+      <div id="elev"></div>
+      <select id="jump" aria-label="方角の選択">
+        <option value="">方角を選ぶ</option>
+        <option value="0">丸の内</option>
+        <option value="1">東京タワー</option>
+        <option value="2">東京スカイツリー</option>
+        <option value="3">日本武道館</option>
+        <option value="4">東京ドーム</option>
+        <option value="5">富士山</option>
+        <option value="6">九段会館</option>
+        <option value="7">日比谷</option>
+        <option value="8">西新宿</option>
+        <option value="9">池袋</option></select
+      ><button class="panel" id="solo" hidden>単体表示</button
+      ><label id="pivot">注目する高さ<input id="level" type="range" min="-100" max="100" value="0" /></label>
+    </header>
+    <div id="compass"><b id="az"></b></div>
+    <div class="panel" id="legend" hidden>
+      <span style="--dot: #40adfc">オフィス</span><span style="--dot: #ffad47">住宅・集合住宅</span
+      ><span style="--dot: #cf85ff">ホテル</span><span style="--dot: #ff5e6e">商業施設</span
+      ><span style="--dot: #40d4b8">公共・教育</span><span style="--dot: #f5f5f5">病院</span
+      ><span style="--dot: #cce054">併用住宅</span><span style="--dot: #8f9eaf">工場・倉庫</span>
+    </div>
+    <div id="marks"></div>
+    <div id="aim">＋</div>
+    <div id="picked" hidden></div>
+    <div id="zoom" class="panel">
+      <button id="zin">＋</button><span id="mag"></span><button id="zout">−</button
+      ><button id="home" title="初期の向きと倍率">↺</button>
+    </div>
+    <div id="dock" class="panel">
+      <div class="row">
+        <div>
+          <small><input type="date" id="date" aria-label="日付" /> <span id="zone">JST</span></small>
+          <div id="clock"></div>
+        </div>
+        <button id="play">▶</button
+        ><select id="speed" aria-label="再生の速さ">
+          <option value="60">1分/秒</option>
+          <option value="600">10分/秒</option>
+          <option value="1800" selected>30分/秒</option>
+          <option value="3600">1時間/秒</option>
+          <option value="86400">1日/秒</option>
+          <option value="2592000">30日/秒</option>
+          <option value="31557600">1年/秒</option>
+        </select>
+        <div class="track">
+          <input id="time" type="range" min="0" max="1439" value="1260" aria-label="時刻" />
+          <div class="ticks"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+        </div>
+        <button id="light" class="on">窓の照明 ON</button>
+      </div>
+      <div class="row">
+        <button data-t="300">朝</button><button data-t="720">昼</button><button data-t="1110">夕方</button
+        ><button data-t="1260">夜</button><span style="flex: 1"></span
+        ><button id="roof" class="on">屋上</button><button id="labels" class="on">地名</button
+        ><button id="modelIds" aria-pressed="false">モデルID</button
+        ><button id="sun">太陽を追う</button><span class="wide" id="alt"></span>
+      </div>
+      <div class="row" id="sunlight"></div>
+    </div>
+    <details class="panel">
+      <summary>設定・出典</summary>
+      <div id="loc">北緯 35.69156°　東経 139.75308°</div>
+      <div class="options">
+        <label>一般建物を用途別に色分け<input type="checkbox" id="uses" /></label>
+        <label>建物と樹木の影<input type="checkbox" id="cast" checked /></label>
+        <label>窓の点灯を時刻に連動<input type="checkbox" id="autoLight" checked /></label>
+        <label
+          >航空障害灯 <span id="status"></span
+          ><select id="blink">
+            <option value="blink">自動（常灯＋明滅）</option>
+            <option value="steady">常灯</option>
+            <option value="off">消灯</option>
+          </select></label
+        ><label>航空障害灯の明るさ<input type="range" id="gain" min="0" max="200" value="100" /></label
+        ><label>タワーの夜間照明<input type="checkbox" id="towers" checked /></label
+        ><label>外壁の明るさ<input type="range" id="finish" min="-60" max="60" value="0" /></label
+        ><label>点灯量の調整<input type="range" id="lit" min="0" max="100" value="66" /></label
+        ><label>雲の濃さ<input type="range" id="cloud" min="0" max="100" value="52" /></label
+        ><label>屋上の設備・アンテナ<input type="checkbox" id="kit" checked /></label>
+      </div>
+      <p id="info"></p>
+      <p>ドラッグで見回し、ホイール・ピンチでズーム。H キーでパネルを切り替えます。</p>
+      <div id="sources">
+        <a href="https://www.mlit.go.jp/plateau/" target="_blank">国土交通省 Project PLATEAU</a> ・
+        <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank">国土地理院 標高タイル</a> ・
+        <a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a> を加工
+      </div>
+    </details>
+  </div>
+  <div id="load">北の丸公園の街並みを準備中…</div>
+  <iframe id="library" title="景観アセット目次" hidden></iframe>
+  <link rel="preload" href="app.js" as="script" />
+  <script src="preview.js" data-app="app.js"></script>
+</html>

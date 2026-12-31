@@ -1,0 +1,610 @@
+{
+  "id": "L000023",
+  "title": "ミレニアム・パーク　クラウド・ゲート前",
+  "region": "CHICAGO　/　ILLINOIS",
+  "lat": 41.8827,
+  "lon": -87.62306,
+  "elevation": 187,
+  "offset": -5,
+  "timeZone": "America/Chicago",
+  "zone": "CDT",
+  "angle": 270,
+  "pitch": 16,
+  "fov": 62,
+  "sites": [
+    [
+      "クラウド・ゲート",
+      270,
+      11
+    ],
+    [
+      "シックス・ノース・ミシガン",
+      255,
+      26
+    ],
+    [
+      "ピッツフィールド・ビル",
+      279,
+      35
+    ],
+    [
+      "レガシー・タワー",
+      237,
+      40
+    ],
+    [
+      "AONセンター",
+      26,
+      41
+    ],
+    [
+      "ワン・プルデンシャル・プラザ",
+      355,
+      28
+    ],
+    [
+      "ミシガン通り 20番地",
+      280.2,
+      20.2
+    ],
+    [
+      "ミシガン通り 中央低層棟",
+      268.0,
+      7.1
+    ],
+    [
+      "ミシガン通り 北側街区",
+      289.6,
+      12.9
+    ],
+    [
+      "シカゴ文化センター",
+      310.7,
+      4.5
+    ],
+    [
+      "ヘリテージ・アット・ミレニアムパーク",
+      302.5,
+      27.9
+    ],
+    [
+      "ウィロビー・タワー",
+      242.1,
+      26.2
+    ],
+    [
+      "シカゴ・アスレチック・アソシエーション",
+      234.3,
+      8.5
+    ],
+    [
+      "ミシガン通り 南街区北棟",
+      227.6,
+      8.8
+    ],
+    [
+      "ミシガン通り 南街区中央棟",
+      218.8,
+      9.4
+    ],
+    [
+      "ミシガン通り 美術館前北棟",
+      211.6,
+      8.4
+    ],
+    [
+      "ミシガン通り 美術館前南棟",
+      206.8,
+      9.0
+    ],
+    [
+      "クレイン・コミュニケーションズ・ビル",
+      334.3,
+      20.2
+    ],
+    [
+      "ツー・プルデンシャル・プラザ",
+      6.3,
+      34.7
+    ],
+    [
+      "ブルークロス・ブルーシールド・タワー",
+      40.4,
+      24.3
+    ],
+    [
+      "ジェイ・プリツカー・パビリオン",
+      90.0,
+      14.1
+    ],
+    [
+      "ニコルズ・ブリッジウェイ",
+      165.0,
+      2.0
+    ],
+    [
+      "シカゴ美術館 本館北面",
+      186.6,
+      1.8
+    ],
+    [
+      "シカゴ美術館 モダン・ウィング",
+      159.3,
+      2.2
+    ]
+  ],
+  "building": {
+    "id": "B000048",
+    "name": "クラウド・ゲート",
+    "center": [
+      -22.4,
+      0
+    ],
+    "base": 0.81,
+    "height": 10.06,
+    "rotation": 0,
+    "previewAzimuth": 90,
+    "keywords": "Chicago Millennium Park Cloud Gate The Bean Anish Kapoor シカゴ ミレニアムパーク ビーン アニッシュ・カプーア"
+  },
+  "sources": [
+    [
+      "USGS 3DEP・東側遊歩道の標高",
+      "https://epqs.nationalmap.gov/v1/json?x=-87.62310&y=41.88270&units=Meters&wkid=4326&includeDate=true"
+    ],
+    [
+      "Esri World Imagery・広場と樹列の配置",
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/194854/134533"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "pools": [
+    [
+      -1.42,
+      -5.15
+    ],
+    [
+      -1.42,
+      5.15
+    ],
+    [
+      -37.4,
+      -5.6
+    ],
+    [
+      -37.4,
+      5.6
+    ],
+    [
+      17.6,
+      -5.25
+    ],
+    [
+      17.6,
+      5.25
+    ],
+    [
+      -1.42,
+      -17.8
+    ],
+    [
+      -1.42,
+      17.8
+    ]
+  ],
+  "models": [
+    {
+      "id": "B000170",
+      "name": "シックス・ノース・ミシガン",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -160.4,
+        40
+      ],
+      "base": 0,
+      "height": 80,
+      "rotation": 0,
+      "anchor": [
+        0,
+        65.6,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000171",
+      "name": "ミシガン通り 20番地",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -160.4,
+        -29
+      ],
+      "base": 0,
+      "height": 88,
+      "rotation": 0,
+      "anchor": [
+        0,
+        72.2,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000172",
+      "name": "ピッツフィールド・ビル",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -217.4,
+        -29
+      ],
+      "base": 0,
+      "height": 165,
+      "rotation": 0,
+      "anchor": [
+        0,
+        135.3,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000173",
+      "name": "ミシガン通り 中央低層棟",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -160.4,
+        5.5
+      ],
+      "base": 0,
+      "height": 31,
+      "rotation": 0,
+      "anchor": [
+        0,
+        25.4,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000174",
+      "name": "ミシガン通り 北側街区",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -160.4,
+        -57
+      ],
+      "base": 0,
+      "height": 58,
+      "rotation": 0,
+      "anchor": [
+        0,
+        47.6,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000175",
+      "name": "シカゴ文化センター",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -159.4,
+        -137
+      ],
+      "base": 0,
+      "height": 26,
+      "rotation": 0,
+      "anchor": [
+        0,
+        21.3,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000176",
+      "name": "ヘリテージ・アット・ミレニアムパーク",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -207.4,
+        -132
+      ],
+      "base": 0,
+      "height": 188,
+      "rotation": 0,
+      "anchor": [
+        0,
+        154.2,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000177",
+      "name": "ウィロビー・タワー",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -160.4,
+        85
+      ],
+      "base": 0,
+      "height": 130,
+      "rotation": 0,
+      "anchor": [
+        0,
+        106.6,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000178",
+      "name": "シカゴ・アスレチック・アソシエーション",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -161.4,
+        116
+      ],
+      "base": 0,
+      "height": 45,
+      "rotation": 0,
+      "anchor": [
+        0,
+        36.9,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000179",
+      "name": "レガシー・タワー",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -217.4,
+        136
+      ],
+      "base": 0,
+      "height": 257,
+      "rotation": 0,
+      "anchor": [
+        0,
+        210.7,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000180",
+      "name": "ミシガン通り 南街区北棟",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -166.4,
+        152
+      ],
+      "base": 0,
+      "height": 52,
+      "rotation": 0,
+      "anchor": [
+        0,
+        42.6,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000181",
+      "name": "ミシガン通り 南街区中央棟",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -162.4,
+        202
+      ],
+      "base": 0,
+      "height": 64,
+      "rotation": 0,
+      "anchor": [
+        0,
+        52.5,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000182",
+      "name": "ミシガン通り 美術館前北棟",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -158.4,
+        257
+      ],
+      "base": 0,
+      "height": 66,
+      "rotation": 0,
+      "anchor": [
+        0,
+        54.1,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000183",
+      "name": "ミシガン通り 美術館前南棟",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -159.4,
+        315
+      ],
+      "base": 0,
+      "height": 82,
+      "rotation": 0,
+      "anchor": [
+        0,
+        67.2,
+        0
+      ],
+      "previewAzimuth": 64
+    },
+    {
+      "id": "B000184",
+      "name": "クレイン・コミュニケーションズ・ビル",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -144.4,
+        -300
+      ],
+      "base": 0,
+      "height": 177,
+      "rotation": 0,
+      "anchor": [
+        0,
+        145.1,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000185",
+      "name": "ワン・プルデンシャル・プラザ",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -20.4,
+        -244
+      ],
+      "base": 0,
+      "height": 277,
+      "rotation": 0,
+      "anchor": [
+        0,
+        158,
+        20
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000186",
+      "name": "ツー・プルデンシャル・プラザ",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        33.6,
+        -302
+      ],
+      "base": 0,
+      "height": 303,
+      "rotation": 0,
+      "anchor": [
+        0,
+        245,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000187",
+      "name": "AONセンター",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        138.6,
+        -287
+      ],
+      "base": 0,
+      "height": 341,
+      "rotation": 0,
+      "anchor": [
+        0,
+        279.6,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000188",
+      "name": "ブルークロス・ブルーシールド・タワー",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        238.6,
+        -280
+      ],
+      "base": 0,
+      "height": 240,
+      "rotation": 0,
+      "anchor": [
+        0,
+        196.8,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000189",
+      "name": "ジェイ・プリツカー・パビリオン",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        101.6,
+        0
+      ],
+      "base": 0,
+      "height": 39,
+      "rotation": 0,
+      "anchor": [
+        -3,
+        21,
+        -87
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000190",
+      "name": "ニコルズ・ブリッジウェイ",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        45.6,
+        170
+      ],
+      "base": 0,
+      "height": 11,
+      "rotation": 0,
+      "anchor": [
+        0,
+        5,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000191",
+      "name": "シカゴ美術館 本館北面",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        -31.4,
+        272
+      ],
+      "base": 0,
+      "height": 15,
+      "rotation": 0,
+      "anchor": [
+        0,
+        12.3,
+        0
+      ],
+      "previewAzimuth": 23
+    },
+    {
+      "id": "B000192",
+      "name": "シカゴ美術館 モダン・ウィング",
+      "keywords": "Chicago Millennium Park",
+      "center": [
+        105.6,
+        280
+      ],
+      "base": 0,
+      "height": 19,
+      "rotation": 0,
+      "anchor": [
+        0,
+        15.6,
+        0
+      ],
+      "previewAzimuth": 23
+    }
+  ]
+}

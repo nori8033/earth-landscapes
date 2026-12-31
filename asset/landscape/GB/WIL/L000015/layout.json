@@ -1,0 +1,66 @@
+{
+  "id": "L000015",
+  "title": "ストーンヘンジ 南西の草地",
+  "region": "STONEHENGE　/　WILTSHIRE",
+  "lat": 51.178652,
+  "lon": -1.826587,
+  "offset": 1,
+  "timeZone": "Europe/London",
+  "zone": "BST",
+  "angle": 49.4,
+  "pitch": 3,
+  "fov": 39,
+  "windows": false,
+  "time": 920,
+  "sites": [
+    [
+      "ストーンヘンジ",
+      49.4,
+      4
+    ],
+    [
+      "ヒール・ストーン",
+      50.1,
+      1.7
+    ],
+    [
+      "ソールズベリー平原",
+      222,
+      2
+    ],
+    [
+      "古墳群",
+      314,
+      2
+    ]
+  ],
+  "building": {
+    "id": "B000031",
+    "name": "ストーンヘンジ",
+    "center": [
+      26,
+      -22
+    ],
+    "base": 0,
+    "height": 7.35,
+    "rotation": 0,
+    "previewAzimuth": -42,
+    "keywords": "Stonehenge Wiltshire Amesbury England ストーンサークル 巨石群 イギリス 英国",
+    "anchor": [
+      -7.2,
+      4,
+      4.2
+    ]
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "Elevation Tiles / Mapzen（標高）",
+      "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

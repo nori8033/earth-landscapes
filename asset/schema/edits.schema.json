@@ -1,0 +1,661 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "edits.json",
+  "type": "array",
+  "items": {
+    "oneOf": [
+      {
+        "description": "物を消す",
+        "type": "object",
+        "required": [
+          "op",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "hide"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      {
+        "description": "値を上書きする",
+        "type": "object",
+        "required": [
+          "op",
+          "id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "set"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "at": {
+            "$ref": "#/$defs/point"
+          },
+          "footprint": {
+            "$ref": "#/$defs/ring"
+          },
+          "area": {
+            "$ref": "#/$defs/ring"
+          },
+          "holes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ring"
+            }
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minHeight": {
+            "type": "number",
+            "minimum": 0
+          },
+          "color": {
+            "$ref": "#/$defs/color"
+          },
+          "windows": {
+            "$ref": "#/$defs/windows"
+          },
+          "roof": {
+            "enum": [
+              "flat",
+              "pyramid"
+            ]
+          },
+          "roofHeight": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "roofColor": {
+            "$ref": "#/$defs/color"
+          },
+          "spacing": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "leaves": {
+            "enum": [
+              "needle"
+            ]
+          },
+          "model": {
+            "type": "string"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "number"
+          }
+        }
+      },
+      {
+        "description": "その座標へ移す",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "move"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "at": {
+            "$ref": "#/$defs/point"
+          }
+        }
+      },
+      {
+        "description": "3Dモデルに置き換える",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "model"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "replace"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "model": {
+            "type": "string"
+          },
+          "at": {
+            "$ref": "#/$defs/point"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "number"
+          }
+        }
+      },
+      {
+        "description": "物を足す: building",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "type",
+          "footprint",
+          "height"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "add"
+          },
+          "type": {
+            "const": "building"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "footprint": {
+            "$ref": "#/$defs/ring"
+          },
+          "holes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ring"
+            }
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minHeight": {
+            "type": "number",
+            "minimum": 0
+          },
+          "color": {
+            "$ref": "#/$defs/color"
+          },
+          "windows": {
+            "$ref": "#/$defs/windows"
+          },
+          "roof": {
+            "enum": [
+              "flat",
+              "pyramid"
+            ]
+          },
+          "roofHeight": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "roofColor": {
+            "$ref": "#/$defs/color"
+          }
+        }
+      },
+      {
+        "description": "物を足す: water",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "type",
+          "area"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "add"
+          },
+          "type": {
+            "const": "water"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "area": {
+            "$ref": "#/$defs/ring"
+          },
+          "holes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ring"
+            }
+          }
+        }
+      },
+      {
+        "description": "物を足す: wood",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "type",
+          "area"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "add"
+          },
+          "type": {
+            "const": "wood"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "area": {
+            "$ref": "#/$defs/ring"
+          },
+          "holes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ring"
+            }
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "spacing": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "leaves": {
+            "enum": [
+              "needle"
+            ]
+          }
+        }
+      },
+      {
+        "description": "物を足す: tree",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "type",
+          "at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "add"
+          },
+          "type": {
+            "const": "tree"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "at": {
+            "$ref": "#/$defs/point"
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "leaves": {
+            "enum": [
+              "needle"
+            ]
+          }
+        }
+      },
+      {
+        "description": "物を足す: model",
+        "type": "object",
+        "required": [
+          "op",
+          "id",
+          "type",
+          "at",
+          "model"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "const": "add"
+          },
+          "type": {
+            "const": "model"
+          },
+          "note": {
+            "type": "string"
+          },
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "at": {
+            "$ref": "#/$defs/point"
+          },
+          "model": {
+            "type": "string"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "base": {
+            "type": "number"
+          }
+        }
+      }
+    ]
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "."
+    },
+    "point": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "ring": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/point"
+      },
+      "minItems": 3
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{6}$"
+    },
+    "windows": {
+      "enum": [
+        false,
+        "sapiaWindow",
+        "trustWindow",
+        "asahiWindow",
+        "wardWindow",
+        "suiteWindow",
+        "cbcWindow",
+        "bronzeWindow",
+        "shinWindow",
+        "atriumWindow",
+        "hotelWindow",
+        "clubWindow",
+        "libraryWindow",
+        "pearlWindow",
+        "silverWindow",
+        "seaWindow",
+        "gridWindow",
+        "blueWindow",
+        "squareWindow",
+        "sandWindow",
+        "postWindow",
+        "shopWindow"
+      ]
+    },
+    "item": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "footprint",
+            "height"
+          ],
+          "properties": {
+            "type": {
+              "const": "building"
+            },
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "footprint": {
+              "$ref": "#/$defs/ring"
+            },
+            "holes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ring"
+              }
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "minHeight": {
+              "type": "number",
+              "minimum": 0
+            },
+            "color": {
+              "$ref": "#/$defs/color"
+            },
+            "windows": {
+              "$ref": "#/$defs/windows"
+            },
+            "roof": {
+              "enum": [
+                "flat",
+                "pyramid"
+              ]
+            },
+            "roofHeight": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "roofColor": {
+              "$ref": "#/$defs/color"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "area"
+          ],
+          "properties": {
+            "type": {
+              "const": "water"
+            },
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "area": {
+              "$ref": "#/$defs/ring"
+            },
+            "holes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ring"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "area"
+          ],
+          "properties": {
+            "type": {
+              "const": "wood"
+            },
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "area": {
+              "$ref": "#/$defs/ring"
+            },
+            "holes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ring"
+              }
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "spacing": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "leaves": {
+              "enum": [
+                "needle"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "at"
+          ],
+          "properties": {
+            "type": {
+              "const": "tree"
+            },
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "at": {
+              "$ref": "#/$defs/point"
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "leaves": {
+              "enum": [
+                "needle"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "at",
+            "model"
+          ],
+          "properties": {
+            "type": {
+              "const": "model"
+            },
+            "id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "at": {
+              "$ref": "#/$defs/point"
+            },
+            "model": {
+              "type": "string"
+            },
+            "rotation": {
+              "type": "number"
+            },
+            "scale": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "base": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

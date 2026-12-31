@@ -1,0 +1,5 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["asset/landscape/**/edits.json"], "url": "./asset/schema/edits.schema.json" }
+  ]
+}

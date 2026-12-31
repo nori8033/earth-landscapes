@@ -1,0 +1,41 @@
+{
+  "id": "L000022",
+  "title": "野辺山宇宙電波観測所",
+  "region": "NOBEYAMA　/　NAGANO",
+  "lat": 35.9439862,
+  "lon": 138.4719962,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 37,
+  "pitch": 16,
+  "fov": 49,
+  "time": 910,
+  "sites": [
+    ["45m電波望遠鏡", 37, 16, 49],
+    ["台車倉庫", 8.6, 3.8, 23],
+    ["ミリ波干渉計", 211, 1.5, 12],
+    ["電波ヘリオグラフ", 154, 0, 17],
+    ["観測棟", 24, 3.6, 17]
+  ],
+  "building": {
+    "id": "B000038",
+    "name": "野辺山45m電波望遠鏡",
+    "center": [45, -56.6],
+    "base": 1.62,
+    "height": 50.2,
+    "rotation": -73,
+    "previewAzimuth": -37,
+    "keywords": "国立天文台 長野県 南牧村 野辺山宇宙電波観測所 Nobeyama 45-m Radio Telescope NAOJ"
+  },
+  "sources": [
+    [
+      "国土地理院 全国最新写真・地形図",
+      "https://maps.gsi.go.jp/#18/35.943986/138.471996/&base=seamlessphoto"
+    ],
+    [
+      "国土地理院 標高タイル（基盤地図情報 数値標高モデル）を加工",
+      "https://maps.gsi.go.jp/development/ichiran.html"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}

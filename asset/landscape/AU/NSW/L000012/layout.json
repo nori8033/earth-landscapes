@@ -1,0 +1,112 @@
+{
+  "id": "L000012",
+  "title": "シドニー・オペラハウス 大階段上",
+  "region": "SYDNEY　/　NEW SOUTH WALES",
+  "lat": -33.857731,
+  "lon": 151.214428,
+  "offset": 10,
+  "timeZone": "Australia/Sydney",
+  "zone": "AEST",
+  "angle": 52,
+  "pitch": 21,
+  "fov": 65,
+  "time": 637,
+  "sites": [
+    [
+      "シドニー・オペラハウス",
+      46,
+      21
+    ],
+    [
+      "ハーバーブリッジ",
+      331.002,
+      9.062
+    ],
+    [
+      "サーキュラー・キー",
+      228.685,
+      -0.946
+    ],
+    [
+      "王立植物園",
+      160,
+      6
+    ],
+    [
+      "ファーム・コーブ",
+      95,
+      1
+    ]
+  ],
+  "building": {
+    "id": "B000028",
+    "name": "シドニー・オペラハウス",
+    "center": [
+      56.827,
+      -130.563
+    ],
+    "base": 0,
+    "height": 63.4,
+    "rotation": -13,
+    "previewAzimuth": -58,
+    "keywords": "Sydney Opera House Bennelong Point Circular Quay オーストラリア シドニー ハーバーブリッジ"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ],
+  "eye": [
+    -3.891,
+    10.88,
+    -66.274
+  ],
+  "models": [
+    {
+      "id": "B000039",
+      "name": "ハーバーブリッジ",
+      "center": [
+        -350.173,
+        -668.563
+      ],
+      "base": 0,
+      "height": 146,
+      "rotation": 62,
+      "previewAzimuth": 8,
+      "anchor": [
+        0,
+        119,
+        20
+      ],
+      "keywords": "Sydney Harbour Bridge Bradfield Highway"
+    },
+    {
+      "id": "B000040",
+      "name": "サーキュラー・キー",
+      "center": [
+        -339.173,
+        270.437
+      ],
+      "base": 0,
+      "height": 13,
+      "rotation": 0,
+      "previewAzimuth": 152,
+      "anchor": [
+        0,
+        3.51,
+        -42
+      ],
+      "keywords": "Circular Quay Wharves Sydney 埠頭 桟橋"
+    }
+  ],
+  "views": [
+    [
+      "港を見渡す",
+      270,
+      11,
+      80
+    ]
+  ]
+}

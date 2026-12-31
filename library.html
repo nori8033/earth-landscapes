@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><link
+    rel="icon"
+    href="data:,"
+  /><title>景観アセット目次</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #0d1722;
+      color: #ebf2f7;
+      font:
+        14px/1.65 system-ui,
+        sans-serif;
+    }
+    main {
+      max-width: 1280px;
+      margin: auto;
+      padding: 22px 4vw;
+    }
+    header,
+    nav,
+    .row,
+    footer {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    header {
+      justify-content: space-between;
+    }
+    small,
+    footer {
+      color: #95b0c6;
+      font-size: 12px;
+    }
+    header small {
+      letter-spacing: 3px;
+      color: #8dd7cb;
+    }
+    h1,
+    h2 {
+      font-size: 23px;
+      margin: 0 0 10px;
+    }
+    h2 {
+      font-size: 19px;
+    }
+    input,
+    button,
+    select {
+      color: inherit;
+      background: #172738;
+      border: 1px solid #324557;
+      border-radius: 7px;
+      padding: 8px 12px;
+      font: inherit;
+      cursor: pointer;
+    }
+    input {
+      flex: 1;
+      min-width: 165px;
+      cursor: text;
+    }
+    button:hover,
+    .active {
+      background: #214856;
+      border-color: #79c8be;
+    }
+    button:disabled {
+      opacity: 0.35;
+      cursor: auto;
+    }
+    section {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.8fr) 1.4fr;
+      gap: 24px;
+      margin: 18px 0;
+    }
+    aside,
+    article {
+      min-width: 0;
+    }
+    #list {
+      max-height: 59vh;
+      overflow: auto;
+    }
+    #list button {
+      display: block;
+      text-align: left;
+      width: 100%;
+      margin-bottom: 6px;
+      overflow-wrap: anywhere;
+    }
+    #list small {
+      display: block;
+    }
+    #stage {
+      height: clamp(300px, 53vh, 850px);
+      border-radius: 10px;
+      background: linear-gradient(#6b98c4, #e0ecf8);
+      overflow: hidden;
+      cursor: grab;
+      touch-action: none;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    #stage.night {
+      background: linear-gradient(#070d1c, #192a45);
+    }
+    #stage svg {
+      position: absolute;
+      height: 94%;
+      max-width: 98%;
+      user-select: none;
+    }
+    #stage svg path {
+      pointer-events: none;
+    }
+    #stage.night circle {
+      animation: flash 1.6s infinite;
+    }
+    #stage:not(.night) circle {
+      display: none;
+    }
+    @keyframes flash {
+      0%,
+      42%,
+      100% {
+        opacity: 0;
+      }
+      5%,
+      34% {
+        opacity: 1;
+      }
+    }
+    #meta {
+      font: 12px/1.8 monospace;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: #bbcedf;
+    }
+    .row {
+      margin: 8px 0;
+    }
+    #count {
+      margin-left: auto;
+    }
+    #map {
+      padding: 16px;
+      text-align: center;
+      font-size: 18px;
+      color: #0d1722;
+    }
+    footer {
+      border-top: 1px solid #27384b;
+      padding-top: 12px;
+    }
+    a {
+      color: #98e3d3;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (max-width: 720px) {
+      section {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      #list {
+        max-height: 165px;
+      }
+      main {
+        padding: 12px;
+      }
+      button {
+        padding: 6px 9px;
+        font-size: 13px;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <div>
+        <small>EARTH LANDSCAPES　/　ASSET INDEX</small>
+        <h1>景観アセット目次</h1>
+      </div>
+      <button id="back" hidden>パノラマに戻る</button>
+    </header>
+    <nav>
+      <input id="q" type="search" placeholder="名称・区名・用途・ID" aria-label="検索" /><select
+        id="filter"
+        aria-label="対象"
+      >
+        <option value="assets">専用アセット</option>
+        <option value="all">全件</option>
+        <option value="B">建築モデル</option>
+        <option value="L">観測地点</option>
+        <option value="P">PLATEAU 周辺建物</option></select
+      ><select id="usage" aria-label="建物用途">
+        <option value="">すべての用途</option></select
+      ><span id="count"></span>
+    </nav>
+    <section>
+      <aside>
+        <div id="list"></div>
+        <div class="row" id="pager">
+          <button id="prev">前へ</button><small id="page"></small><button id="next">次へ</button>
+        </div>
+      </aside>
+      <article>
+        <h2 id="name"></h2>
+        <div id="stage"></div>
+        <div class="row" id="tools">
+          <button id="minus">−</button><button id="reset">1×</button><button id="plus">＋</button
+          ><button id="evening">夜景</button><button id="save">SVG 保存</button><small>ドラッグで移動</small>
+        </div>
+        <button hidden id="open">パノラマで見る</button>
+        <div id="meta"></div>
+      </article>
+    </section>
+    <footer>
+      観測地点と建物モデル　／　<a href="https://www.mlit.go.jp/plateau/" target="_blank"
+        >国土交通省 Project PLATEAU</a
+      >
+      2025年度版を加工　／　<a href="https://www.openstreetmap.org/copyright" target="_blank"
+        >© OpenStreetMap contributors</a
+      >
+    </footer>
+  </main>
+  <script type="module">
+    const $ = (id) => document.getElementById(id)
+    const dir = 'asset/landscape/JP/13101/L000001/'
+    async function get(path) {
+      const r = await fetch(path)
+      if (!r.ok) throw Error('データを取得できません。npm run data と npm run build を確認してください。')
+      if (path.endsWith('.gz') && r.headers.get('content-encoding') !== 'gzip') {
+        return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json()
+      }
+      return path.endsWith('.svg') ? r.text() : r.json()
+    }
+    const [assets, rows, uses, points, layout] = await Promise.all(
+      [
+        'asset/catalog.json',
+        'asset/region/R000001/index/plateau.json',
+        'asset/region/R000001/index/uses.json',
+        document.documentElement.dataset.staticSite ? 'asset/region/R000001/placements.json.gz' : 'asset/region/R000001/placements.json',
+        dir + 'layout.json',
+      ].map(get),
+    ).catch((e) => {
+      $('list').textContent = e.message
+      throw e
+    })
+    const counts = Object.fromEntries(
+      points.map(([, gid, , p]) => [gid, [p.length, p.filter((t) => t[4]).length]]),
+    )
+    const art = Object.fromEntries(layout.map((r) => [r.asset, dir + r.asset]))
+    for (const label of [...new Set(uses.map((u) => u[1]))].sort((a, b) => a.localeCompare(b, 'ja')))
+      $('usage').add(new Option(label, label))
+    const wards = {
+      13101: '千代田区',
+      13102: '中央区',
+      13103: '港区',
+      13104: '新宿区',
+      13105: '文京区',
+      13107: '墨田区',
+      13106: '台東区',
+      13108: '江東区',
+      13109: '品川区',
+      13110: '目黒区',
+      13111: '大田区',
+      13112: '世田谷区',
+      13113: '渋谷区',
+      13114: '中野区',
+      13115: '杉並区',
+      13116: '豊島区',
+      13117: '北区',
+      13118: '荒川区',
+      13119: '板橋区',
+      13120: '練馬区',
+      13121: '足立区',
+      13122: '葛飾区',
+      13123: '江戸川区',
+    }
+    const db = assets
+      .sort((a, b) => a.id.localeCompare(b.id))
+      .concat(
+        rows.map(([buildingID, gml_id, label, x, z, h, c], i) => ({
+          use: uses[i],
+          id: 'P',
+          name: label || wards[c] + '　' + h + ' m',
+          keywords: wards[c],
+          plateau: { buildingID, gml_id },
+          x,
+          z,
+          h,
+        })),
+      )
+    const normalize = (s) => s.normalize('NFKC').toLowerCase().replace(/\s/g, '')
+    for (const obj of db)
+      obj.search = normalize(
+        [
+          obj.id,
+          obj.name,
+          obj.keywords,
+          ...(obj.use || []),
+          obj.plateau?.buildingID,
+          obj.plateau?.gml_id,
+        ].join(' '),
+      )
+    let results,
+      offset = 0,
+      current,
+      scale = 1,
+      x = 0,
+      y = 0,
+      drag = null,
+      version = 0,
+      svg
+    function filter() {
+      let q = normalize($('q').value),
+        f = $('filter').value
+      results = db.filter(
+        (a) =>
+          (f === 'all' || (f === 'assets' ? a.id !== 'P' : a.id.startsWith(f))) &&
+          (!$('usage').value || a.use?.[1] === $('usage').value) &&
+          a.search.includes(q),
+      )
+      offset = 0
+      $('count').textContent = results.length.toLocaleString() + ' 件'
+      list()
+    }
+    function list() {
+      const box = $('list')
+      box.replaceChildren()
+      box.scrollTop = 0
+      $('pager').hidden = results.length <= 40
+      $('prev').disabled = !offset
+      $('next').disabled = offset + 40 >= results.length
+      $('page').textContent = offset + 1 + ' – ' + Math.min(results.length, offset + 40)
+      document.querySelector('article').hidden = !results.length
+      if (!results.length) {
+        box.textContent = '該当するアセットがありません'
+        return
+      }
+      for (const obj of results.slice(offset, offset + 40)) {
+        const el = document.createElement('button'),
+          sub = document.createElement('small')
+        el.textContent = obj.name
+        sub.textContent = (obj.id === 'P' ? obj.use[1] : obj.id) + '　' + (obj.plateau?.buildingID || '')
+        el.append(sub)
+        box.append(el)
+        el.onclick = () => {
+          box.querySelector('.active')?.classList.remove('active')
+          el.classList.add('active')
+          show(obj)
+        }
+      }
+      box.firstChild.click()
+    }
+    function transform() {
+      if (svg) svg.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')'
+      $('reset').textContent = scale.toFixed(1) + '×'
+    }
+    function zoom(k) {
+      const prev = scale
+      scale = Math.max(1, Math.min(32, k * scale))
+      x *= scale / prev
+      y *= scale / prev
+      if (scale === 1) x = y = 0
+      transform()
+    }
+    const stage = $('stage')
+    async function show(o) {
+      const v = ++version
+      current = o
+      stage.replaceChildren()
+      svg = null
+      scale = 1
+      x = y = 0
+      $('name').textContent = o.name
+      $('meta').textContent = [o.path, o.plateau?.buildingID, o.plateau?.gml_id, o.plateau?.source]
+        .filter(Boolean)
+        .join('\n')
+      $('tools').hidden = !art[o.id]
+      $('open').hidden = false
+      $('open').textContent = o.id.startsWith('B') ? '3Dで見る' : 'パノラマで見る'
+      stage.classList.remove('night')
+      $('evening').textContent = '夜景'
+      if (o.use) {
+        const [original, display, source] = o.use
+        $('meta').textContent =
+          '登録用途　' +
+          original +
+          '　／　描画用途　' +
+          display +
+          '（' +
+          source +
+          '）\n' +
+          $('meta').textContent
+      }
+      const beams = counts[o.plateau?.gml_id]
+      if (beams)
+        $('meta').textContent =
+          'モデル上の航空障害灯　' +
+          beams[0] +
+          ' 灯 ／ 屋上から見える灯火　' +
+          beams[1] +
+          ' 灯\n' +
+          $('meta').textContent
+      if (o.landscape) {
+        const img=document.createElement('img')
+        img.draggable = false
+        img.src='asset/previews/'+o.id+'.webp'
+        img.alt=o.name+' の3Dモデル'
+        img.style.cssText='width:100%;height:100%;object-fit:contain;cursor:pointer'
+        img.onclick = () => $('open').click()
+        stage.append(img)
+        return
+      }
+      if (!art[o.id]) {
+        const div = document.createElement('div')
+        div.id = 'map'
+        div.textContent =
+          o.id === 'P'
+            ? '科学技術館から ' +
+              Math.round(Math.hypot(o.x, o.z)) +
+              ' m　方位 ' +
+              (((Math.atan2(o.x, o.z) * 180) / Math.PI + 360) % 360).toFixed(1) +
+              '°　建物高 ' +
+              o.h +
+              ' m'
+            : o.location || '北の丸公園　35.69156° N　139.75308° E'
+        stage.append(div)
+        return
+      }
+      $('save').disabled = true
+      const [data, meta] = await Promise.all([get(art[o.id] + '.svg'), get(art[o.id] + '.json')])
+      if (v !== version) return
+      $('save').disabled = false
+      stage.innerHTML = data
+      svg = stage.firstElementChild
+      transform()
+      $('meta').textContent =
+        '北の丸公園からの投影　方位 ' + meta.azimuth.toFixed(2) + '°\n' + $('meta').textContent
+      for (const p of meta.signals) {
+        const light = document.createElementNS(svg.namespaceURI, 'circle')
+        light.setAttribute('cx', p.x)
+        light.setAttribute('cy', p.y)
+        light.setAttribute('r', meta.viewBox[3] * 0.0032)
+        light.setAttribute('fill', p.type === 'red' ? '#ff372b' : 'white')
+        light.style.animationDelay = -p.phase * 1.6 + 's'
+        svg.append(light)
+      }
+      $('save').onclick = () => {
+        const a = document.createElement('a')
+        a.download = o.id + '.svg'
+        a.href = URL.createObjectURL(new Blob([data], { type: 'image/svg+xml' }))
+        a.click()
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000)
+      }
+    }
+    $('q').oninput = () => {
+      if ($('filter').value === 'assets' && $('q').value) $('filter').value = 'all'
+      filter()
+    }
+    $('usage').onchange = () => {
+      $('filter').value = 'P'
+      filter()
+    }
+    $('filter').onchange = () => {
+      $('usage').value = ''
+      filter()
+    }
+    $('next').onclick = () => {
+      offset += 40
+      list()
+    }
+    $('prev').onclick = () => {
+      offset -= 40
+      list()
+    }
+    $('evening').onclick = () => {
+      $('evening').textContent = stage.classList.toggle('night') ? '昼景' : '夜景'
+    }
+    $('minus').onclick = () => zoom(0.65)
+    $('plus').onclick = () => zoom(1.6)
+    $('reset').onclick = () => zoom(1 / scale)
+    stage.onwheel = (e) => {
+      if (svg) {
+        e.preventDefault()
+        zoom(Math.exp(-e.deltaY * 0.0015))
+      }
+    }
+    stage.onpointerdown = (e) => {
+      if (!svg) return
+      stage.setPointerCapture(e.pointerId)
+      drag = [e.x - x, e.y - y]
+    }
+    stage.onpointermove = (e) => {
+      if (drag) {
+        x = e.x - drag[0]
+        y = e.y - drag[1]
+        transform()
+      }
+    }
+    stage.onlostpointercapture = () => (drag = null)
+    const staticSite = document.documentElement.dataset.staticSite
+    $('back').hidden = false
+    if (parent === window) $('back').textContent = staticSite ? 'トップへ' : 'パノラマへ'
+    $('back').onclick = () => {
+      if (parent === window) location.assign('index.html')
+      else parent.postMessage({ closeLibrary: true }, location.origin)
+    }
+    $('open').onclick = () => {
+      const {id,x,z} = current
+      if (parent !== window) {
+        parent.postMessage({closeLibrary:true,id,x,z}, location.origin)
+        return
+      }
+      const path = staticSite ? (id.startsWith('B') ? 'building/' + id + '/' : 'landscape/' + (id.startsWith('L') ? id : 'L000001') + '/') : 'index.html'
+      const url = new URL(staticSite ? path + 'index.html' : path, document.baseURI)
+      if (id === 'P') url.search = new URLSearchParams({asset:id,east:x,north:z})
+      else if (!staticSite && id.startsWith('L')) url.searchParams.set('landscape',id)
+      else if (!staticSite && id.startsWith('B')) url.searchParams.set('asset',id)
+      location.assign(url)
+    }
+    filter()
+  </script>
+</html>

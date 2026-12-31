@@ -1,0 +1,55 @@
+name: Package landscape release
+
+on:
+  workflow_dispatch:
+    inputs:
+      draft_tag:
+        description: Existing draft release tag (attachments only)
+        required: true
+        type: string
+  release:
+    types: [published]
+
+permissions: {}
+
+concurrency:
+  group: landscape-${{ inputs.draft_tag || github.event.release.tag_name }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 data.py --pack
+      - run: python3 test_data.py
+      - name: Attach and verify ZIP and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.draft_tag || github.event.release.tag_name }}
+          RELEASE_ID: ${{ github.event.release.id }}
+        run: python3 release_data.py
+
+  build:
+    needs: package
+    if: >-
+      github.event_name == 'release' &&
+      github.event.repository.visibility == 'public' &&
+      github.event.repository.private == false &&
+      github.event.release.draft == false &&
+      github.event.release.prerelease == false
+    permissions:
+      contents: read
+      actions: read
+    uses: ./.github/workflows/landscape-build.yml
+    with:
+      preview: false
+      release-tag: ${{ github.event.release.tag_name }}

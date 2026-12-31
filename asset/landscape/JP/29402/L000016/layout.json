@@ -1,0 +1,35 @@
+{
+  "id": "L000016",
+  "title": "キトラ古墳 墳丘前",
+  "region": "ASUKA　/　NARA",
+  "lat": 34.45098,
+  "lon": 135.805235,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 7,
+  "pitch": 6,
+  "fov": 60,
+  "time": 840,
+  "windows": false,
+  "sites": [
+    ["キトラ古墳", 7, 15],
+    ["四神の館", 345, 5],
+    ["南の丘陵", 173, 3]
+  ],
+  "building": {
+    "id": "B000032",
+    "name": "キトラ古墳",
+    "center": [3, -24],
+    "base": 5.5,
+    "height": 3.3,
+    "rotation": 0,
+    "previewAzimuth": 16,
+    "keywords": "Kitora Kofun 明日香 飛鳥 二段築成円墳"
+  },
+  "sources": [
+    ["Yuji Syuku（SIL OFL 1.1）", "https://github.com/google/fonts/tree/main/ofl/yujisyuku"],
+    ["地理院地図 航空写真・標高タイルを加工", "https://maps.gsi.go.jp/#18/34.45125/135.805278/"],
+    ["© OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"],
+    ["その他、インターネット上の写真や公開情報を参考にしています", ""]
+  ]
+}
