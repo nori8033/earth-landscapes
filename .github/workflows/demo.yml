@@ -49,7 +49,8 @@ jobs:
         run: |
           remote() { aws "$@" --endpoint-url "$R2_ENDPOINT"; }
           index=()
-          if [ "$(remote s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix releases.json --query KeyCount --output text)" != 0 ]; then
+          listed=$(remote s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix releases.json --query 'Contents[].Key' --output text)
+          if [ "$listed" = releases.json ]; then
             remote s3 cp "s3://$R2_BUCKET/releases.json" published.json --only-show-errors
             index=(--index published.json)
           fi
