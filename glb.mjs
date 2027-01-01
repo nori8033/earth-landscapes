@@ -7,7 +7,7 @@ import { panes } from './asset/building/JP/13101/facade.mjs'
 
 const version = typeof __DATA_VERSION__ === 'undefined' ? '' : '?v=' + __DATA_VERSION__
 // Finishes with their own shader, besides the named colours and window panes.
-const SPECIAL = 'cloudGate botany water thames hills flag rampart grass paving lamp glass'.split(' ')
+const SPECIAL = 'cloudGate botany water thames hills flag rampart fieldstone grass paving lamp glass'.split(' ')
 const finishes = new Set([...Object.keys(palette), ...Object.keys(panes), ...SPECIAL])
 
 const TYPES = { 5121: [Uint8Array, 255], 5123: [Uint16Array, 65535], 5125: [Uint32Array, 1], 5126: [Float32Array, 1] }

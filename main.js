@@ -40,6 +40,7 @@ import { listed, picker } from './listed.mjs'
 import { bindClock as postOfficeClock } from './asset/building/JP/13101/B000008/clock.mjs'
 import { bindClock as elizabethClock } from './asset/building/GB/Westminster/B000049/clock.mjs'
 import { cloudMirror as cloudGateMirror, mirrorImages as cloudGateImages } from './asset/building/US/Chicago/B000048/mirror.mjs'
+import { fieldstoneHash, fieldstoneColour } from './fieldstone.mjs'
 import plaza from './asset/landscape/JP/13101/L000002/layout.json'
 import lawn from './asset/landscape/US/WI/L000003/layout.json'
 import layout from './asset/landscape/JP/13101/L000001/layout.json'
@@ -76,7 +77,9 @@ import {
   fwidth,
   texture,
   reflect,
+  wgslFn,
 } from 'three/tsl'
+const stonework = wgslFn(fieldstoneColour, [wgslFn(fieldstoneHash)])
 const $ = (id) => document.getElementById(id),
   canvas = document.querySelector('canvas')
 const rad = Math.PI / 180,
@@ -2444,6 +2447,7 @@ function createSurface(key, building) {
     return lens
   }
   if (key === 'cloudGate') return cloudMirror({ mat, fog, day, sun, skyColor, lamps })
+  if (key === 'fieldstone') return mat(fog(lit(stonework({ p: positionWorld, footprint: length(fwidth(positionWorld)) }))))
   if (key === 'rampart') {
     const p = positionLocal
     const row = p.y.mul(1.18).add(noise(p.xz.mul(.72)).mul(.12))

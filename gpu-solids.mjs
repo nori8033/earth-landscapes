@@ -1,4 +1,5 @@
 import { palette } from './surface-palette.mjs'
+import { fieldstoneHash, fieldstoneColour } from './fieldstone.mjs'
 
 // Keep the packed colours in authored (display) space.
 // params.x selects a branch shared by all batches of that material.
@@ -37,6 +38,7 @@ export function solidParameters(mesh, landmarkPaint) {
   if (key === 'flag') return data(16)
   if (key === 'hills') return data(17)
   if (key === 'rampart') return data(20, [0.41,0.42,0.37],0.62,1.18,-0.135)
+  if (key === 'fieldstone') return data(25)
   const rgb = parseInt(palette[key] ?? key, 16)
   const color = [(rgb >> 16) / 255, ((rgb >> 8) & 255) / 255, (rgb & 255) / 255]
   if (key === 'grass') return data(18, color)
@@ -52,8 +54,7 @@ export function solidParameters(mesh, landmarkPaint) {
   return data(0, color)
 }
 
-export const solids = /* wgsl */ `
-fn solidColor(v: Vertex, shade: f32) -> vec3f {
+export const solids = /* wgsl */ `${fieldstoneHash}${fieldstoneColour}fn solidColor(v: Vertex, shade: f32) -> vec3f {
   let kind = m.params.x;
   let day = g.sun.w;
   let night = 1.0 - day;
@@ -207,6 +208,8 @@ fn finishColor(v: Vertex, shade: f32) -> vec3f {
     let edge = smoothstep(vec2f(0.46,0.44)-aa,vec2f(0.46,0.44)+aa,abs(fract(tile)-0.5));
     base += ((skyNoise(floor(tile))-0.5)*0.122+max(edge.x,edge.y)*m.params.w)
       *(1.0-smoothstep(0.22,0.82,max(aa.x,aa.y)))+g.lamps.w*0.24;
+  } else if (kind == 25.0) {
+    base = fieldstoneColour(p, length(fwidth(p)));
   } else if (kind == 21.0) {
     let scale = length(fwidth(p.xz));
     let drift = skyNoise(q*0.54)-0.5;
