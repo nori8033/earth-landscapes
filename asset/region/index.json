@@ -308,5 +308,15 @@
     ],
     "path": "asset/region/R000031",
     "frame": "L000032"
+  },
+  "R000032": {
+    "name": "HIMEJI",
+    "origin": [
+      34.8369,
+      134.6935,
+      14.8
+    ],
+    "path": "asset/region/R000032",
+    "frame": "L000033"
   }
 }

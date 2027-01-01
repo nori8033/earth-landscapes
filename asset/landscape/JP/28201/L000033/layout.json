@@ -1,0 +1,62 @@
+{
+  "id": "L000033",
+  "title": "姫路城 三の丸広場",
+  "region": "HIMEJI　/　HYOGO",
+  "lat": 34.8369,
+  "lon": 134.6935,
+  "offset": 9,
+  "zone": "JST",
+  "angle": 10,
+  "pitch": 9,
+  "fov": 28,
+  "objects": "generated.json",
+  "edits": "edits.json",
+  "windows": true,
+  "sites": [
+    [
+      "姫路城大天守",
+      10.0,
+      13.2
+    ],
+    [
+      "西の丸の櫓",
+      320.9,
+      5.4
+    ],
+    [
+      "菱の門",
+      334.1,
+      5.3
+    ],
+    [
+      "姫路城大手門",
+      201.8,
+      4.2
+    ],
+    [
+      "NTT姫路ビルの鉄塔",
+      166.3,
+      8.1
+    ]
+  ],
+  "hiddenByTrees": [
+    "姫路城大手門"
+  ],
+  "building": {
+    "id": "B000596"
+  },
+  "sources": [
+    [
+      "© OpenStreetMap contributors",
+      "https://www.openstreetmap.org/copyright"
+    ],
+    [
+      "国土地理院 地理院タイル（標高）",
+      "https://maps.gsi.go.jp/development/ichiran.html"
+    ],
+    [
+      "その他、インターネット上の写真や公開情報を参考にしています",
+      ""
+    ]
+  ]
+}

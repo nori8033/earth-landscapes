@@ -11,13 +11,14 @@
 ## 自動で作る
 
 ```sh
-node generate.mjs L000033 34.8358 134.6939 "姫路城 三の丸広場"
+node generate.mjs L000033 34.8369 134.6935 "姫路城 三の丸広場" --detail=450
 ```
 
-観測点の緯度経度から、OpenStreetMap の建物・水面・樹林・樹木と、標高（日本は地理院タイル、それ以外は Mapzen）を読んで `generated.json` を書き、地点を台帳に登録します。フォルダは `asset/landscape/user/<ID>/` です。
+観測点の緯度経度から、OpenStreetMap の建物・水面・樹林・樹木と、標高（日本は地理院タイル、それ以外は Mapzen）を読んで `generated.json` を書き、地点を台帳に登録します。新しい地点のフォルダは `asset/landscape/user/<ID>/` です。
 
 - 再実行すると `generated.json` だけを作り直します。`layout.json` と `edits.json` は、ないときにだけ作ります。
 - `--radius=600`（建物と樹木を読む半径）、`--ground=grass|paving`、`--offset=9`（標準時との時差）、`--elevation=gsi|terrarium` を指定できます。
+- `--detail=450` を付けると、その半径内の地形を約 5 m 間隔にします。石垣や崖がある地点向けです。
 - 高さのタグがない建物は、階数か種類から推定し、`guessedHeight` を付けます。
 - 観測点を内側に含む建物は省き、実行時に知らせます。
 - 建物は外形を高さ分だけ立ち上げた形です。城や寺院の屋根の重なりなどは再現しません。

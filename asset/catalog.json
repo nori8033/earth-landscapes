@@ -7983,5 +7983,228 @@
       234.36,
       0
     ]
+  },
+  {
+    "id": "L000033",
+    "name": "姫路城 三の丸広場",
+    "region": "R000032",
+    "keywords": "HIMEJI / HYOGO 姫路城 白鷺城 三の丸広場 兵庫県 姫路市 Himeji Castle Sannomaru",
+    "location": "34.8369° N　134.6935° E　JST",
+    "path": "asset/landscape/JP/28201/L000033"
+  },
+  {
+    "id": "B000596",
+    "name": "姫路城大天守",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 天守閣 main keep 白鷺城",
+    "path": "asset/building/JP/28201/B000596",
+    "landscape": "L000033",
+    "center": [
+      47.5,
+      -270.2
+    ],
+    "base": 0,
+    "height": 78.6,
+    "rotation": -5.3,
+    "previewAzimuth": 0,
+    "anchor": [
+      0,
+      72.7,
+      6
+    ]
+  },
+  {
+    "id": "B000597",
+    "name": "西小天守",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 小天守 West small keep",
+    "path": "asset/building/JP/28201/B000597",
+    "landscape": "L000033",
+    "center": [
+      20.0,
+      -276.0
+    ],
+    "base": 0,
+    "height": 58.1,
+    "rotation": -5.3,
+    "previewAzimuth": -35,
+    "anchor": [
+      0,
+      52.8,
+      3.1
+    ]
+  },
+  {
+    "id": "B000598",
+    "name": "乾小天守",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 小天守 Northwest small keep",
+    "path": "asset/building/JP/28201/B000598",
+    "landscape": "L000033",
+    "center": [
+      18.0,
+      -294.5
+    ],
+    "base": 0,
+    "height": 60.3,
+    "rotation": -5.3,
+    "previewAzimuth": -35,
+    "anchor": [
+      0,
+      54.6,
+      3.3
+    ]
+  },
+  {
+    "id": "B000599",
+    "name": "東小天守",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 小天守 East small keep",
+    "path": "asset/building/JP/28201/B000599",
+    "landscape": "L000033",
+    "center": [
+      55.0,
+      -295.5
+    ],
+    "base": 0,
+    "height": 57.8,
+    "rotation": -5.3,
+    "previewAzimuth": -35,
+    "anchor": [
+      0,
+      52.7,
+      2.8
+    ]
+  },
+  {
+    "id": "B000600",
+    "name": "姫路城の渡櫓",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 渡櫓 watari-yagura 連立天守",
+    "path": "asset/building/JP/28201/B000600",
+    "landscape": "L000033",
+    "center": [
+      33.0,
+      -287.0
+    ],
+    "base": 0,
+    "height": 52.5,
+    "rotation": 0,
+    "previewAzimuth": -35
+  },
+  {
+    "id": "B000601",
+    "name": "西の丸の櫓",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 化粧櫓 百間廊下 Nishinomaru",
+    "path": "asset/building/JP/28201/B000601",
+    "landscape": "L000033",
+    "center": [
+      -175.0,
+      -215.0
+    ],
+    "base": 0,
+    "height": 37.2,
+    "rotation": 0,
+    "previewAzimuth": 95
+  },
+  {
+    "id": "B000602",
+    "name": "菱の門",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 菱の門 櫓門 Hishi gate",
+    "path": "asset/building/JP/28201/B000602",
+    "landscape": "L000033",
+    "center": [
+      -95.4,
+      -196.1
+    ],
+    "base": 0,
+    "height": 23.4,
+    "rotation": 0,
+    "previewAzimuth": -8,
+    "anchor": [
+      0,
+      18.5,
+      5
+    ]
+  },
+  {
+    "id": "B000603",
+    "name": "内曲輪の櫓と門",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 太鼓櫓 ぬの門 帯郭櫓 櫓門",
+    "path": "asset/building/JP/28201/B000603",
+    "landscape": "L000033",
+    "center": [
+      20.0,
+      -250.0
+    ],
+    "base": 0,
+    "height": 47.1,
+    "rotation": 0,
+    "previewAzimuth": -20
+  },
+  {
+    "id": "B000604",
+    "name": "姫路城の土塀",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 土塀 狭間 漆喰",
+    "path": "asset/building/JP/28201/B000604",
+    "landscape": "L000033",
+    "center": [
+      -50.0,
+      -230.0
+    ],
+    "base": 0,
+    "height": 38.6,
+    "rotation": 0,
+    "previewAzimuth": 0
+  },
+  {
+    "id": "B000605",
+    "name": "姫路城の石垣",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 石垣 扇の勾配 stone walls",
+    "path": "asset/building/JP/28201/B000605",
+    "landscape": "L000033",
+    "center": [
+      -60.0,
+      -200.0
+    ],
+    "base": 0,
+    "height": 35.1,
+    "rotation": 0,
+    "previewAzimuth": 0
+  },
+  {
+    "id": "B000606",
+    "name": "姫路城大手門",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 大手門 桜門 高麗門 Otemon",
+    "path": "asset/building/JP/28201/B000606",
+    "landscape": "L000033",
+    "center": [
+      -37.2,
+      93.1
+    ],
+    "base": 0,
+    "height": 9.0,
+    "rotation": 0,
+    "previewAzimuth": 70,
+    "anchor": [
+      0,
+      6.4,
+      0
+    ]
+  },
+  {
+    "id": "B000607",
+    "name": "NTT姫路ビルの鉄塔",
+    "keywords": "姫路城 三の丸広場 兵庫 Himeji 鉄塔 NTT 姫路",
+    "path": "asset/building/JP/28201/B000607",
+    "landscape": "L000033",
+    "center": [
+      103.12,
+      422.79
+    ],
+    "base": 0,
+    "height": 69.8,
+    "rotation": 0,
+    "previewAzimuth": 0,
+    "anchor": [
+      0,
+      58.8,
+      0
+    ]
   }
 ]

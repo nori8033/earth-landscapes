@@ -1,6 +1,6 @@
 // Writes a location's object list from OpenStreetMap and public elevation data.
 //
-//   node generate.mjs L000033 34.8358 134.6939 "姫路城 三の丸広場"
+//   node generate.mjs L000033 34.8369 134.6935 "姫路城 三の丸広場"
 //
 // generated.json is rewritten on every run. layout.json and edits.json are only
 // created when missing, so what was adjusted there stays. See docs/sites.md.
@@ -94,11 +94,13 @@ export function decodePng(file) {
 
 // Japan's ground model (buildings removed) where it applies, else the global
 // terrain tiles. A null height is sea.
+const GSI = 'https://cyberjapandata.gsi.go.jp/xyz/'
 const SOURCES = {
   gsi: {
     credit: ['国土地理院 地理院タイル（標高）', 'https://maps.gsi.go.jp/development/ichiran.html'],
-    url: (z, x, y) => `https://cyberjapandata.gsi.go.jp/xyz/dem_png/${z}/${x}/${y}.png`,
-    zoom: { near: 14, far: 11 },
+    url: (z, x, y) => `${GSI}${z > 14 ? 'dem5a_png' : 'dem_png'}/${z}/${x}/${y}.png`,
+    // Near the location the 5 m laser survey, where it was flown, comes first.
+    zoom: { near: [15, 14], far: [11] },
     height: (r, g, b) => {
       const v = r * 65536 + g * 256 + b
       return v === 8388608 ? null : (v < 8388608 ? v : v - 16777216) / 100
@@ -107,7 +109,7 @@ const SOURCES = {
   terrarium: {
     credit: ['Elevation Tiles / Mapzen（標高）', 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md'],
     url: (z, x, y) => `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${z}/${x}/${y}.png`,
-    zoom: { near: 14, far: 11 },
+    zoom: { near: [14], far: [11] },
     height: (r, g, b) => {
       const h = r * 256 + g + b / 256 - 32768
       return h <= 0 ? null : h
@@ -138,6 +140,18 @@ function tiles(source, zoom) {
     const i =
       (Math.floor((y % 1) * image.height) * image.width + Math.floor((x % 1) * image.width)) * image.channels
     return source.height(image.data[i], image.data[i + 1], image.data[i + 2])
+  }
+}
+
+// The first zoom level which has a height there.
+function layered(source, zooms) {
+  const samplers = zooms.map((zoom) => tiles(source, zoom))
+  return async (lat, lon) => {
+    for (const sample of samplers) {
+      const h = await sample(lat, lon)
+      if (h !== null) return h
+    }
+    return null
   }
 }
 
@@ -359,11 +373,21 @@ async function main(args) {
   const ground = options.ground ?? (dense && !green ? 'paving' : 'grass')
   // The fine grid must end on lines of the coarse one.
   const coarse = reach.radius / 4
-  const near = await grid(frame, tiles(source, source.zoom.near), reach.radius, Math.round(reach.radius / 10 / 8) * 8, ground)
-  const far = await grid(frame, tiles(source, source.zoom.far), coarse * 64, 128, '4d5e42')
+  const cells = Math.round(reach.radius / 10 / 8) * 8
+  const sample = layered(source, source.zoom.near)
+  const terrain = [
+    await grid(frame, sample, reach.radius, cells, ground),
+    await grid(frame, layered(source, source.zoom.far), coarse * 64, 128, '4d5e42'),
+  ]
+  if (options.detail) {
+    // Four times as fine, ending on lines of the grid around it.
+    const cell = (2 * reach.radius) / cells
+    const half = reach.radius - Math.round((reach.radius - Math.min(+options.detail, reach.radius)) / cell) * cell
+    terrain.unshift(await grid(frame, sample, half, Math.round((8 * half) / cell), ground))
+  }
 
   mkdirSync(folder, { recursive: true })
-  writeFileSync(join(folder, 'generated.json'), write({ terrain: [near, far], items }))
+  writeFileSync(join(folder, 'generated.json'), write({ terrain, items }))
   const layout = join(folder, 'layout.json')
   if (!existsSync(layout)) {
     const offset = +(options.offset ?? (inJapan(lat, lon) ? 9 : Math.round(lon / 15)))
