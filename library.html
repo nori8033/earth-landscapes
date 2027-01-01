@@ -3,7 +3,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><link
     rel="icon"
     href="data:,"
-  /><title>景観アセット目次</title>
+  /><title>アセット目次</title>
   <style>
     * {
       box-sizing: border-box;
@@ -37,10 +37,6 @@
     footer {
       color: #95b0c6;
       font-size: 12px;
-    }
-    header small {
-      letter-spacing: 3px;
-      color: #8dd7cb;
     }
     h1,
     h2 {
@@ -187,10 +183,9 @@
   <main>
     <header>
       <div>
-        <small>EARTH LANDSCAPES　/　ASSET INDEX</small>
-        <h1>景観アセット目次</h1>
+        <h1>アセット目次</h1>
       </div>
-      <button id="back" hidden>パノラマに戻る</button>
+      <button id="back">トップへ</button>
     </header>
     <nav>
       <input id="q" type="search" placeholder="名称・区名・用途・ID" aria-label="検索" /><select
@@ -352,7 +347,7 @@
         const el = document.createElement('button'),
           sub = document.createElement('small')
         el.textContent = obj.name
-        sub.textContent = (obj.id === 'P' ? obj.use[1] : obj.id) + '　' + (obj.plateau?.buildingID || '')
+        sub.textContent = obj.id === 'P' ? obj.use[1] : obj.id
         el.append(sub)
         box.append(el)
         el.onclick = () => {
@@ -384,9 +379,7 @@
       scale = 1
       x = y = 0
       $('name').textContent = o.name
-      $('meta').textContent = [o.path, o.plateau?.buildingID, o.plateau?.gml_id, o.plateau?.source]
-        .filter(Boolean)
-        .join('\n')
+      $('meta').textContent = ''
       $('tools').hidden = !art[o.id]
       $('open').hidden = false
       $('open').textContent = o.id.startsWith('B') ? '3Dで見る' : 'パノラマで見る'
@@ -511,18 +504,10 @@
     }
     stage.onlostpointercapture = () => (drag = null)
     const staticSite = document.documentElement.dataset.staticSite
-    $('back').hidden = false
-    if (parent === window) $('back').textContent = staticSite ? 'トップへ' : 'パノラマへ'
-    $('back').onclick = () => {
-      if (parent === window) location.assign('index.html')
-      else parent.postMessage({ closeLibrary: true }, location.origin)
-    }
+    if (!staticSite) $('back').textContent = 'パノラマへ'
+    $('back').onclick = () => location.assign('index.html')
     $('open').onclick = () => {
       const {id,x,z} = current
-      if (parent !== window) {
-        parent.postMessage({closeLibrary:true,id,x,z}, location.origin)
-        return
-      }
       const path = staticSite ? (id.startsWith('B') ? 'building/' + id + '/' : 'landscape/' + (id.startsWith('L') ? id : 'L000001') + '/') : 'index.html'
       const url = new URL(staticSite ? path + 'index.html' : path, document.baseURI)
       if (id === 'P') url.search = new URLSearchParams({asset:id,east:x,north:z})

@@ -7,7 +7,6 @@ import re
 import shutil
 import tempfile
 
-from asset.tokyo.gallery import build as build_tokyo
 from data import SCENE, TOKYO, AKASHI
 
 OUTPUT = Path("dist/site")
@@ -20,7 +19,7 @@ def versioned(path):
 
 
 def page(template, depth, asset=""):
-    # Resolve scripts, fetch URLs and the embedded library relative to the project root.
+    # Resolve scripts, fetch URLs and links relative to the project root.
     source = Path(template).read_text(encoding="utf-8")
     # Keep each route in sync with the catalogue embedded in the JS bundle.
     for path in ("app.js", "preview.js", "asset/catalog.json"):
@@ -67,7 +66,7 @@ def directory(catalog, regions):
     panes = []
     for label, locations in groups.items():
         count = sum(map(len, locations.values()))
-        panes.append(f'<details class="area"><summary>{label}<em>{count} 地点</em></summary>')
+        panes.append(f'<details class="area" open><summary>{label}<em>{count} 地点</em></summary>')
         for region, keys in locations.items():
             panes.append(f'<article><h3>{escape(regions[region]["name"])}</h3>')
             panes.extend(link(k, "landscape") for k in keys)
@@ -107,17 +106,12 @@ def build(dest):
             continue
         for ext in (".svg", ".json"):
             copy(SCENE + key + ext)
-    build_tokyo(dest / "asset/tokyo")
-    kit = '<a href="asset/tokyo/index.html">東京の景観アセット 77件</a><br>'
-    summary = "<summary>設定・出典</summary>"
-    write(f"landscape/{LANDSCAPE}/index.html", page("index.html", 2).replace(summary, summary + kit))
+    write(f"landscape/{LANDSCAPE}/index.html", page("index.html", 2))
     for key in (k for k in catalog if k.startswith("L") and k != LANDSCAPE):
         html = page("index.html", 2).replace('data-model=""', f'data-landscape="{key}"')
         title = escape(catalog[key]["name"])
         html = html.replace("科学技術館 屋上 ｜ Earth Landscapes", title + " ｜ Earth Landscapes")
         html = html.replace("北の丸公園の街並み", title).replace("科学技術館 屋上", title)
-        if key == "L000002":
-            html = html.replace(summary, summary + kit)
         write(f"landscape/{key}/index.html", html)
         copy(catalog[key]["path"] + "/layout.json")
         folder = Path(catalog[key]["path"])
@@ -134,6 +128,10 @@ def build(dest):
     for name in ("app.js", "preview.js", "landscape-host.js", "THREE-LICENSE.txt", "DATA.md", "asset/catalog.json",
                  "asset/region/R000001/index/plateau.json", "asset/region/R000001/index/uses.json"):
         copy(name)
+    # The parts, leaves and surfaces which the viewer loads by name.
+    for pattern in ("materials.webp", "foliage/*.webp", "models/*.glb"):
+        for path in Path("asset/tokyo").glob(pattern):
+            copy(path.as_posix())
     copy(SCENE + "layout.json")
     # pack.py prepared these. The complete city meshes stay out of the site.
     for filename in ("city.bin", "lights.json", "far.bin"):

@@ -60,8 +60,11 @@
       top: 25px;
       left: 3%;
       line-height: 1.6;
+      max-width: calc(47% - 180px);
     }
     header b {
+      display: block;
+      word-break: auto-phrase;
       font-size: 21px;
       letter-spacing: 1px;
     }
@@ -147,7 +150,7 @@
     #zoom {
       position: absolute;
       right: 3%;
-      top: 43%;
+      top: 90px;
       display: grid;
       text-align: center;
       align-items: center;
@@ -213,13 +216,6 @@
       font-size: 10px;
       color: #bfd0dc;
     }
-    #light {
-      border: 1px solid #ffffff40;
-    }
-    #light.on {
-      background: #ffda9c;
-      color: #2d2417;
-    }
     details {
       position: absolute;
       right: 3%;
@@ -242,7 +238,6 @@
       padding: 0;
     }
     #speed {
-      margin: 0;
       padding: 4px 6px;
       font-size: 12px;
     }
@@ -291,12 +286,13 @@
       border-top: 1px solid #ffffff29;
       padding-top: 10px;
     }
-    #sources, #loc {
+    #sources, #loc, #elev {
       font-size: 12px;
     }
     @media (max-width: 800px) {
       header {
         top: 10px;
+        max-width: calc(100% - 130px);
       }
       header b {
         font-size: 16px;
@@ -332,8 +328,6 @@
     }
     select {
       pointer-events: auto;
-      display: block;
-      margin-top: 9px;
       padding: 6px 10px;
       border-radius: 8px;
       background: #10243caa;
@@ -342,10 +336,6 @@
     }
     option {
       background: #10243c;
-    }
-    #elev {
-      font-size: 12px;
-      margin-top: 3px;
     }
     #compass span {
       border: none;
@@ -386,36 +376,34 @@
         font-size: 11px;
         padding: 6px 5px;
       }
-      #zoom {
-        top: 35%;
-      }
       summary {
         font-size: 11px;
       }
       #compass {
-        top: 110px;
+        top: 90px;
+      }
+      .track {
+        order: 1;
+        flex-basis: 100%;
       }
     }
     #pivot {
       display: none;
       font-size: 12px;
-      margin-top: 8px;
-      text-shadow: 0 1px 3px #123;
+      align-items: center;
+      gap: 6px;
     }
     .isolated #pivot {
-      display: block;
+      display: flex;
     }
     #level {
       width: 114px;
-      display: block;
-      margin: 6px 0;
+      margin: 0;
     }
-    #solo {
-      margin-top: 6px;
-      font-size: 13px;
-      padding: 5px 12px;
+    #jump {
+      max-width: 170px;
     }
-    .isolated :is(#compass, #loc, #elev, #aim, #picked, #marks, #sun, #roof, #labels, #modelIds) {
+    .isolated :is(#compass, #loc, #elev, #aim, #picked, #marks, #sun, #roof, #labels, label:has(#modelIds)) {
       display: none;
     }
     #lenses {
@@ -482,26 +470,9 @@
       animation: none;
       opacity: var(--power);
     }
-    #blink {
-      margin: 0;
-    }
     #status {
       font-size: 11px;
       color: #ffda9c;
-    }
-    #library {
-      position: fixed;
-      inset: 0;
-      border: none;
-      width: 100%;
-      height: 100%;
-      z-index: 15;
-      background: #0d1722;
-    }
-    #browse {
-      font-size: 12px;
-      padding: 6px 10px;
-      margin-left: 5px;
     }
     #legend {
       position: absolute;
@@ -529,7 +500,7 @@
         line-height: 1.35;
       }
     }
-    #toplink { display:none; pointer-events:auto; color:inherit }
+    #toplink { display:none; pointer-events:auto; color:inherit; font-size:12px }
     html[data-static-site] #toplink { display:inline }
   </style>
   <canvas></canvas>
@@ -537,23 +508,8 @@
   <svg id="lenses" aria-hidden="true"></svg>
   <div id="hud">
     <header>
-      <small><a id="toplink" href="index.html">← TOP　/　</a>KITANOMARU　/　TOKYO</small><br /><b id="title">科学技術館 屋上</b
-      ><button class="panel" id="browse">目次</button>
-      <div id="elev"></div>
-      <select id="jump" aria-label="方角の選択">
-        <option value="">方角を選ぶ</option>
-        <option value="0">丸の内</option>
-        <option value="1">東京タワー</option>
-        <option value="2">東京スカイツリー</option>
-        <option value="3">日本武道館</option>
-        <option value="4">東京ドーム</option>
-        <option value="5">富士山</option>
-        <option value="6">九段会館</option>
-        <option value="7">日比谷</option>
-        <option value="8">西新宿</option>
-        <option value="9">池袋</option></select
-      ><button class="panel" id="solo" hidden>単体表示</button
-      ><label id="pivot">注目する高さ<input id="level" type="range" min="-100" max="100" value="0" /></label>
+      <a id="toplink" href="index.html">← 地点一覧</a>
+      <b id="title">科学技術館 屋上</b>
     </header>
     <div id="compass"><b id="az"></b></div>
     <div class="panel" id="legend" hidden>
@@ -588,25 +544,39 @@
         <div class="track">
           <input id="time" type="range" min="0" max="1439" value="1260" aria-label="時刻" />
           <div class="ticks"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+          <div id="sunlight"></div>
         </div>
-        <button id="light" class="on">窓の照明 ON</button>
       </div>
       <div class="row">
-        <button data-t="300">朝</button><button data-t="720">昼</button><button data-t="1110">夕方</button
-        ><button data-t="1260">夜</button><span style="flex: 1"></span
-        ><button id="roof" class="on">屋上</button><button id="labels" class="on">地名</button
-        ><button id="modelIds" aria-pressed="false">モデルID</button
+        <select id="jump" aria-label="方角の選択">
+          <option value="">方角を選ぶ</option>
+          <option value="0">丸の内</option>
+          <option value="1">東京タワー</option>
+          <option value="2">東京スカイツリー</option>
+          <option value="3">日本武道館</option>
+          <option value="4">東京ドーム</option>
+          <option value="5">富士山</option>
+          <option value="6">九段会館</option>
+          <option value="7">日比谷</option>
+          <option value="8">西新宿</option>
+          <option value="9">池袋</option></select>
+        <button id="solo" hidden>単体表示</button>
+        <label id="pivot">注目する高さ<input id="level" type="range" min="-100" max="100" value="0" /></label>
+        <span style="flex: 1"></span>
+        <button id="roof" class="on">屋上</button><button id="labels" class="on">地名</button
         ><button id="sun">太陽を追う</button><span class="wide" id="alt"></span>
       </div>
-      <div class="row" id="sunlight"></div>
     </div>
     <details class="panel">
       <summary>設定・出典</summary>
       <div id="loc">北緯 35.69156°　東経 139.75308°</div>
+      <div id="elev"></div>
       <div class="options">
         <label>一般建物を用途別に色分け<input type="checkbox" id="uses" /></label>
         <label>建物と樹木の影<input type="checkbox" id="cast" checked /></label>
+        <label>窓の照明<input type="checkbox" id="light" checked /></label>
         <label>窓の点灯を時刻に連動<input type="checkbox" id="autoLight" checked /></label>
+        <label>点灯量の調整<input type="range" id="lit" min="0" max="100" value="66" /></label>
         <label
           >航空障害灯 <span id="status"></span
           ><select id="blink">
@@ -617,11 +587,10 @@
         ><label>航空障害灯の明るさ<input type="range" id="gain" min="0" max="200" value="100" /></label
         ><label>タワーの夜間照明<input type="checkbox" id="towers" checked /></label
         ><label>外壁の明るさ<input type="range" id="finish" min="-60" max="60" value="0" /></label
-        ><label>点灯量の調整<input type="range" id="lit" min="0" max="100" value="66" /></label
         ><label>雲の濃さ<input type="range" id="cloud" min="0" max="100" value="52" /></label
         ><label>屋上の設備・アンテナ<input type="checkbox" id="kit" checked /></label>
+        <label>モデルIDを表示<input type="checkbox" id="modelIds" /></label>
       </div>
-      <p id="info"></p>
       <p>ドラッグで見回し、ホイール・ピンチでズーム。H キーでパネルを切り替えます。</p>
       <div id="sources">
         <a href="https://www.mlit.go.jp/plateau/" target="_blank">国土交通省 Project PLATEAU</a> ・
@@ -631,7 +600,6 @@
     </details>
   </div>
   <div id="load">北の丸公園の街並みを準備中…</div>
-  <iframe id="library" title="景観アセット目次" hidden></iframe>
   <link rel="preload" href="app.js" as="script" />
   <script src="preview.js" data-app="app.js"></script>
 </html>

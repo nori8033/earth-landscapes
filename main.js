@@ -136,10 +136,6 @@ function setDay(next) {
   date = next
   solar = solarDay({ ...(view ?? {}), date })
   const { rise, noon, set } = solar
-  const presetTimes = [rise + 20, noon, set - 16, Math.max(set + 90, 1260)]
-  document.querySelectorAll('[data-t]').forEach((button, i) => {
-    button.dataset.t = Math.max(0, Math.min(1439, Math.round(presetTimes[i])))
-  })
   const stops = [
     [rise - 70, '354571'],
     [rise, 'ef9967'],
@@ -1428,7 +1424,6 @@ if (view) {
     (view.lon < 0 ? '西経 ' : '東経 ') +
     Math.abs(view.lon) +
     '°'
-  $('toplink').nextSibling.textContent = view.region
   $('load').textContent = view.title + 'を準備中…'
   if (!view.timeZone) $('zone').textContent = view.zone
   $('time').value = view === lawn ? 600 : 900
@@ -1454,8 +1449,7 @@ if (view) {
     }
     if (customSite) $('uses').closest('label').style.display = 'none'
     if (view.windows === false) {
-      $('light').hidden = true
-      for (const key of ['lit', 'autoLight']) $(key).closest('label').style.display = 'none'
+      for (const key of ['light', 'lit', 'autoLight']) $(key).closest('label').style.display = 'none'
     }
     $('time').value = view.time ?? (winter ? 690 : 615)
   }
@@ -2024,7 +2018,6 @@ function showSunlight() {
     sunlightShown = date
     const periods = landscapeOutline ? sunlight(landscapeOutline, solar) : null
     const horizon = '地平線 ' + clockText(solar.rise + 0.5) + '–' + clockText(solar.set + 0.5)
-    const margin = (e) => (e < 1 ? '±1分未満' : '±' + Math.ceil(e) + '分')
     let text = horizon
     if (periods && !periods.length) text = '終日、太陽は地景に隠れます　（' + horizon + '）'
     else if (periods) {
@@ -2033,13 +2026,8 @@ function showSunlight() {
       text =
         '太陽が見える ' +
         clockText(first.rise + 0.5) +
-        '（' +
-        margin(first.riseError) +
-        '）– ' +
+        '–' +
         clockText(last.set + 0.5) +
-        '（' +
-        margin(last.setError) +
-        '）' +
         (periods.length > 1 ? '　途中で' + (periods.length - 1) + '回隠れる' : '') +
         '　／ ' +
         horizon
@@ -2054,6 +2042,7 @@ $('uses').onchange = (e) => {
   draw()
 }
 for (const [id, u] of [
+  ['light', lamps],
   ['autoLight', autoLight],
   ['cast', cast],
   ['towers', towerPower],
@@ -2113,12 +2102,6 @@ $('home').onclick = () => {
   fov = view?.fov ?? 17
   draw()
 }
-$('light').onclick = () => {
-  lamps.value = 1 - lamps.value
-  $('light').classList.toggle('on', !!lamps.value)
-  $('light').textContent = '窓の照明 ' + (lamps.value ? 'ON' : 'OFF')
-  draw()
-}
 $('time').oninput = () => {
   scripted = null
   draw()
@@ -2128,8 +2111,8 @@ $('sun').onclick = () => {
   if (!tracking) el = 0
   draw()
 }
-$('modelIds').onclick = () => {
-  showModels = !showModels
+$('modelIds').onchange = (e) => {
+  showModels = e.target.checked
   if (showModels && !anchors.size) findModelAnchors()
   if (showModels && view?.objects)
     picking ??= listedSources()
@@ -2138,8 +2121,6 @@ $('modelIds').onclick = () => {
         pickAhead = pick
         draw()
       }, console.warn)
-  $('modelIds').classList.toggle('on', showModels)
-  $('modelIds').setAttribute('aria-pressed', String(showModels))
   for (const [site, model] of siteModels) {
     const btn = site[4]
     btn.classList.toggle('model', showModels)
@@ -2187,11 +2168,6 @@ $('date').onchange = (e) => {
   setDay(e.target.value)
   draw()
 }
-for (const b of document.querySelectorAll('[data-t]'))
-  b.onclick = () => {
-    $('time').value = b.dataset.t
-    draw()
-  }
 for (const [i, [title]] of (view?.views ?? []).entries()) $('jump').add(new Option(title, 'view-' + i))
 $('jump').onchange = (e) => {
   if (e.target.value.startsWith('view-')) {
@@ -3216,7 +3192,6 @@ async function start() {
     if (!(await generate(device))) return
   }
   if (!pack && (showModels || (isTokyo && !direct))) findModelAnchors()
-  $('info').textContent = 'WebGPU  /  Three.js r' + T.REVISION
   // Only the packed view draws its first picture reduced. A host takes the
   // picture as soon as it is announced, so it gets the full one.
   if (!gpuView || embed) pixelBudget = Infinity
@@ -3436,41 +3411,3 @@ function showError(error) {
   $('load').textContent = error.message
 }
 start().catch(showError)
-
-const library = $('library')
-$('browse').onclick = async () => {
-  if (!library.hasAttribute('src'))
-    library.src = document.documentElement.dataset.staticSite ? 'library/index.html' : 'library.html'
-  library.hidden = false
-}
-window.addEventListener('message', (e) => {
-  if (e.source !== library.contentWindow || !e.data?.closeLibrary) return
-  library.hidden = true
-  const { id, x, z } = e.data
-  if (!id) return
-  if (id.startsWith('L') || view || catalog.some((o) => o.id === id && o.landscape)) {
-    const staticSite = document.documentElement.dataset.staticSite
-    const path = id.startsWith('L')
-      ? 'landscape/' + id + '/index.html'
-      : id === 'P'
-        ? 'landscape/L000001/index.html'
-        : 'building/' + id + '/index.html'
-    const url = new URL(staticSite ? path : 'index.html', document.baseURI)
-    if (!staticSite) url.searchParams.set(id.startsWith('L') ? 'landscape' : 'asset', id)
-    if (id === 'P') url.search = new URLSearchParams({ asset: id, east: x, north: z })
-    location.assign(url)
-    return
-  }
-  const ref = layout.find((l) => l.asset === id)
-  if (ref) {
-    sites[ref.view][4].click()
-    solo(true)
-  } else if (id === 'P' && Number.isFinite(x) && Number.isFinite(z)) {
-    solo(false)
-    $('solo').hidden = true
-    az = Math.atan2(x, z) / rad
-    el = 2.5
-    fov = 17
-    draw()
-  } else $('home').click()
-})

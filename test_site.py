@@ -62,7 +62,7 @@ class StaticSite(unittest.TestCase):
         catalog = json.loads((OUTPUT / "asset/catalog.json").read_text())
         html = (OUTPUT / "index.html").read_text()
         directory = html.split('id="directory">')[1].split('</section>')[0]
-        self.assertGreater(directory.count('<details class="area">'), 1)
+        self.assertGreater(directory.count('<details class="area" open>'), 1)
         for item in catalog:
             key = item["id"]
             route = "landscape" if key.startswith("L") else "building"
@@ -108,6 +108,13 @@ class StaticSite(unittest.TestCase):
             self.assertTrue(gzip.decompress(packed))
             self.assertFalse((OUTPUT / name).exists())
         self.assertLess(size, 4_000_000)
+
+    def test_viewer_textures(self):
+        for pattern in ("materials.webp", "foliage/*.webp", "models/*.glb"):
+            files = list(Path("asset/tokyo").glob(pattern))
+            self.assertTrue(files, pattern)
+            for path in files:
+                self.assertTrue((OUTPUT / path).is_file(), str(path))
 
     def test_library_placements(self):
         name = "asset/region/R000001/placements.json.gz"

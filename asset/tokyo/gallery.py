@@ -1,4 +1,7 @@
-"""Publish the Tokyo catalogue separately from the two viewers."""
+"""The ledger of the Tokyo parts, for development. It is not part of the published site.
+
+Run after `npm run site` to add it to the local dist/site: python3 asset/tokyo/gallery.py
+"""
 import csv
 import json
 from pathlib import Path
@@ -55,3 +58,7 @@ def build(dest):
     html = (ROOT / 'gallery.html').read_text().replace('__DATA__', json.dumps(
         data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c'))
     (dest / 'index.html').write_text(html.replace('__SCRIPT__', script.replace('</script>', r'<\/script>')))
+
+
+if __name__ == '__main__':
+    build(ROOT.parents[1] / 'dist/site/asset/tokyo')
