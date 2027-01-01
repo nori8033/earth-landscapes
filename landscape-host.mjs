@@ -256,8 +256,8 @@ export async function createLandscape({
     if (dataBase) link.files = await released()
     if (disposed) return
     if (usePackedGPU(new URLSearchParams(query))) link.landscapeBoot = loadLandscape(info, base, signal, link.files)
-    const outline = `${info.path}/view/landscape-outline.bin.gz`
-    landscapeOutline = await fetchLandscapeOutline(link.files ? link.files.get(outline) : base + outline + version, signal)
+    const path = `${info.path}/view/landscape-outline.bin.gz`
+    landscapeOutline = await fetchLandscapeOutline(link.files ? link.files.get(path) : base + path + version, signal)
     if (disposed) return
     link.landscapeOutline = landscapeOutline
     hosts[id] = link

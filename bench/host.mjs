@@ -63,20 +63,28 @@ const checks = {
     const page = await open()
     const result = await page.evaluate(async () => {
       const started = performance.now()
+      const container = document.getElementById('a')
       let first
       window.landscape = await createLandscape({
-        container: document.getElementById('a'),
+        container,
         site: 'L000002',
         device,
         onFrame(l) {
           copy(l)
-          first ??= { ms: Math.round(performance.now() - started) }
+          // On screen, not only in the copy: the outline canvas over the frame.
+          const [lower, upper] = container.firstElementChild.children
+          first ??= {
+            ms: Math.round(performance.now() - started),
+            drawn: [lower, upper].some((e) => e?.tagName === 'CANVAS' && e.width > 0),
+            text: container.textContent,
+          }
         },
       })
       return { first, complete: Math.round(performance.now() - started) }
     })
     console.log(`  outline ${result.first.ms} ms, complete ${result.complete} ms`)
     assert.ok(result.first.ms < 1000)
+    assert.deepEqual([result.first.drawn, result.first.text], [true, ''])
     assert.deepEqual(await page.evaluate(() => errors), [])
     await page.close()
   },
