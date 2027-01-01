@@ -80,7 +80,7 @@ const checks = {
     assert.deepEqual(await page.evaluate(() => errors), [])
     await page.close()
   },
-  async 'Atmosphere follows the sharp view and preserves sky coverage'() {
+  async 'An embedded picture carries no air and keeps its sky clear'() {
     const page = await open()
     const result = await page.evaluate(async () => {
       let sharp
@@ -98,22 +98,19 @@ const checks = {
         },
       })
       const marks = view.frame.contentWindow.performance
-      const time = (name) => marks.getEntriesByName('city:' + name)[0]?.startTime
-      const limit = performance.now() + 15000
-      while (!time('atmosphere') && performance.now() < limit) await new Promise(r => setTimeout(r, 50))
+      await new Promise((r) => setTimeout(r, 2000))
       const before = await sharp
       const after = await read()
-      let changed = 0, coverage = 0, sky = 0
-      for (let i = 3; i < before.data.length; i += 4) {
-        if (before.data[i] !== after.data[i]) coverage++
-        if (!before.data[i]) sky++
-        if (before.data[i-1] !== after.data[i-1]) changed++
+      let changed = 0, sky = 0
+      for (let i = 0; i < before.data.length; i++) {
+        if (i % 4 === 3 && !before.data[i]) sky++
+        if (before.data[i] !== after.data[i]) changed++
       }
-      return { delay: time('atmosphere') - time('full-frame'), changed, coverage, sky, errors }
+      return { air: marks.getEntriesByName('city:atmosphere').length, changed, sky, errors }
     })
     assert.deepEqual(result.errors, [])
-    assert.ok(result.delay >= 500 && result.changed > 500 && result.sky > 500, JSON.stringify(result))
-    assert.equal(result.coverage, 0)
+    assert.ok(result.sky > 500, JSON.stringify(result))
+    assert.deepEqual([result.air, result.changed], [0, 0])
     await page.close()
   },
   async 'A time between minutes reaches the picture'() {

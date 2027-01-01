@@ -107,7 +107,7 @@ export function mirrorImages() {
   return canvas
 }
 
-export function cloudMirror({ mat, fog, day, sun, skyColor, lamps }) {
+export function cloudMirror({ mat, day, sun, skyColor, lamps }) {
   const ray = reflect(normalize(positionWorld.sub(cameraPosition)), normalWorld)
   const p = positionLocal
   const u = atan(ray.z, ray.x).div(2 * Math.PI)
@@ -148,5 +148,5 @@ export function cloudMirror({ mat, fog, day, sun, skyColor, lamps }) {
     .add(env.mul(bounce.mul(.19).add(.021)))
     .add(vec3(.87,.8,.69).mul(rim).mul(day.mul(.7).add(.25)))
   const shade = smoothstep(.01, .86, p.y).mul(.87).add(.13)
-  return mat(fog(mix(env,under,interior).mul(shade)))
+  return mat(mix(env,under,interior).mul(shade))
 }

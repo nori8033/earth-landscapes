@@ -12,8 +12,10 @@ function materialParams(mesh, landmarkPaint, schedules) {
   let kind = 'solid'
   let image
   if (type === 'city') kind = 'city'
-  else if (type === 'far') kind = 'far'
-  else if (type === 'deck') {
+  else if (type === 'far') {
+    kind = 'far'
+    data[24] = key
+  } else if (type === 'deck') {
     kind = 'deck'
     data[25] = Number(key === 'deck')
   } else if (type === 'surface' && panes[key]) {
@@ -246,8 +248,10 @@ export function createLandscapeRenderer({
     }
   }
   const parents = [...new Set(draws.map((d) => d.mesh.parent))]
-  let depth, color, previous, picture, airGroup, timer
+  let depth, color, previous, picture, air, airGroup, timer, disposed
   let strength = 0
+  const regroup = () =>
+    (airGroup = bind(air.getBindGroupLayout(0), { buffer: frame }, picture.createView(), depth.createView()))
   function present(encoder) {
     const screen = context.getCurrentTexture()
     if (!strength) {
@@ -256,7 +260,7 @@ export function createLandscapeRenderer({
       const pass = encoder.beginRenderPass({
         colorAttachments: [{ view: screen.createView(), loadOp: 'clear', storeOp: 'store' }],
       })
-      pass.setPipeline(program.atmosphere)
+      pass.setPipeline(air)
       pass.setBindGroup(0, airGroup)
       pass.draw(3)
       pass.end()
@@ -264,20 +268,33 @@ export function createLandscapeRenderer({
     device.queue.submit([encoder.finish()])
     host?.onFrame?.()
   }
-  // Wait for the full scene to be on screen. A stationary camera needs only
-  // the composite, including when a host has its own sky and lamp overlays.
+  // The demo viewer adds its air once the full scene is on screen, over a few
+  // pictures so that nothing jumps. A stationary camera needs only that pass.
   function startAtmosphere(isLandscape) {
     function step() {
-      strength += 0.5
+      strength = Math.min(1, strength + 0.25)
       if (isLandscape() && picture.width === canvas.width && picture.height === canvas.height) {
         globals[67] = strength
         device.queue.writeBuffer(frame, 67 * 4, globals, 67, 1)
         present(device.createCommandEncoder())
-        if (strength === 1) device.queue.onSubmittedWorkDone().then(() => performance.mark('city:atmosphere'))
       }
-      if (strength < 1) timer = setTimeout(step, 180)
+      device.queue.onSubmittedWorkDone().then(() => {
+        if (disposed) return
+        if (strength < 1) timer = setTimeout(step, 120)
+        else performance.mark('city:atmosphere')
+      })
     }
-    timer = setTimeout(step, 500)
+    timer = setTimeout(() => {
+      program.atmosphere().then(
+        (pipeline) => {
+          if (disposed) return
+          air = pipeline
+          regroup()
+          step()
+        },
+        (error) => console.warn(error),
+      )
+    }, 200)
   }
   const projection = (camera) => {
     camera.coordinateSystem = T.WebGPUCoordinateSystem
@@ -304,8 +321,8 @@ export function createLandscapeRenderer({
       picture?.destroy()
       picture = device.createTexture({ size: target.size, format, usage: attachment | sampling | GPUTextureUsage.COPY_SRC })
       depth = device.createTexture({ ...target, format: 'depth32float', usage: attachment | sampling })
-      airGroup = bind(program.atmosphere.getBindGroupLayout(0), { buffer: frame }, picture.createView(), depth.createView())
       if (samples > 1) color = device.createTexture({ ...target, format })
+      if (air) regroup()
     }
     const encoder = device.createCommandEncoder()
     vp.toArray(globals)
@@ -381,6 +398,7 @@ export function createLandscapeRenderer({
     })
   }
   function dispose() {
+    disposed = true
     clearTimeout(timer)
     picture?.destroy()
     depth?.destroy()

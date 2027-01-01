@@ -51,7 +51,7 @@ const painted = () =>
   })
 
 // `base` is the root of the built or published site; `query` adds parameters
-// for the viewer, such as 'atmosphere=0'.
+// for the viewer, such as 'perf'.
 export async function createLandscape({
   container,
   base = './',

@@ -3,9 +3,10 @@
 // Once the view rests, subpixel-jittered frames are averaged into a clean still.
 import * as T from 'three/webgpu'
 import {
-  Fn, abs, clamp, dot, float, fract, max, mix, pow, sin, step, screenCoordinate, screenUV, smoothstep,
-  texture, uniform, vec2, vec3, vec4,
+  Fn, abs, clamp, dot, float, fract, ivec2, max, mix, pow, sin, step, screenCoordinate, screenUV, smoothstep,
+  texture, uniform, vec2, vec3, vec4, wgslFn,
 } from 'three/tsl'
+import { AIR_LIGHT, AIR_TONE, airPicture } from './atmosphere.mjs'
 
 export const SAMPLES = 16
 export const OVERSCAN = 1.35
@@ -91,7 +92,9 @@ function buffer(options = {}) {
   return rt
 }
 
-export function createViewer(renderer, { night, onRest = () => false, onSample = () => {}, onSettled = () => {}, maxPixels = 8.3e6, transparent = false, onPresent = () => {} } = {}) {
+// `air` ({ sun, solar, horizon, active }) adds the demo viewer's air
+// (atmosphere.mjs) to each shaded picture.
+export function createViewer(renderer, { night, air, onRest = () => false, onSample = () => {}, onSettled = () => {}, maxPixels = 8.3e6, transparent = false, onPresent = () => {} } = {}) {
   // Both kinds of frame share this multisampled target, and so their pipelines.
   const scratch = buffer({ depthBuffer: true, samples: 4 })
   const still = buffer(),
@@ -100,26 +103,61 @@ export function createViewer(renderer, { night, onRest = () => false, onSample =
     wide: { K: new T.Matrix3(), key: null, zoom: 1 },
     still: { K: new T.Matrix3(), key: null, n: 0 },
   }
+  if (air) scratch.depthTexture = new T.DepthTexture(1, 1, T.FloatType)
   const region = uniform(new T.Vector2(1, 1)),
     weight = uniform(1)
+  // The rays of the picture last shaded.
+  const lens = {
+    right: uniform(new T.Vector3()),
+    up: uniform(new T.Vector3()),
+    forward: uniform(new T.Vector3()),
+    planes: uniform(new T.Vector2()),
+    size: uniform(new T.Vector2()),
+    share: uniform(0),
+  }
+  // The shaded picture, with the air over it. The depth texture's type follows
+  // the samples of the target.
+  function shaded(uv) {
+    if (!air) return texture(scratch.texture, uv)
+    const depthType = scratch.samples ? 'texture_depth_multisampled_2d' : 'texture_depth_2d'
+    return wgslFn(airPicture(depthType), [wgslFn(AIR_LIGHT), wgslFn(AIR_TONE)])({
+      picture: texture(scratch.texture),
+      depth: texture(scratch.depthTexture),
+      p: ivec2(screenCoordinate.xy),
+      size: ivec2(lens.size),
+      right: lens.right,
+      up: lens.up,
+      forward: lens.forward,
+      planes: lens.planes,
+      sun: air.sun,
+      solar: air.solar,
+      horizon: air.horizon,
+      exposure: float(0),
+      share: lens.share,
+    })
+  }
   // With a transparent sky the pictures hold colour weighted by coverage, and
   // stills are running sums rather than running means, to keep the coverage.
-  const copy = transparent
-    ? pass(texture(scratch.texture, screenUV.mul(region)), { transparent: true, blending: T.NoBlending })
-    : pass(vec4(texture(scratch.texture, screenUV.mul(region)).rgb, 1))
-  const add = transparent
-    ? pass(texture(scratch.texture, screenUV).mul(weight), {
-        transparent: true,
-        blending: T.CustomBlending,
-        blendSrc: T.OneFactor,
-        blendDst: T.OneFactor,
-        blendSrcAlpha: T.OneFactor,
-        blendDstAlpha: T.OneFactor,
-      })
-    : pass(vec4(texture(scratch.texture, screenUV).rgb, weight), {
-        transparent: true,
-        blending: T.NormalBlending,
-      })
+  let copy, add
+  function makePasses() {
+    copy = transparent
+      ? pass(texture(scratch.texture, screenUV.mul(region)), { transparent: true, blending: T.NoBlending })
+      : pass(vec4(shaded(screenUV.mul(region)).rgb, 1))
+    add = transparent
+      ? pass(texture(scratch.texture, screenUV).mul(weight), {
+          transparent: true,
+          blending: T.CustomBlending,
+          blendSrc: T.OneFactor,
+          blendDst: T.OneFactor,
+          blendSrcAlpha: T.OneFactor,
+          blendDstAlpha: T.OneFactor,
+        })
+      : pass(vec4(shaded(screenUV).rgb, weight), {
+          transparent: true,
+          blending: T.NormalBlending,
+        })
+  }
+  makePasses()
   const toWide = uniform(new T.Matrix3()),
     toStill = uniform(new T.Matrix3()),
     share = uniform(0),
@@ -221,6 +259,15 @@ export function createViewer(renderer, { night, onRest = () => false, onSample =
       e[i + 1] /= over
     }
     const K = clipMatrix(camera)
+    if (air) {
+      const basis = camera.matrixWorld.elements
+      lens.right.value.fromArray(basis, 0).divideScalar(e[0])
+      lens.up.value.fromArray(basis, 4).divideScalar(e[5])
+      lens.forward.value.fromArray(basis, 8).negate()
+      lens.planes.value.set(camera.near, camera.far)
+      lens.size.value.set(w, h)
+      lens.share.value = Number(air.active())
+    }
     if (jitter)
       for (const i of [0, 4, 8, 12]) {
         e[i] += (e[i + 3] * jitter[0] * 2) / w
@@ -297,6 +344,7 @@ export function createViewer(renderer, { night, onRest = () => false, onSample =
         samples = SAMPLES / 2
         scratch.samples = 0
         scratch.dispose()
+        if (air) makePasses()
         stats.gpu = 0
         ignored = 1
         warming = 2

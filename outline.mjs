@@ -1,5 +1,5 @@
 // A site's baked landscape outline as a picture: the landscape before its meshes arrive.
-import { spanAt, distanceOf, UNIT } from './landscape-outline.mjs'
+import { spanAt } from './landscape-outline.mjs'
 
 const RAD = Math.PI / 180
 const smooth = (a, b, x) => {
@@ -31,7 +31,6 @@ export function paintOutline(context, landscapeOutline, view, [east, north, up],
     front = mix([0.24, 0.19, 0.15], [0.27, 0.23, 0.21], day),
     leaves = mix([0.05, 0.07, 0.07], [0.13, 0.22, 0.16], day),
     ground = mix([0.13, 0.11, 0.09], [0.36, 0.35, 0.33], day)
-  const { lows, highs, nearLow, nearHigh } = landscapeOutline
   for (let y = 0, o = 0; y < height; y++) {
     const ny = (1 - ((y + 0.5) / height) * 2) * t
     for (let x = 0; x < width; x++, o += 4) {
@@ -53,21 +52,12 @@ export function paintOutline(context, landscapeOutline, view, [east, north, up],
         span = spanAt(landscapeOutline, azimuth, elevation, 1)
         base = leaves
       }
-      // At twilight the warm light stays on the sun's side, as in atmosphere.mjs.
-      const toward = 0.5 + (0.5 * (dx * sun[0] + dz * sun[2])) / (Math.hypot(dx, dz) * Math.hypot(sun[0], sun[2]) || 1)
-      const air = mix(horizon, [horizon[0] * 0.66, horizon[1] * 0.72, horizon[2] * 1.06], dusk * (1 - toward * toward))
       let colour
-      if (span >= 0) {
-        // Aerial perspective, from the distance at this height in the span.
-        const s = (elevation / UNIT - lows[span]) / Math.max(1, highs[span] - lows[span])
-        const distance = distanceOf(nearLow[span] + (nearHigh[span] - nearLow[span]) * s)
-        // Stronger than the real haze, so that near landmarks stand out.
-        const near = mix(base, ground, smooth(0.5, 3, -elevation))
-        colour = mix(near, air, smooth(Math.log(60), Math.log(6000), Math.log(distance)) * 0.75)
-      } else if (elevation < 0) colour = mix(air, ground, smooth(0, 3, -elevation))
+      if (span >= 0) colour = mix(base, ground, smooth(0.5, 3, -elevation))
+      else if (elevation < 0) colour = ground
       else if (!sky) continue
       else {
-        colour = mix(air, zenith, Math.pow(Math.min(1, (dy / length) * 2.6), 0.68))
+        colour = mix(horizon, zenith, Math.pow(Math.min(1, (dy / length) * 2.6), 0.68))
         const separation = Math.hypot(dx / length - sun[0], dy / length - sun[1], dz / length - sun[2])
         if (up > -0.01 && separation < 0.0047) colour = [1, 0.96, 0.86]
       }

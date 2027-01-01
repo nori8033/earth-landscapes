@@ -4,7 +4,6 @@ import { readPack } from './pack.mjs'
 import { landscapeProgram } from './gpu-pipelines.mjs'
 import { loadLandscape, usePackedGPU } from './gpu-load.mjs'
 import { createLandscapeRenderer } from './gpu-renderer.mjs'
-import { AIR_LIGHT, AERIAL } from './atmosphere.mjs'
 import { openingLayers, partialView } from './opening.mjs'
 import { finishes, loadSwatches, textured } from './tokyo-surfaces.mjs'
 import treeTags from './asset/tokyo/data/trees.json'
@@ -198,11 +197,10 @@ const horizon = uniform(V()),
   zenith = uniform(V()),
   sunRGB = uniform(V())
 const direction = normalize(positionWorld),
-  range = length(positionWorld)
-const airLight = wgslFn(AIR_LIGHT),
-  aerial = wgslFn(AERIAL)
-const airToward = (dir) => airLight({ dir, sun, solar: sunRGB, horizon, dusk })
-const air = airToward(direction)
+  range = length(positionWorld),
+  sd = length(direction.sub(sun))
+const halo = exp(sd.mul(-5)).mul(dusk.mul(0.58).add(0.13))
+const air = horizon.add(sunRGB.mul(halo))
 const mat = (c) => {
   let m = new T.MeshBasicNodeMaterial({ side: T.DoubleSide })
   // Not the colour node: the shadow pass reads that too, and the colour itself
@@ -223,8 +221,6 @@ function material(...recipe) {
   }
   return m
 }
-const fog = (rgb, density = 1) =>
-  pow(aerial({ rgb, world: positionWorld, air, density: float(density) }), vec3(1 / 2.2))
 // Sum skylight and sunlight in linear light, then return to the display values
 // the palettes are written in. Shaded faces keep their hue and gain contrast.
 const lit = (base) =>
@@ -280,8 +276,7 @@ const cloudLevel = uniform(0.52),
   finish = uniform(0)
 function skyColor(direction) {
   const sd = length(direction.sub(sun))
-  const mu = dot(direction, sun)
-  const air = airToward(direction)
+  const air = horizon.add(sunRGB.mul(exp(sd.mul(-5)).mul(dusk.mul(0.58).add(0.13))))
   const patch = direction.xz.div(max(0.014, direction.y.add(0.094))).mul(vec2(2.15, 2.6))
   const veil = smoothstep(0.395, 0.66, fbm(patch.add(fbm(patch.mul(0.52)).mul(2.3))))
     .mul(cloudLevel)
@@ -290,21 +285,18 @@ function skyColor(direction) {
     vec3(0.065, 0.084, 0.14),
     mix(vec3(0.8, 0.83, 0.89), vec3(1, 0.99, 0.96), noise(patch.mul(1.3))),
     day,
-  )
-    .add(vec3(0.57, 0.27, 0.14).mul(dusk).mul(clamp(mu, 0, 1).mul(0.8).add(0.5)))
-    .add(sunRGB.mul(pow(clamp(mu, 0, 1), 8)).mul(0.1))
-  const deep = zenith.mul(float(1).sub(day.mul(0.2).mul(float(1).sub(mu.mul(mu)))))
-  const open = mix(air, deep, pow(clamp(direction.y.mul(2.6), 0, 1), 0.68))
-  const sunk = mix(air, clouds, exp(float(-0.04).div(max(0.015, direction.y))))
-  return mix(open, sunk, veil).add(
+  ).add(vec3(0.57, 0.27, 0.14).mul(dusk))
+  return mix(mix(air, zenith, pow(clamp(direction.y.mul(2.6), 0, 1), 0.68)), clouds, veil).add(
     sunRGB.mul(
       exp(sd.mul(-78))
-        .mul(0.5)
-        .add(float(1).sub(smoothstep(0.00445, 0.00485, sd)).mul(1.6)),
+        .mul(0.65)
+        .add(float(1).sub(smoothstep(0.00445, 0.00485, sd))),
     ).mul(sunDisc),
   )
 }
 const dome = add(new T.SphereGeometry(19000, 48, 24), mat(skyColor(direction)))
+// The air tells the sky from the land by its depth.
+dome.material.depthWrite = false
 dome.renderOrder = 10
 dome.userData.sky = true
 dome.visible = !embed
@@ -673,7 +665,7 @@ function cityMaterial() {
     .add(vec3(0.96, 0.96, 0.96).mul(hospital))
     .add(vec3(0.8, 0.88, 0.33).mul(mixed))
     .add(vec3(0.56, 0.62, 0.69).mul(industrial))
-  return mat(mix(fog(rgb, 0.93), tint.mul(0.77).add(rgb.mul(0.24)), useMap))
+  return mat(mix(rgb, tint.mul(0.77).add(rgb.mul(0.24)), useMap))
 }
 let state = 41278
 function random() {
@@ -790,17 +782,15 @@ function groundMaterial(kind) {
   const dapple = () => shadowFactor.mul(0.48).add(0.52).mul(openness())
   if (kind === 'turf') {
     const cover = fbm(positionWorld.xz.mul(0.18)).add(noise(positionWorld.xz.mul(2)).mul(0.21))
-    return mat(fog(lit(mix(vec3(0.16, 0.255, 0.105), vec3(0.39, 0.46, 0.24), cover)).mul(dapple())))
+    return mat(lit(mix(vec3(0.16, 0.255, 0.105), vec3(0.39, 0.46, 0.24), cover)).mul(dapple()))
   }
-  if (kind === 'water') return mat(fog(air.mul(vec3(0.4, 0.62, 0.8))))
-  if (kind === 'paths') return mat(fog(lit(textured('paths', vec3(0.67, 0.64, 0.55), sun)).mul(dapple())))
+  if (kind === 'water') return mat(air.mul(vec3(0.4, 0.62, 0.8)))
+  if (kind === 'paths') return mat(lit(textured('paths', vec3(0.67, 0.64, 0.55), sun)).mul(dapple()))
   if (kind === 'crowns')
     return mat(
-      fog(
-        lit(attribute('leaf', 'vec3'))
-          .mul(fbm(positionWorld.xz.add(positionWorld.y).mul(2.4)).mul(1.6).add(0.18))
-          .mul(openness({ foliage: true })),
-      ),
+      lit(attribute('leaf', 'vec3'))
+        .mul(fbm(positionWorld.xz.add(positionWorld.y).mul(2.4)).mul(1.6).add(0.18))
+        .mul(openness({ foliage: true })),
     )
   const leaf = attribute('crown', 'vec3'),
     P = leaf.xy.add(leaf.z.mul(7))
@@ -809,12 +799,12 @@ function groundMaterial(kind) {
     .add(fbm(P.mul(38)).mul(0.26))
   const amount = rough.sub(length(leaf.xy)).add(0.47)
   const tint = mix(vec3(0.1, 0.26, 0.18), vec3(0.39, 0.46, 0.15), leaf.z)
-  const foliage = mat(fog(tint.mul(rough.mul(2.7).add(leaf.y.mul(0.28))).mul(day.mul(0.91).add(0.14))))
+  const foliage = mat(tint.mul(rough.mul(2.7).add(leaf.y.mul(0.28))).mul(day.mul(0.91).add(0.14)))
   foliage.opacityNode = smoothstep(0.001, 0.05, amount)
   foliage.alphaTest = 0.45
   return foliage
 }
-const farMaterial = () => mat(fog(vec3(0.07, 0.11, 0.12).mul(day.mul(0.88).add(0.12))))
+const farMaterial = () => mat(vec3(0.07, 0.11, 0.12).mul(day.mul(0.88).add(0.12)))
 const terraceGroup = new T.Group(),
   detailGroup = new T.Group()
 scene.add(terraceGroup, detailGroup)
@@ -891,8 +881,8 @@ function roofDetails(bin, grids) {
   part(detailGroup, vents, material('roof', 'vents'))
 }
 function roofMaterial(kind) {
-  if (kind === 'towers') return mat(fog(lit(vec3(0.37, 0.43, 0.48).add(sin(positionWorld.y.mul(14)).mul(0.045)))))
-  return mat(fog(lit(kind === 'steel' ? vec3(0.19, 0.23, 0.27) : vec3(0.61, 0.62, 0.63))))
+  if (kind === 'towers') return mat(lit(vec3(0.37, 0.43, 0.48).add(sin(positionWorld.y.mul(14)).mul(0.045))))
+  return mat(lit(kind === 'steel' ? vec3(0.19, 0.23, 0.27) : vec3(0.61, 0.62, 0.63)))
 }
 const deckSurface = (key) => (key === 'deck' || key === 'roofFelt' ? material('deck', key) : surface(key))
 function deckMaterial(key) {
@@ -1111,11 +1101,11 @@ function budokanMaterial(part) {
     const gleam = vec3(0.93, 0.693, 0.269)
       .mul(facet.mul(0.55).add(0.41))
       .add(vec3(1, 0.98, 0.74).mul(shine))
-    return mat(fog(gleam.mul(day.mul(0.79).add(0.33))))
+    return mat(gleam.mul(day.mul(0.79).add(0.33)))
   }
   const shade = shadowFactor.mul(0.36).add(0.64).mul(openness())
   if (part === 'coat')
-    return mat(fog(lit(uniform(V()).onObjectUpdate(({ object }) => V(...object.userData.ink))).mul(shade)))
+    return mat(lit(uniform(V()).onObjectUpdate(({ object }) => V(...object.userData.ink))).mul(shade))
   const x = -290.4,
     z = -200.2
   const loc = positionWorld.xz.sub(vec2(x, z))
@@ -1138,7 +1128,7 @@ function budokanMaterial(part) {
     .mul(0.79)
     .add(0.18)
     .mul(clamp(dot(normalWorld, sun).mul(0.32).add(0.78), 0.5, 1.15))
-  return mat(fog(verdigris.mul(roofLight).mul(shade)))
+  return mat(verdigris.mul(roofLight).mul(shade))
 }
 const landmarkPaint = {
   red: [0.99, 0.225, 0.074],
@@ -1200,7 +1190,7 @@ function landmarkMaterial(id, [hx, hy, hz], kind) {
       on,
     )
   }
-  return mat(fog(rgb, id === 6 ? 0.77 : 0.2))
+  return mat(rgb)
 }
 // Local east/up/south metres. Parts sharing a material are batched per landmark.
 const places = [],
@@ -1681,6 +1671,15 @@ const viewer = createViewer(renderer, {
   },
   onSample: (i) => (shadows.turn.value = i * 2.4),
   transparent: embed,
+  // Usage colours are data, and are shown without air.
+  air: embed
+    ? undefined
+    : {
+        sun: vec4(sun, day),
+        solar: sunRGB,
+        horizon: vec4(horizon, dusk),
+        active: () => !inspecting && !useMap.value && params.get('atmosphere') !== '0',
+      },
   onPresent: () => host?.onFrame?.(),
   onSettled: () => {
     canvas.dataset.settled = 'true'
@@ -1990,7 +1989,7 @@ function frame() {
         if (sharp) return
         sharp = true
         mark('full-frame')
-        if (params.get('atmosphere') !== '0') gpuView.startAtmosphere(() => !inspecting)
+        if (!embed && params.get('atmosphere') !== '0') gpuView.startAtmosphere(() => !inspecting)
       })
   } else pendingFrame = viewer.show(scene, camera, sceneKey())
   if (!firstFrame)
@@ -2309,7 +2308,7 @@ function glazing([w, h, rx, ry, glass, wall], key, schedule) {
   const wallTone = tone(wall).add(noise(cell).sub(0.5).mul(0.046)).add(finish.mul(0.28))
   const ambient = openness()
   const rgb = mix(lit(wallTone).mul(shade).mul(ambient), window.mul(float(1).sub(bevel)).mul(ambient.mul(0.5).add(0.5)), pane)
-  return mat(fog(rgb))
+  return mat(rgb)
 }
 function tokyoTrees(group, trees, level, street = false) {
   const { bark, canopy } = forest(trees, level, { horizon: false, street })
@@ -2349,26 +2348,20 @@ function treeMaterials(map) {
   const daylight = day.mul(0.98).add(0.105)
   const light = shadowFactor.mul(0.59).add(0.41).mul(openness({ foliage: true }))
   const leaves = mat(
-    fog(
-      green
-        .add(trans)
-        .mul(skyLight)
-        .mul(light)
-        .mul(daylight)
-        .add(lamplit(green.mul(leaf.r.mul(1.7))))
-        .add(green.mul(skyLight).mul(vec3(0.075, 0.07, 0.09)).mul(float(1).sub(day))),
-    ),
+    green
+      .add(trans)
+      .mul(skyLight)
+      .mul(light)
+      .mul(daylight)
+      .add(lamplit(green.mul(leaf.r.mul(1.7))))
+      .add(green.mul(skyLight).mul(vec3(0.075, 0.07, 0.09)).mul(float(1).sub(day))),
   )
   leaves.opacityNode = leaf.a
   leaves.alphaTest = 0.39
   leaves.maskShadowNode = leaf.a.greaterThan(0.39)
   const barkNoise = fbm(positionWorld.xz.mul(13).add(positionWorld.y.mul(1.7)))
   const wood = mat(
-    fog(
-      lit((view === lawn ? vec3(0.35, 0.327, 0.289) : vec3(0.27, 0.213, 0.16)).mul(barkNoise.add(0.46))).mul(
-        light,
-      ),
-    ),
+    lit((view === lawn ? vec3(0.35, 0.327, 0.289) : vec3(0.27, 0.213, 0.16)).mul(barkNoise.add(0.46))).mul(light),
   )
   return { wood, leaves }
 }
@@ -2399,15 +2392,13 @@ function gardenMaterials(map, contact) {
   const patch = fbm(xz.mul(1.45)).sub(0.5).mul(0.15)
   const roughness = fbm(xz.mul(26)).sub(0.5).mul(0.21)
   const litGround = daylight.mul(light).mul(sun.y.mul(0.38).add(0.68)).mul(patch.add(roughness).add(1))
-  const turf = mat(fog(undergrowth.mul(litGround).add(lamplit(undergrowth))))
+  const turf = mat(undergrowth.mul(litGround).add(lamplit(undergrowth)))
   const grass = mat(undergrowth.add(noise(positionLocal.xz.mul(158)).sub(0.45).mul(0.23)).mul(litGround))
   const path = mat(
-    fog(
-      vec3(0.775, 0.715, 0.64)
+    vec3(0.775, 0.715, 0.64)
         .add(mottled.sub(0.5).mul(0.22))
         .mul(litGround)
         .mul(contactShade.mul(0.4).add(0.6)),
-    ),
   )
   return { leaves, wood, turf, grass, path }
 }
@@ -2437,19 +2428,19 @@ function createSurface(key, building) {
     const map = packing ? new T.Texture() : foliage.load('asset/tokyo/foliage/' + key.slice(6) + '.webp', () => draw())
     map.flipY = false
     const leaf = texture(map, uv())
-    const m = mat(fog(lit(leaf.rgb).mul(shadowFactor.mul(0.48).add(0.52))))
+    const m = mat(lit(leaf.rgb).mul(shadowFactor.mul(0.48).add(0.52)))
     m.opacityNode = leaf.a
     m.alphaTest = 0.41
     return m
   }
   if (key.startsWith('traffic')) {
-    const lens = mat(fog(vec3(0.055, 0.075, 0.08)))
+    const lens = mat(vec3(0.055, 0.075, 0.08))
     lens.userData.lamp = key.slice(7)
     trafficLenses.lamp(key.slice(7))
     return lens
   }
-  if (key === 'cloudGate') return cloudMirror({ mat, fog, day, sun, skyColor, lamps })
-  if (key === 'fieldstone') return mat(fog(lit(stonework({ p: positionWorld, footprint: length(fwidth(positionWorld)) }))))
+  if (key === 'cloudGate') return cloudMirror({ mat, day, sun, skyColor, lamps })
+  if (key === 'fieldstone') return mat(lit(stonework({ p: positionWorld, footprint: length(fwidth(positionWorld)) })))
   if (key === 'rampart') {
     const p = positionLocal
     const row = p.y.mul(1.18).add(noise(p.xz.mul(.72)).mul(.12))
@@ -2458,7 +2449,7 @@ function createSurface(key, building) {
     const groove = smoothstep(.432,.49,max(edge.x,edge.y))
     const stone = vec3(.27,.277,.24).add(noise(floor(joints)).mul(.23))
       .add(fbm(p.xy.mul(7)).mul(.13)).sub(groove.mul(.135))
-    return mat(fog(lit(stone)))
+    return mat(lit(stone))
   }
   if (key === 'botany') {
     const sprig = texture(herbarium(T), uv())
@@ -2466,7 +2457,7 @@ function createSurface(key, building) {
     const detail = noise(positionWorld.xz.mul(24).add(positionWorld.y.mul(16))).mul(0.19).add(0.90)
     const lift = smoothstep(0, 0.56, positionLocal.y).mul(0.33).add(0.67)
     const colour = sprig.rgb.mul(day.mul(0.88).add(0.105)).mul(shade).mul(lift).mul(detail)
-    const leaves = mat(fog(colour))
+    const leaves = mat(colour)
     leaves.opacityNode = sprig.a
     leaves.alphaTest = 0.35
     leaves.maskShadowNode = sprig.a.greaterThan(0.35)
@@ -2489,17 +2480,17 @@ function createSurface(key, building) {
       .mul(day)
       .mul(0.21)
       .mul(float(1).sub(smoothstep(1, 6, fwidth(p.y))))
-    return mat(fog(rgb.mul(day.mul(0.91).add(0.09)).add(glint.mul(0.46)).add(highlight), 0.48))
+    return mat(rgb.mul(day.mul(0.91).add(0.09)).add(glint.mul(0.46)).add(highlight))
   }
   if (key === 'hills') {
     const land = fbm(positionWorld.xz.mul(0.04)).mul(0.68).add(noise(positionWorld.xz).mul(0.31))
     const tone = mix(vec3(0.075, 0.165, 0.13), vec3(0.39, 0.5, 0.3), land)
-    return mat(fog(lit(tone), 0.61))
+    return mat(lit(tone))
   }
   if (key === 'flag') {
     const distance = length(uv().sub(0.5).mul(vec2(1.5, 1)))
     const cloth = mix(vec3(0.77, 0.033, 0.156), vec3(0.98, 0.976, 0.954), smoothstep(0.29, 0.31, distance))
-    return mat(fog(lit(cloth).mul(shadowFactor.mul(0.31).add(0.69))))
+    return mat(lit(cloth).mul(shadowFactor.mul(0.31).add(0.69)))
   }
   if (panes[key]) return glazing(panes[key], key, schedule)
   const c = new T.Color(key === 'plain' ? 0 : '#' + (palette[key] || key)).convertLinearToSRGB()
@@ -2781,7 +2772,7 @@ function createSurface(key, building) {
     const flood = wash.add(pool.mul(0.24)).mul(key === 'brick' ? 0.81 : 1.1)
     rgb = rgb.add(vec3(0.44, 0.231, 0.094).mul(night).mul(office.add(0.32)).mul(flood))
   }
-  return mat(fog(rgb, isAkashi ? 0.39 : 1))
+  return mat(rgb)
 }
 
 function blockedFromPlaza(pos, grid) {

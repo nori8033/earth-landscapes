@@ -23,7 +23,7 @@
 </script>
 ```
 
-空は透明です。輪郭データが届くと `onLandscapeOutline` が呼ばれ、全景の描画が完了すると `createLandscape` の Promise が解決します。地点を離れるときは `landscape.dispose()` を呼びます。
+空は透明です。埋め込みの出力には霞をかけません。輪郭データが届くと `onLandscapeOutline` が呼ばれ、全景の描画が完了すると `createLandscape` の Promise が解決します。地点を離れるときは `landscape.dispose()` を呼びます。
 
 - `time` は現地の午前 0 時からの経過分です。小数も指定できます。
 - `visible(方位角, 仰角, 視半径)` は天体の見える割合を 0〜1 で返します。角度の単位は度です。
