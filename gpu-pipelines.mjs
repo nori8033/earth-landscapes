@@ -84,24 +84,24 @@ fn cityShade(v: Vertex) -> f32 {
   return 1.0 - blocked*smoothstep(0.025,0.18,g.sun.y)*g.extra.x;
 }
 
-fn display(rgb: vec3f) -> vec4f {
-  let c = pow(max(rgb,vec3f(0)),vec3f(2.2))*(1.5-0.5*g.sun.w);
+fn expose(light: vec3f) -> vec4f {
+  let c = light*(1.5-0.5*g.sun.w);
   let peak = max(c.r,max(c.g,c.b));
   let rolled = 1.0-0.1156/(max(peak,0.66)-0.32);
   let k = select(1.0,rolled/max(peak,0.0001),peak>0.66);
   let white = 1.0-1.0/(1.0+max(peak-rolled,0.0)*0.05);
   return vec4f(pow(mix(c*k,vec3f(1),white),vec3f(1.0/2.2)),1);
 }
+fn display(rgb: vec3f) -> vec4f { return expose(pow(max(rgb,vec3f(0)),vec3f(2.2))); }
 fn haze(v: Vertex, rgb: vec3f, density:f32) -> vec4f {
-  let air = skyAir(length(normalize(v.world)-g.sun.xyz));
-  return display(mix(rgb,air,(1.0-exp(-density*length(v.world)))*0.9));
+  return expose(aerial(rgb, v.world, skyAir(normalize(v.world)), density));
 }
 @fragment fn finishFS(v: Vertex) -> @location(0) vec4f {
-  return haze(v,finishColor(v,shadeAt(v)),select(0.00022,0.000105,m.params.x==15.0));
+  return haze(v,finishColor(v,shadeAt(v)),select(1.0,0.48,m.params.x==15.0));
 }
-@fragment fn solidFS(v: Vertex) -> @location(0) vec4f { return haze(v,solidColor(v,shadeAt(v)),select(0.00022,0.000045,m.params.x==9.0)); }
-@fragment fn foliageFS(v: Vertex) -> @location(0) vec4f { return haze(v,foliageColor(v,shadeAt(v)),0.00022); }
-@fragment fn glassFS(v: Vertex) -> @location(0) vec4f { return haze(v,glassColor(v,shadeAt(v)),0.00022); }
+@fragment fn solidFS(v: Vertex) -> @location(0) vec4f { return haze(v,solidColor(v,shadeAt(v)),select(1.0,0.2,m.params.x==9.0)); }
+@fragment fn foliageFS(v: Vertex) -> @location(0) vec4f { return haze(v,foliageColor(v,shadeAt(v)),1.0); }
+@fragment fn glassFS(v: Vertex) -> @location(0) vec4f { return haze(v,glassColor(v,shadeAt(v)),1.0); }
 fn usageTint(v: Vertex) -> vec4f {
   let colours = array<vec3f,9>(vec3f(0),vec3f(0.25,0.68,0.99),vec3f(1,0.68,0.28),
     vec3f(0.81,0.52,1),vec3f(1,0.37,0.43),vec3f(0.25,0.83,0.72),vec3f(0.96),
@@ -110,10 +110,10 @@ fn usageTint(v: Vertex) -> vec4f {
 }
 @fragment fn cityFS(v: Vertex) -> @location(0) vec4f {
   if (g.extra.z>0.0) { return usageTint(v); }
-  return haze(v,cityColor(v,cityShade(v)),0.000205);
+  return haze(v,cityColor(v,cityShade(v)),0.93);
 }
 @fragment fn deckFS(v: Vertex) -> @location(0) vec4f { return display(roofDeck(v,shadeAt(v))); }
-@fragment fn farFS(v: Vertex) -> @location(0) vec4f { return display(ridgeColor(v)); }
+@fragment fn farFS(v: Vertex) -> @location(0) vec4f { return expose(ridgeColor(v)); }
 
 struct SkyVertex { @builtin(position) pos:vec4f, @location(0) dir:vec3f }
 @vertex fn skyVS(@builtin(vertex_index) i:u32) -> SkyVertex {

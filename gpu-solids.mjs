@@ -68,7 +68,7 @@ export const solids = /* wgsl */ `${fieldstoneHash}${fieldstoneColour}fn solidCo
     let grass = skyFbm(p.xz * 0.18) + skyNoise(p.xz * 2.0) * 0.21;
     return mix(base, vec3f(0.39, 0.46, 0.24), grass) * light * (0.52 + 0.48 * shade);
   }
-  if (kind == 8.0) { return base * skyAir(length(normalize(p) - g.sun.xyz)); }
+  if (kind == 8.0) { return base * skyAir(normalize(p)); }
   if (kind == 12.0) { return base * light * (0.52 + 0.48 * shade); }
 
   // Tokyo Tower and Skytree. Heights in the light gradients are relative
@@ -87,7 +87,7 @@ export const solids = /* wgsl */ `${fieldstoneHash}${fieldstoneColour}fn solidCo
     let seed = fract(sin(dot(floor(uv), vec2f(63.72, 11.87))) * 4318.827);
     let level = mix(0.6, g.usage.x, g.lamps.z) * g.lamps.y * 1.38;
     let on = smoothstep(0.94, 1.0, seed + level) * g.lamps.x * (1.0 - day * 0.94);
-    let air = skyAir(length(normalize(p) - g.sun.xyz));
+    let air = skyAir(normalize(p));
     let glow = mix(vec3f(1.0, 0.64, 0.24), vec3f(0.96, 0.97, 1.0), seed);
     return mix(base * light + (air * 0.19 + seed * 0.08) * day, glow * g.civic.w, on);
   }

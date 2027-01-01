@@ -12,10 +12,8 @@ function materialParams(mesh, landmarkPaint, schedules) {
   let kind = 'solid'
   let image
   if (type === 'city') kind = 'city'
-  else if (type === 'far') {
-    kind = 'far'
-    data[24] = key
-  } else if (type === 'deck') {
+  else if (type === 'far') kind = 'far'
+  else if (type === 'deck') {
     kind = 'deck'
     data[25] = Number(key === 'deck')
   } else if (type === 'surface' && panes[key]) {

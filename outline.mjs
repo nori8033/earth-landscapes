@@ -53,6 +53,9 @@ export function paintOutline(context, landscapeOutline, view, [east, north, up],
         span = spanAt(landscapeOutline, azimuth, elevation, 1)
         base = leaves
       }
+      // At twilight the warm light stays on the sun's side, as in atmosphere.mjs.
+      const toward = 0.5 + (0.5 * (dx * sun[0] + dz * sun[2])) / (Math.hypot(dx, dz) * Math.hypot(sun[0], sun[2]) || 1)
+      const air = mix(horizon, [horizon[0] * 0.66, horizon[1] * 0.72, horizon[2] * 1.06], dusk * (1 - toward * toward))
       let colour
       if (span >= 0) {
         // Aerial perspective, from the distance at this height in the span.
@@ -60,11 +63,11 @@ export function paintOutline(context, landscapeOutline, view, [east, north, up],
         const distance = distanceOf(nearLow[span] + (nearHigh[span] - nearLow[span]) * s)
         // Stronger than the real haze, so that near landmarks stand out.
         const near = mix(base, ground, smooth(0.5, 3, -elevation))
-        colour = mix(near, horizon, smooth(Math.log(60), Math.log(6000), Math.log(distance)) * 0.75)
-      } else if (elevation < 0) colour = mix(horizon, ground, smooth(0, 3, -elevation))
+        colour = mix(near, air, smooth(Math.log(60), Math.log(6000), Math.log(distance)) * 0.75)
+      } else if (elevation < 0) colour = mix(air, ground, smooth(0, 3, -elevation))
       else if (!sky) continue
       else {
-        colour = mix(horizon, zenith, Math.pow(Math.min(1, (dy / length) * 2.6), 0.68))
+        colour = mix(air, zenith, Math.pow(Math.min(1, (dy / length) * 2.6), 0.68))
         const separation = Math.hypot(dx / length - sun[0], dy / length - sun[1], dz / length - sun[2])
         if (up > -0.01 && separation < 0.0047) colour = [1, 0.96, 0.86]
       }

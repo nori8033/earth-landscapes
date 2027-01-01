@@ -1,5 +1,6 @@
-// One pass over the last sharp picture. Ignore the sky (reversed depth 0)
-// and never spread it, a foreground edge or a bright lamp into another layer.
+// One pass over the last sharp picture, which softens distant detail as air
+// does. Ignore the sky (reversed depth 0) and never spread it, a foreground edge
+// or a bright lamp into another layer.
 export function atmospherePipeline(device, format, samples) {
   const module = device.createShaderModule({
     label: 'landscape atmosphere',
@@ -25,17 +26,12 @@ export function atmospherePipeline(device, format, samples) {
   let distance = length(ray)*near*far/(near + z*(far-near));
   if (distance <= 150.0) { return src; }
 
-  let sun = frame[15];
   let strength = frame[16].w;
   let level = (distance-150.0)/(distance+1650.0);
-  let forward = saturate(dot(normalize(ray),sun.xyz));
-  let phase = pow(forward,12.0);
-  let mist = strength * level * sun.w * (0.12 + 0.23*phase);
-  let light = mix(frame[17].xyz,frame[16].xyz,0.18*phase);
   // The viewer uses 42 degrees / vertical FOV. Fade out the 1-pixel
   // cross between 2x and 10x, preserving distant mullions at full zoom.
   let blend = smoothstep(0.03667,0.18534,length(frame[13].xyz));
-  if (blend < 0.0001) { return vec4f(mix(src.rgb,light,mist),src.a); }
+  if (blend < 0.0001) { return src; }
   let offset = array<vec2i,4>(vec2i(-1,0),vec2i(1,0),vec2i(0,1),vec2i(0,-1));
   var delta = vec3f(0);
   for (var i=0; i<4; i++) {
@@ -45,7 +41,7 @@ export function atmospherePipeline(device, format, samples) {
     if (abs(d-z) < z*0.25 && c.a == 1.0) { delta += c.rgb-src.rgb; }
   }
   let soft = src.rgb + delta * (0.105*blend*strength*smoothstep(0.0,0.62,level));
-  return vec4f(mix(soft,light,mist),src.a);
+  return vec4f(soft,src.a);
 }`,
   })
   return device.createRenderPipelineAsync({
