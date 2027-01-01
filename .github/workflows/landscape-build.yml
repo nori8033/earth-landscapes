@@ -32,9 +32,10 @@ jobs:
           path: asset/landscape/**/view/
           key: view-packs-v1-${{ github.sha }}
           restore-keys: view-packs-v1-
-      - name: Recover from a successful main preview if the cache expired
+      - name: Recover from the demo site or a main preview if the cache expired
         if: steps.restore.outputs.cache-matched-key == ''
         env:
+          DEMO_SITE: https://earth-landscapes.chizumon.dev
           GH_TOKEN: ${{ github.token }}
         run: python3 ci/recover.py
       - id: plan

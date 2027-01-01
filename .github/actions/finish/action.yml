@@ -24,13 +24,6 @@ runs:
       with:
         path: asset/landscape/**/view/
         key: view-packs-v1-${{ hashFiles('asset/landscape/**/view/bake.json') }}
-    # Keep recovery records with the existing preview ZIP, outside the public site.
-    - if: inputs.preview == 'true'
-      shell: bash
-      run: |
-        while read -r path; do
-          cp "$path/view/bake.json" "dist/site/$path/view/"
-        done < <(jq -r '.[] | select(.id | startswith("L")) | .path' asset/catalog.json)
     - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: ${{ inputs.preview == 'true' && 'landscape-preview' || 'landscape-site' }}

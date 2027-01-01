@@ -147,7 +147,8 @@ def build(dest):
             copy(item["path"] + "/model.glb")
     for key, item in catalog.items():
         if key.startswith("L"):
-            for name in ("pack0.bin.gz", "pack1.bin.gz", "landscape-outline.bin.gz"):
+            # bake.json lets ci/recover.py take a bake back from the published site.
+            for name in ("bake.json", "pack0.bin.gz", "pack1.bin.gz", "landscape-outline.bin.gz"):
                 copy(f"{item['path']}/view/{name}")
 
 

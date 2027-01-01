@@ -143,8 +143,8 @@ class StaticSite(unittest.TestCase):
             if item["id"].startswith("L"):
                 view = OUTPUT / item["path"] / "view"
                 self.assertEqual({f.name for f in view.iterdir()},
-                                 {"pack0.bin.gz", "pack1.bin.gz", "landscape-outline.bin.gz"})
-                for file in view.iterdir():
+                                 {"bake.json", "pack0.bin.gz", "pack1.bin.gz", "landscape-outline.bin.gz"})
+                for file in view.glob("*.gz"):
                     self.assertTrue(gzip.decompress(file.read_bytes()), file)
 
     def test_exclusions(self):
