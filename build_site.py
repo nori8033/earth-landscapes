@@ -120,6 +120,8 @@ def build(dest):
             lists = [layout[name] for name in ("objects", "edits") if name in layout]
             for name in [*lists, *sorted(path.name for path in folder.glob("*.glb"))]:
                 copy(f"{folder.as_posix()}/{name}")
+    # The one page a release's code needs, for hosts which read data elsewhere.
+    write("viewer.html", page("index.html", 0))
     write("library/index.html", page("library.html", 1))
     home = Path("web/home.html").read_text(encoding="utf-8")
     write("index.html", home.replace("{{directory}}", directory(catalog, regions)))

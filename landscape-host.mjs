@@ -18,6 +18,7 @@ import { sunlight } from './sunrise.mjs'
 import { apparent, solarDay } from './sun.mjs'
 import { loadLandscape, usePackedGPU, webGPURequired } from './gpu-load.mjs'
 import { prepareLandscape } from './gpu-pipelines.mjs'
+import { openRelease, checkCode, siteFiles } from './release.mjs'
 
 // Optional warm-up for all packed WebGPU views. Call await prepareLandscape(device)
 // once during host startup, then pass the same GPUDevice to createLandscape.
@@ -51,10 +52,14 @@ const painted = () =>
   })
 
 // `base` is the root of the built or published site; `query` adds parameters
-// for the viewer, such as 'perf'.
+// for the viewer, such as 'perf'. With `dataBase` and `release`, the data is
+// read from that published release, of this or another origin, and `base` holds
+// only its code.
 export async function createLandscape({
   container,
   base = './',
+  dataBase,
+  release,
   site = 'L000001',
   device,
   onFrame,
@@ -67,6 +72,7 @@ export async function createLandscape({
   const info = sites[site]
   if (!info) throw Error(`Unknown landscape: ${site}`)
   if (!base.endsWith('/')) base += '/'
+  if (dataBase && !usePackedGPU(new URLSearchParams(query))) throw Error('A release holds only the baked views')
   signal?.throwIfAborted()
 
   // Each landscape speaks with its own frame, also while another still loads.
@@ -101,10 +107,10 @@ export async function createLandscape({
   // How the frame and this module reach each other. The viewer adds `follow`
   // once it can take what is asked for.
   const link = { device, state, onFrame: present }
-  if (usePackedGPU(new URLSearchParams(query))) {
-    if (device) link.landscapeProgram = prepareLandscape(device).catch(() => null)
-    link.landscapeBoot = loadLandscape(info, base, signal)
-  }
+  if (device && usePackedGPU(new URLSearchParams(query))) link.landscapeProgram = prepareLandscape(device).catch(() => null)
+  // Stops the downloads of a release when this landscape is given up.
+  const downloads = new AbortController()
+  const urls = []
 
   function paint() {
     const view = state.look ?? [info.az, info.el, info.fov]
@@ -172,6 +178,8 @@ export async function createLandscape({
     if (disposed) return
     disposed = true
     stop(reason)
+    downloads.abort(reason)
+    urls.forEach((url) => URL.revokeObjectURL(url))
     clearInterval(blinking)
     clearTimeout(deadline)
     removeEventListener('message', listen)
@@ -228,8 +236,28 @@ export async function createLandscape({
   signal?.addEventListener('abort', abort)
   if (timeout) deadline = setTimeout(() => stop(Error(`The landscape did not load within ${timeout} ms`)), timeout)
 
+  // The release's files for this site, each as a URL of its checked bytes.
+  async function released() {
+    const manifest = await openRelease(dataBase, release, downloads.signal)
+    await checkCode(manifest, base, downloads.signal)
+    const files = await siteFiles(manifest, site, downloads.signal)
+    if (disposed) return
+    return new Map(
+      [...files].map(([path, bytes]) => {
+        const url = URL.createObjectURL(new Blob([bytes]))
+        urls.push(url)
+        return [path, url]
+      }),
+    )
+  }
+
   async function load() {
-    landscapeOutline = await fetchLandscapeOutline(`${base}${info.path}/view/landscape-outline.bin.gz${version}`, signal)
+    // All of a release is here and checked before anything is shown.
+    if (dataBase) link.files = await released()
+    if (disposed) return
+    if (usePackedGPU(new URLSearchParams(query))) link.landscapeBoot = loadLandscape(info, base, signal, link.files)
+    const outline = `${info.path}/view/landscape-outline.bin.gz`
+    landscapeOutline = await fetchLandscapeOutline(link.files ? link.files.get(outline) : base + outline + version, signal)
     if (disposed) return
     link.landscapeOutline = landscapeOutline
     hosts[id] = link
@@ -240,11 +268,13 @@ export async function createLandscape({
     onLandscapeOutline?.(api)
     flush()
     await painted()
-    // A published site has a page for each place; a development build has one.
+    // A published site has a page for each place, a development build has one,
+    // and so has the code of a release.
     const route = `${base}landscape/${site}/index.html`
-    const published = await fetch(route, { method: 'HEAD', signal }).then((r) => r.ok, () => false)
+    const published = !dataBase && (await fetch(route, { method: 'HEAD', signal }).then((r) => r.ok, () => false))
     if (disposed) return
-    const page = published ? `${route}?embed` : `${base}index.html?landscape=${site}&embed`
+    const single = dataBase ? 'viewer.html' : 'index.html'
+    const page = published ? `${route}?embed` : `${base}${single}?landscape=${site}&embed`
     // By its load event the frame has run its scripts, or failed to fetch them,
     // and then nothing in it can say so.
     frame.onload = () => {

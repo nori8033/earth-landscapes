@@ -7,7 +7,12 @@
       43
     ],
     "path": "asset/region/R000001",
-    "frame": "L000002"
+    "frame": "L000002",
+    "sources": [
+      ["国土交通省 Project PLATEAU", "https://www.mlit.go.jp/plateau/"],
+      ["国土地理院 標高タイル", "https://maps.gsi.go.jp/development/ichiran.html"],
+      ["© OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"]
+    ]
   },
   "R000002": {
     "name": "Williams Bay",
@@ -17,7 +22,8 @@
       0
     ],
     "path": "asset/region/R000002",
-    "frame": "L000003"
+    "frame": "L000003",
+    "sources": [["Yerkes Observatory", "https://yerkesobservatory.org/"]]
   },
   "R000003": {
     "name": "明石海峡",

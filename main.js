@@ -15,7 +15,7 @@ import { lamplight, lampCentres } from './lamplight.mjs'
 import { sunShadows } from './shadows.mjs'
 import { lensOverlay } from './lenses.mjs'
 import { addUnits, fetchPack, packBlocks } from './viewpack.mjs'
-import { fetchData } from './assets.mjs'
+import { fetchData, useFiles } from './assets.mjs'
 import { deckLayer, noise, fbm } from './deck.mjs'
 import { solarDay } from './sun.mjs'
 import { readLandscapeOutline } from './landscape-outline.mjs'
@@ -170,6 +170,11 @@ let host
 try {
   host = embed && window.parent !== window ? window.parent.cityLandscapeHosts?.[params.get('host')] : undefined
 } catch {}
+// The checked files of a published release, if the host reads one. Nothing else
+// may be loaded, so a view which needs more cannot be drawn.
+const released = host?.files
+if (released) useFiles(released)
+const cannotDraw = () => Error('This browser cannot draw the published view')
 const renderer = createRenderer({
   canvas,
   alpha: embed,
@@ -3180,11 +3185,13 @@ async function start() {
         if (!event.persisted) gpuView.dispose()
       })
     } else {
+      if (released) throw cannotDraw()
       if (quick && isTokyo) await loadSwatches()
       await restore(pack)
     }
     mark('models')
   } else {
+    if (released) throw cannotDraw()
     if (quick && isTokyo) await loadSwatches()
     if (!(await generate(device))) return
   }

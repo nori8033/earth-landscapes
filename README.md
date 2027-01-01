@@ -2,7 +2,7 @@
 
 プラネタリウムに地上の景観を重ねるための WebGPU ライブラリです。観測地点ごとに周囲を 360° 描画し、建物や地形に隠れる太陽や星の見え方を計算します。
 
-[デモで観測地点を選ぶ](https://earth-landscapes.chizumon.dev/) · [アプリへの組み込み](docs/embedding.md)
+[デモで観測地点を選ぶ](https://earth-landscapes.chizumon.dev/) · [アプリへの組み込み](docs/embedding.md) · [景観データの配信](docs/distribution.md)
 
 ## ローカルで試す
 

@@ -2,12 +2,14 @@
 import gzip
 import hashlib
 import json
+import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 from build_site import OUTPUT, SCENE
+from publish_data import publish
 
 
 class References(HTMLParser):
@@ -153,6 +155,22 @@ class StaticSite(unittest.TestCase):
             self.assertFalse(f.name.startswith("."), f)
             self.assertNotIn(f.suffix, {".py", ".mjs", ".csv", ".zip", ".sha256"})
             self.assertNotIn(f.name, {".git", ".github", "node_modules", "osm-use.json"})
+
+    def test_release(self):
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory)
+            release = publish(OUTPUT, out, "0" * 40, [{"release": "earlier"}])
+            data = (out / f"releases/{release}.json").read_bytes()
+            self.assertTrue(release.endswith("-" + hashlib.sha256(data).hexdigest()[:12]))
+            self.assertEqual([row["release"] for row in json.loads((out / "releases.json").read_text())], ["earlier", release])
+            manifest = json.loads(data)
+            catalog = json.loads((OUTPUT / "asset/catalog.json").read_text())
+            self.assertEqual(sorted(manifest["sites"]), sorted(item["id"] for item in catalog if item["id"].startswith("L")))
+            for name, entry in manifest["files"].items():
+                stored = (out / entry["url"]).read_bytes()
+                self.assertEqual((len(stored), hashlib.sha256(stored).hexdigest()), (entry["size"], entry["sha256"]), name)
+            for key, site in manifest["sites"].items():
+                self.assertTrue(site["sources"] and set(site["files"]) <= set(manifest["files"]), key)
 
 
 if __name__ == "__main__":

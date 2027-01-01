@@ -4,8 +4,8 @@
 import * as T from 'three/webgpu'
 import { palette } from './surface-palette.mjs'
 import { panes } from './asset/building/JP/13101/facade.mjs'
+import { locate } from './assets.mjs'
 
-const version = typeof __DATA_VERSION__ === 'undefined' ? '' : '?v=' + __DATA_VERSION__
 // Finishes with their own shader, besides the named colours and window panes.
 const SPECIAL = 'cloudGate botany water thames hills flag rampart fieldstone grass paving lamp glass'.split(' ')
 const finishes = new Set([...Object.keys(palette), ...Object.keys(panes), ...SPECIAL])
@@ -113,7 +113,7 @@ export function decodeModel(buffer) {
 
 const cache = new Map()
 async function read(path) {
-  const response = await fetch(path + version)
+  const response = await fetch(locate(path))
   if (!response.ok) throw Error('Missing model ' + path)
   return response.arrayBuffer()
 }

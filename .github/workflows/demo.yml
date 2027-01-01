@@ -22,14 +22,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            publish_data.py
+            package.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: landscape-site
           path: site
       # The demo is served from a Cloudflare R2 bucket. Files which the new build
       # no longer has are left in the bucket. Pages go last, after what they load.
+      # A release of the data (docs/distribution.md) is added beside the site:
+      # its files, then its manifest, then the list which names it.
       - name: Upload to R2
-        working-directory: site
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -39,6 +47,15 @@ jobs:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
+          remote() { aws "$@" --endpoint-url "$R2_ENDPOINT"; }
+          index=()
+          if [ "$(remote s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix releases.json --query KeyCount --output text)" != 0 ]; then
+            remote s3 cp "s3://$R2_BUCKET/releases.json" published.json --only-show-errors
+            index=(--index published.json)
+          fi
+          python3 publish_data.py site data "${index[@]}"
+
+          cd site
           put() {
             aws s3 cp . "s3://$R2_BUCKET/" --endpoint-url "$R2_ENDPOINT" --recursive --only-show-errors \
               --exclude '*' --include "*.$1" --content-type "$2" --cache-control "$3"
@@ -55,3 +72,23 @@ jobs:
           put json application/json "$check"
           put js 'text/javascript; charset=utf-8' "$check"
           put html 'text/html; charset=utf-8' "$check"
+
+          cd ../data
+          forever='public, max-age=31536000, immutable'
+          # An object is named by its content, so one already there is left alone.
+          object() {
+            remote s3 sync objects "s3://$R2_BUCKET/objects" --size-only --only-show-errors \
+              --exclude '*' --include "*.$1" --content-type "$2" --cache-control "$forever"
+          }
+          object gz application/gzip
+          object glb model/gltf-binary
+          object webp image/webp
+          object json application/json
+          object md 'text/markdown; charset=utf-8'
+          object txt 'text/plain; charset=utf-8'
+          object js 'text/javascript; charset=utf-8'
+          object html 'text/html; charset=utf-8'
+          remote s3 cp releases "s3://$R2_BUCKET/releases" --recursive --only-show-errors \
+            --content-type application/json --cache-control "$forever"
+          remote s3 cp releases.json "s3://$R2_BUCKET/releases.json" --only-show-errors \
+            --content-type application/json --cache-control "$check"
